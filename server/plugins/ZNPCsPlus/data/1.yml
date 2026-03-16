@@ -1,0 +1,24 @@
+id: '1'
+is-processed: true
+allow-commands: true
+enabled: true
+uuid: 8ec93cc9-50c2-4d63-a20c-1cf553b38e9c
+world: Lobby
+location:
+  x: 3.5015003222089858
+  y: 143.0
+  z: 48.45710216129429
+  yaw: 270.7041
+  pitch: 35.09625
+type: player
+properties:
+  skin_cape: 'true'
+  skin_left_leg: 'true'
+  skin_right_leg: 'true'
+  skin_right_sleeve: 'true'
+  skin_left_sleeve: 'true'
+  skin_hat: 'true'
+  skin_jacket: 'true'
+hologram:
+  lines: []
+actions: []

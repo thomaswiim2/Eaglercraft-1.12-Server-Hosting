@@ -1,0 +1,28 @@
+# If true the main scoreboard of the server
+# will be used, otherwise Team creates its
+# own scoreboard.
+#
+# ! Friendly fire can not be disabled if
+# Team has to use its own scoreboard !
+#
+# ! If true Team will wipe all teams on
+# the main scoreboard on startup !
+use-main-scoreboard: false
+
+# The max size of a team, -1 for no limit
+max-team-size: -1
+
+# Allow players within the same team to
+# communicate privately with each other.
+enable-team-chat: true
+# The color to display private team chat
+# in. A Minecraft color character without
+# any prefix (§/&) should be used.
+# http://minecraft.tools/en/color-code.php
+team-chat-color: b
+
+# By default anyone can make a team, by
+# setting this setting to true only players
+# with the team.create permission will be
+# able to create teams.
+use-permissions: false

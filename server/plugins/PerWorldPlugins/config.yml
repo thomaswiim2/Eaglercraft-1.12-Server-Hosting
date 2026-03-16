@@ -1,0 +1,40 @@
+# PerWorldPlugins Configuration
+# 
+# Disable or Enable the message of new updates.
+updateChecker: true
+metrics: true
+disabledCommandMessage: '&4[Server]: &f{player} this command is disabled for {world}.'
+blacklist: true
+plugins:
+  Example:
+  - world
+  PlayerPoints:
+  - :ignore
+  ProtocolLib:
+  - :ignore
+  KenshinsHideAndSeek:
+  - :ignore
+  LuckPerms:
+  - :ignore
+  Skript:
+  - :ignore
+  DecentHolograms:
+  - :ignore
+  RandomSkyBlock:
+  - :ignore
+  Team:
+  - :ignore
+  ServersNPC:
+  - :ignore
+  Multiverse-Core:
+  - :ignore
+  DeluxeHub:
+  - :ignore
+  Multiverse-Inventories:
+  - :ignore
+  30Timers:
+  - :ignore
+  Multiverse-Portals:
+  - :ignore
+  Multiverse-NetherPortals:
+  - :ignore
