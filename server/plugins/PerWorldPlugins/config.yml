@@ -38,3 +38,9 @@ plugins:
   - :ignore
   Multiverse-NetherPortals:
   - :ignore
+  Duels:
+  - :ignore
+  PillarsOfFortune:
+  - :ignore
+  PlatesOfFate:
+  - :ignore

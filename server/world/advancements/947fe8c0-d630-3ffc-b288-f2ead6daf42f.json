@@ -377,6 +377,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/sandstone_stairs": {
+    "criteria": {
+      "has_sandstone": "2026-03-17 02:32:39 +0000"
+    },
+    "done": true
+  },
   "minecraft:husbandry/balanced_diet": {
     "criteria": {
       "chorus_fruit": "2026-03-13 03:31:16 +0000",
@@ -521,6 +527,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/sandstone_slab": {
+    "criteria": {
+      "has_sandstone": "2026-03-17 02:32:39 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/misc/emerald": {
     "criteria": {
       "has_emerald_block": "2026-03-13 03:37:16 +0000"
@@ -530,6 +542,12 @@
   "minecraft:recipes/decorations/black_stained_glass_pane": {
     "criteria": {
       "has_glass": "2026-03-13 03:35:57 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/smooth_sandstone": {
+    "criteria": {
+      "has_sandstone": "2026-03-17 02:32:39 +0000"
     },
     "done": true
   },
@@ -857,6 +875,12 @@
     },
     "done": true
   },
+  "minecraft:adventure/kill_all_mobs": {
+    "criteria": {
+      "skeleton": "2026-03-18 23:54:18 +0000"
+    },
+    "done": false
+  },
   "minecraft:recipes/decorations/green_bed_from_white_bed": {
     "criteria": {
       "has_bed": "2026-03-13 03:44:14 +0000"
@@ -1058,6 +1082,12 @@
   "minecraft:recipes/misc/light_gray_dye_from_gray_bonemeal": {
     "criteria": {
       "has_gray_dye": "2026-03-16 13:23:32 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/end_bricks": {
+    "criteria": {
+      "has_end_stone": "2026-03-17 02:32:38 +0000"
     },
     "done": true
   },
@@ -1367,6 +1397,12 @@
     },
     "done": true
   },
+  "minecraft:adventure/kill_a_mob": {
+    "criteria": {
+      "skeleton": "2026-03-18 23:54:18 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/redstone/sticky_piston": {
     "criteria": {
       "has_slime_ball": "2026-03-16 13:49:03 +0000"
@@ -1399,7 +1435,8 @@
   },
   "minecraft:adventure/adventuring_time": {
     "criteria": {
-      "plains": "2026-03-16 06:49:52 +0000"
+      "plains": "2026-03-16 06:49:52 +0000",
+      "desert": "2026-03-17 05:06:31 +0000"
     },
     "done": false
   },

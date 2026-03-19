@@ -3,4 +3,18 @@
 #
 # version: 2.6.4
 
+tntrun::arena::<none>::state, string, 80057365747570
+tntrun::arena::tnt::cache::seconds, long, 000000000000001E
+tntrun::arena::tnt::cache::status, string, 800757414954494E47
+tntrun::arena::tnt::lobby, location, 8605776F726C6480FF0000000181046E616D65208003746E740178093FF75155EF60A3A90179094055400000000000017A093FE0C6F28E7F9DAE05706974636808420D99970379617708C2B36664
+tntrun::arena::tnt::loselevel, double, 402337D047C726F3
+tntrun::arena::tnt::map, string, 8003746E74
+tntrun::arena::tnt::max, long, 000000000000000A
+tntrun::arena::tnt::min, long, 0000000000000001
+tntrun::arena::tnt::state, string, 80057265616479
+tntrun::arenas::1, string, 8003746E74
+tntrun::stats::brokenblocks::947fe8c0-d630-3ffc-b288-f2ead6daf42f, long, 0000000000000000
+tntrun::stats::loses::947fe8c0-d630-3ffc-b288-f2ead6daf42f, long, 0000000000000000
+tntrun::stats::playedgames::947fe8c0-d630-3ffc-b288-f2ead6daf42f, long, 0000000000000000
+tntrun::stats::wins::947fe8c0-d630-3ffc-b288-f2ead6daf42f, long, 0000000000000000
 

@@ -1,0 +1,16 @@
+settings:
+  event-interval: 30
+  round-world: world
+  auto-restart: true
+
+events:
+  - type: spawn-mob
+    mob: ZOMBIE
+    amount: 2
+  - type: explosion
+    power: 3
+  - type: give-item
+    item: DIAMOND
+    amount: 1
+  - type: command
+    command: "say @player is lucky!"
