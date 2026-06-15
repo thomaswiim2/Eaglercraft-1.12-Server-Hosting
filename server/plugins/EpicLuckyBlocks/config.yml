@@ -1,0 +1,324 @@
+# config.yml
+
+#   ___  _   _    __   ____    __  __  ____  ___  ___    __    ___  ____  ___
+#  / __)( )_( )  /__\ (_  _)  (  \/  )( ___)/ __)/ __)  /__\  / __)( ___)/ __)
+# ( (__  ) _ (  /(__)\  )(     )    (  )__) \__ \\__ \ /(__)\( (_-. )__) \__ \
+#  \___)(_) (_)(__)(__)(__)   (_/\/\_)(____)(___/(___/(__)(__)\___/(____)(___/
+
+# Lucky items loot
+lucky_loot_header: '&6&m&l--------------&6&l[ &e&lLUCKY LOOT &6&l]&6&m&l---------------'
+lucky_loot: '&a You are very lucky, you won the '
+lucky_loot_footer: '&6&m&l------------------------------------------'
+
+# Magic wands loot
+wand_loot_header: '&6&m&l--------------&6&l[ &b&lMAGIC LOOT &6&l]&6&m&l---------------'
+wand_loot: '&a You are very lucky, you won the '
+wand_loot_footer: '&6&m&l------------------------------------------'
+
+# Special items loot
+special_loot_header: '&6&m&l--------------&6&l[ &6&lSPECIAL LOOT &6&l]&6&m&l---------------'
+special_loot: '&a You are very lucky, you won the '
+special_loot_footer: '&6&m&l-------------------------------------------'
+
+anvil_trap: '&7Something is coming to your head now !'
+cobweb_trap: '&eI know this is just annoying'
+lava_cage: '&eLook up, It''s called &c&lLAVA &e!'
+obsidian_trap: '&b&lEscape fast!'
+lucky_chicken_fall: '&8Hey lookup!'
+chicken_ride: '&7Enjoy your chicken ride'
+waterbucket_challenge: '&bWater bucket &lCHALLENGE !'
+wither_alert: '&dSomething HUGE is coming &lRUN !'
+throw_space: '&bYou are about to be thrown in &d&lSPACE &b!'
+thrown_space: '&a&lFIRE !!'
+jump_staff_timer: '&cYou can use this wand in '
+invisibility_staff_timer: '&cYou can use this wand in '
+invisibility_staff_use: '&6You are now Invisible !'
+healing_staff_timer: '&cYou can use this wand in '
+healing_staff_use: '&cYou are now healing yourself!'
+tnt_rain: '&eYOU SHOULD &4&lRUN !!!'
+instant_wall_cooldown_message: '&cYou need to wait before using this item again'
+lucky_villager_event: '&bThis villager is hiding something !'
+diamond_horse_event: '&eThis is your own'
+obsidian_cube: '&5It''s so dark in there !'
+anvil_area: '&9You may want to put your helmet on'
+
+#
+# Well messages
+#
+
+well_apparition: '&eThis is a wishing well, make a wish !'
+well_granted: '&aYou wish has been granted !'
+well_tnt: '&eYou asked for &cTNT &eright ?'
+well_xp: '&dYou want to enchant something ?'
+well_emerald: '&2EMERALD everywhere !'
+well_diamond: '&bShiny Diamond !'
+well_gold: '&6You are rich !'
+well_iron: '&7At least you can make something with that'
+well_creeper: '&eCreeper aww...'
+well_charged_creeper: '&eYou are very &cunlucky &e!'
+well_enderman: '&eThey are coming for you !!'
+well_blaze: '&eWhy do you get fire throwing something in water ?'
+
+#  __  ____  ____  _  _    ____  ____  _  _  ____
+# (  )(_  _)(  __)( \/ )  (_  _)(  __)( \/ )(_  _)
+#  )(   )(   ) _) / \/ \    )(   ) _)  )  (   )(
+# (__) (__) (____)\_)(_/   (__) (____)(_/\_) (__)
+
+# Lucky Sword
+lucky_sword: '&e&lLucky Sword'
+lucky_sword_lore: '&7The luck is in your side now'
+
+# Lucky Axe
+lucky_axe: '&d&lThe Butcher'
+lucky_axe_lore: '&7The legendary butcher axe'
+
+# Lucky Pickaxe
+lucky_pickaxe: '&b&lLucky Pickaxe'
+lucky_pickaxe_lore: '&7What block can stop you ?'
+
+# Lucky Bow
+lucky_bow: '&6&lLucky Bow'
+lucky_bow_lore: '&7Use it sparingly'
+
+# Lucky Helmet
+lucky_helmet: '&a&lLucky Helmet'
+lucky_helmet_lore: '&7Nothing can break this helmet'
+
+# Lucky Chest Plate
+lucky_chestplate: '&a&lLucky Chestplate'
+lucky_chestplate_lore: '&7There is no scratch this chestplate'
+
+# Lucky Leggings
+lucky_leggings: '&a&lLucky Leggings'
+lucky_leggings_lore: '&7You need to be strong to use it'
+
+# Lucky Boots
+lucky_boots: '&a&lLucky Boots'
+lucky_boots_lore: '&7Godlike boots'
+
+# Lucky Stick
+lucky_stick: '&6&lLucky Stick'
+lucky_stick_lore: '&7Push them now !'
+
+# Jump Staff
+jump_staff: '&b&lJump Staff'
+jump_staff_lore: '&7Jump on your enemies'
+
+# Invisibility Staff
+invisibility_staff: '&6&lInvisibility Staff'
+invisibility_staff_lore: '&7Become Invisible'
+
+# Healing Staff
+healing_staff: '&c&lHealing Staff'
+healing_staff_lore: '&7Get some regeneration'
+
+# Instant Wall
+instant_wall: '&e&lInstant Wall'
+instant_wall_lore: '&7Launch a snowball to build a wall'
+
+# Fireball
+fireball: '&6&lFireball'
+fireball_lore: '&7Right-Click to launch a fireball'
+
+# XP Bottle
+xp_bottle: '&a&lE&b&lX&e&lP'
+
+#
+# Lucky Villager Loots
+#
+
+# Gods Sword
+gods_sword: '&d&lGods Sword'
+gods_sword_lore: '&7Unleash the power of the gods'
+
+# Gods Bow
+gods_bow: '&d&lGods Bow'
+gods_bow_lore: '&7As strong as a gun'
+
+# Gods Helmet
+gods_helmet: '&d&lGods Helmet'
+gods_helmet_lore: '&7You may survive anvils now!'
+
+# Gods Chestplate
+gods_chestplate: '&d&lGods Chestplate'
+gods_chestplate_lore: '&7You look like hercules with that'
+
+# Gods Leggings
+gods_leggings: '&d&lGods leggings'
+gods_leggings_lore: '&7You can still run don''t worry'
+
+# Gods Boots
+gods_boots: '&d&lGods boots'
+gods_boots_lore: '&7Hermes should wear this'
+
+# Gods Pickaxe
+gods_pickaxe: '&d&lGods Pickaxe'
+gods_pickaxe_lore: '&7You can''t break bedrock yet'
+
+
+# _  _   __  ____  ____    __ _   __   _  _  ____
+#( \/ ) /  \(  _ \/ ___)  (  ( \ / _\ ( \/ )(  __)
+#/ \/ \(  O )) _ (\___ \  /    //    \/ \/ \ ) _)
+#\_)(_/ \__/(____/(____/  \_)__)\_/\_/\_)(_/(____)
+
+lucky_chicken: '&eLucky Chicken'
+trap_rabbit: '&7&lDon''t kill me'
+charged_creeper: '&b&lCharged Creeper'
+creeper_gang: '&8Creeper Gang'
+pig: '&dA nice pig'
+flying_pig: '&d&lFLYING PIG!'
+big_zombie: '&7&lBIG BOB'
+lucky_villager: '&eLucky Villager'
+wither: '&c&lBAD &e&lKARMA &b&l!'
+exploding_chicken: '&cAngry Chicken'
+diamond_horse: '&eMr &lLucky'
+fast_horse: '&bHorsnic'
+fake_villager: '&eVucky Lillager'
+
+#  __  ____  ____  _  _     __  ____  ____  __  __   __ _  ____
+# (  )(_  _)(  __)( \/ )   /  \(  _ \(_  _)(  )/  \ (  ( \/ ___)
+#  )(   )(   ) _) / \/ \  (  O )) __/  )(   )((  O )/    /\___ \
+# (__) (__) (____)\_)(_/   \__/(__)   (__) (__)\__/ \_)__)(____/
+
+# Instant Wall
+wall_width: 5
+wall_height: 3
+
+# Jump Staff
+jump_staff_power: 3.0
+jump_staff_height: 1.0
+jump_staff_cooldown: 20
+
+# Invisibility Staff
+invisibility_staff_duration: 15
+invisibility_staff_cooldown: 60
+
+# Healing Staff
+healing_staff_duration: 30
+healing_staff_cooldown: 120
+
+
+# ____  _  _  ____  __ _  ____     __  ____  ____  __  __   __ _  ____
+#(  __)/ )( \(  __)(  ( \(_  _)   /  \(  _ \(_  _)(  )/  \ (  ( \/ ___)
+# ) _) \ \/ / ) _) /    /  )(    (  O )) __/  )(   )((  O )/    /\___ \
+#(____) \__/ (____)\_)__) (__)    \__/(__)   (__) (__)\__/ \_)__)(____/
+
+# Set to false if you want to disable the specific event
+
+enable_angry_wolf: true
+enable_anvil_area: true
+enable_anvil_trap: true
+enable_apple: true
+enable_armored_horse: true
+enable_arrow_rain: true
+enable_arrow_rain_and_cage: true
+enable_baby_zombie_and_creeper: true
+enable_bad_potions: true
+enable_blaze: true
+enable_bread: true
+enable_cats: true
+enable_charged_creeper: true
+enable_chicken: true
+enable_chicken_ride: true
+enable_cobweb_tnt: true
+enable_cooked_beef: true
+enable_cow: true
+enable_creeper_assault: true
+enable_creeper_gang: true
+enable_diamond_sword: true
+enable_dirt: true
+enable_emerald_block: true
+enable_emerald_volcano: true
+enable_endercrystal: true
+enable_endercrystal_orb: true
+enable_enderman: true
+enable_ender_pearls: true
+enable_every_glass: true
+enable_every_wool: true
+enable_exp_bottles: true
+enable_exploding_chickens: true
+enable_explosion: true
+enable_fake_villager: true
+enable_fast_creepers: true
+enable_fast_horse: true
+enable_fireball: true
+enable_flowers: true
+enable_flying_jeb: true
+enable_flying_pig: true
+enable_flying_witch: true
+enable_flying_xp_bottles: true
+enable_ghast_and_giant: true
+enable_giant_and_ghast: true
+enable_giant_zombie: true
+enable_golden_apples: true
+enable_golden_chestplate_and_legging: true
+enable_golden_helmet_and_boots: true
+enable_golden_tools: true
+enable_healing_staff: true
+enable_instant_wall_item: true
+enable_invisibility_staff: true
+enable_iron_golem: true
+enable_iron_helmet: true
+enable_iron_sword: true
+enable_iron_tools: true
+enable_jump_staff: true
+enable_lava_cage: true
+enable_leather_stuff: true
+enable_lightning: true
+enable_lucky_axe: true
+enable_lucky_boots: true
+enable_lucky_bow: true
+enable_lucky_chestplate: true
+enable_lucky_chickens: true
+enable_lucky_helmet: true
+enable_lucky_legging: true
+enable_lucky_pickaxe: true
+enable_lucky_pig: true
+enable_lucky_stick: true
+enable_lucky_sword: true
+enable_lucky_villager: true
+enable_magmacube: true
+enable_mega_boom: true
+enable_minerals_block_tower: true
+enable_nether_bricks: true
+enable_obsidian_cage: true
+enable_obsidian_cube: true
+enable_pig: true
+enable_pig_tower: true
+enable_pig_tower_tp: true
+enable_quartz_block: true
+enable_quartz_stuff: true
+enable_rabbit_creeper: true
+enable_random_blocks_tower: true
+enable_random_buckets: true
+enable_random_glass: true
+enable_random_slime: true
+enable_random_wool: true
+enable_sheep: true
+enable_silverfish: true
+enable_single_creeper: true
+enable_small_sponge_tower: true
+enable_snowballs: true
+enable_snowmans: true
+enable_spawn_cave_spider: true
+enable_spawn_horses: true
+enable_spawn_lava: true
+enable_spawn_spider: true
+enable_spawn_water: true
+enable_spiders_and_skeleton: true
+enable_sponge_square: true
+enable_sponge_tower: true
+enable_stone: true
+enable_tamed_wolves: true
+enable_throw_in_air: true
+enable_tnt_rain: true
+enable_tnt_volcano: true
+enable_villager_tower: true
+enable_water_bucket_challenge: true
+enable_web_trap: true
+enable_wishing_well: true
+enable_witch_with_bats: true
+enable_wither: true
+enable_wood_stuff: true
+enable_wood_sword: true
+enable_xp_bottle_volcano: true

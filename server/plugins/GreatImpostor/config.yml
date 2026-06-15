@@ -1,0 +1,21 @@
+# 
+# GreatImpostor config
+starting-location:
+  world-name: world
+  x: 0.0
+  y: 256.0
+  z: 0.0
+vents: []
+cameras: []
+meeting-time-ticks: 2100
+critical-sabotage-fix-ticks: 600
+max-meetings-per-player: 1
+comms-sabotage-prevents-reporting: false
+impostor-cooldowns:
+  kill-game-start: 200
+  sabotage-game-start: 200
+  kill-after-use: 600
+  sabotage-after-use: 600
+  kill-after-meeting: 600
+  sabotage-after-meeting: 600
+enable-victory-checks: true

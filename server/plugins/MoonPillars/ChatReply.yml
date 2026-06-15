@@ -1,0 +1,39 @@
+ChatReplies:
+  1:
+    Triggers: [team, teaming, duo, partner]
+    Message:
+      - "&f"
+      - "&c&l⚠ TEAMING WARNING ⚠"
+      - "&cTeaming is not allowed on our server."
+      - "&cPlease check &e/rules &cfor all server regulations."
+      - "&7Repeated violations may result in a ban."
+      - "&f"
+
+  2:
+    Triggers: [help, question, support, assistance]
+    Message:
+      - "&f"
+      - "&a&l✓ HELP INFORMATION ✓"
+      - "&aIf you need help, you can ask any staff member with a colored name."
+      - "&7Our staff is here to ensure you have a great experience!"
+      - "&f"
+
+  3:
+    Triggers: [apply, application]
+    Message:
+      - "&f"
+      - "&b&l★ STAFF APPLICATION INFO ★"
+      - "&bInterested in becoming staff? We occasionally open Jr. Moderator positions."
+      - "&bCheck our Discord for application announcements and requirements."
+      - "&7Join our Discord: &fdiscord.gg/macmc"
+      - "&f"
+
+  4:
+    Triggers: [rules, rule, allowed, forbidden, banned]
+    Message:
+      - "&f"
+      - "&e&l📜 SERVER RULES 📜"
+      - "&eView all server rules with &f/rules"
+      - "&eFollowing our rules ensures a fair gameplay experience for everyone."
+      - "&7Thanks for helping keep our community enjoyable!"
+      - "&f"

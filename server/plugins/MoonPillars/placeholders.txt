@@ -1,0 +1,87 @@
+# 🌟 Player Progress & Stats
+- `%mpa_level%` - Player's current level (from XP system)
+- `%mpa_level_name%` - Name/title of the player's current level
+- `%mpa_level_xp%` - Player's current XP
+- `%mpa_level_xp_needed%` - XP needed for next level
+- `%mpa_kills%` - Total kills (from database)
+- `%mpa_winrate%` - Win rate as a percentage (0.0-100.0)
+- `%mpa_kd_ratio%` - Kill/Death ratio (uses Minecraft deaths stat)
+- `%mpa_vanished%` - Shows `[Vanished]` tag if player is vanished and has permission
+- `%mpa_ishidden%` - Shows `[Hidden]` tag if player is hidden and has permission
+- `%mpa_hideothers%` - Shows `[HideOthers]` tag if player is hiding others and has permission
+
+# 🏆 Game Achievements & Stats
+- `%mpa_winstreak_current%` - Current win streak
+- `%mpa_winstreak_highscore%` - Highest win streak ever
+- `%mpa_games_played%` - Total games played
+- `%mpa_games_losses%` - Total games lost (played - wins)
+- `%mpa_wins%` - Total wins (from database)
+- `%mpa_game_ratio%` - Win/loss ratio (0.0-1.0)
+
+# 🎮 Current Game Info
+- `%mpa_game_id%` - Current game ID (from player or world)
+- `%mpa_gameid%` - Alternative way to get game ID (also works in spectator mode)
+- `%mpa_game_displayname%` - Display/formatted name of the current game
+- `%mpa_game_timer%` - Remaining game time (formatted)
+- `%mpa_item_timer%` - Remaining item spawn time (formatted)
+- `%mpa_lava_timer%` - Remaining lava rise time (formatted)
+- `%mpa_game_players_left%` - Number of players left in the current game
+- `%mpa_games_current_players%` - Number of players currently in the game
+- `%mpa_games_players_started_count%` - Number of players who started the game
+- `%mpa_games_max_players%` - Maximum players allowed in the game
+- `%mpa_games_min_players%` - Minimum players required to start the game
+- `%mpa_game_spectators_total%` - Number of spectators in the current game
+
+# 🛡️ Team Details
+- `%mpa_game_teams_left%` - Number of teams with at least one living player
+- `%mpa_game_team_player%` - Player's team identifier (e.g., Team1)
+- `%mpa_game_team_player_name%` - Player's team name (from config)
+- `%mpa_game_team_player_color%` - Player's team color (from config)
+- `%mpa_game_team_GAMEID_TEAM_color%` - Color for a specific team in a specific game
+- `%mpa_game_teams_player_left%` - Number of living players on the player's team
+- `%mpa_teams_TeamX_teamname%` - Name of team X in the player's game
+- `%mpa_teams_TeamX_status%` - Status of team X (✅ if alive, ❌ if not)
+- `%mpa_teams_TeamX_players_alive%` - Number of living players in team X
+
+# ⏳ Game Status & Queues
+- `%mpa_game_current_waiting_GAMENAME%` - Number of players waiting for a specific game instance
+- `%mpa_game_current_waiting_GAMENAME_amount%` - Same as above (alias)
+- `%mpa_game_totalwaiting_GAMENAME%` - Total players waiting across all instances of a game type
+- `%mpa_game_totalwaiting_GAMENAME_amount%` - Same as above (alias)
+- `%mpa_game_playercount_GAMENAME_amount%` - Number of players in a specific game instance
+- `%mpa_game_totalplayercount_GAMENAME_amount%` - Total players across all instances of a game type
+- `%mpa_gameslist_playertotalcount_GAME1,GAME2_amount%` - Total players across multiple game types
+- `%mpa_game_info_GAMENAME_active%` - Number of running instances of a game type
+- `%mpa_game_info_GAMENAME_total%` - Total available instances of a game type
+
+# 🗂️ Game Lists & Filters
+- `%mpa_list_mode_TEAMMODE%` - List of games with a specific team mode (e.g., SOLO, DUO)
+- `%mpa_list_maxteams_NUMBER_maxplayers_NUMBER%` - List of games with specific team and player limits
+
+# 🥇 Leaderboards
+- `%mpa_leaderboard_xp_POSITION_value%` - XP value at leaderboard position (1-based)
+- `%mpa_leaderboard_xp_POSITION_name%` - Player name at leaderboard position (XP)
+- `%mpa_leaderboard_kills_POSITION_value%` - Kills value at leaderboard position
+- `%mpa_leaderboard_kills_POSITION_name%` - Player name at leaderboard position (Kills)
+- `%mpa_leaderboard_level_POSITION_value%` - Level value at leaderboard position
+- `%mpa_leaderboard_level_POSITION_name%` - Player name at leaderboard position (Level)
+- `%mpa_leaderboard_wins_POSITION_value%` - Wins value at leaderboard position
+- `%mpa_leaderboard_wins_POSITION_name%` - Player name at leaderboard position (Wins)
+- `%mpa_leaderboard_playtime_POSITION_value%` - Formatted playtime at leaderboard position (e.g., 2d 5h)
+- `%mpa_leaderboard_playtime_POSITION_name%` - Player name at leaderboard position (Playtime)
+
+# 🏅 Player Rankings
+- `%mpa_leaderboard_wins_position%` - Your position in the wins leaderboard
+- `%mpa_leaderboard_kills_position%` - Your position in the kills leaderboard
+- `%mpa_leaderboard_xp_position%` - Your position in the XP leaderboard
+- `%mpa_leaderboard_level_position%` - Your position in the level leaderboard
+- `%mpa_leaderboard_yourposition_STATNAME%` - Your position in the specified stat leaderboard (e.g., wins, kills, xp, level)
+
+# 🌍 World Clock
+- `%mpa_worldclock_TIMEZONE%` - Current time in the specified timezone (e.g., `%mpa_worldclock_Europe/Paris%`)
+- `%mpa_worldclock_{TIMEZONE}%` - Same as above, but with curly braces (e.g., `%mpa_worldclock_{Europe/Paris}%`)
+- `%mpa_worldclock_available_zones%` - List of all available timezone IDs
+
+# ⚙️ Admin Tools & Addons
+- `%mpa_player_isadmin%` - Returns "yes" if player has admin permission, otherwise "no"
+- `%mpa_addon_ADDONNAME_<placeholder>%` - Value from a registered addon placeholder (if any)

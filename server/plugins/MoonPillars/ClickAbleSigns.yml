@@ -1,0 +1,38 @@
+location: world:10.5:54.5:16.5
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+  - lines:
+      - content: "&#39E0FF&lPARKOUR LEADERBOARD"
+        height: 0.3
+      - content: ""
+        height: 0.3
+      - content: "&#39E0FF#1 &7| &#71E9FF%mpa_addon_ParkourAddon_parkour_leaderboard_1_name_lobby1% &8- &#71E9FF%mpa_addon_ParkourAddon_parkour_leaderboard_1_time_lobby1%"
+        height: 0.3
+      - content: "&#39E0FF#2 &7| &#71E9FF%mpa_addon_ParkourAddon_parkour_leaderboard_2_name_lobby1% &8- &#71E9FF%mpa_addon_ParkourAddon_parkour_leaderboard_2_time_lobby1%"
+        height: 0.3
+      - content: "&#39E0FF#3 &7| &#71E9FF%mpa_addon_ParkourAddon_parkour_leaderboard_3_name_lobby1% &8- &#71E9FF%mpa_addon_ParkourAddon_parkour_leaderboard_3_time_lobby1%"
+        height: 0.3
+      - content: "&#39E0FF#4 &7| &#71E9FF%mpa_addon_ParkourAddon_parkour_leaderboard_4_name_lobby1% &8- &#71E9FF%mpa_addon_ParkourAddon_addon_parkour_leaderboard_4_time_lobby1%"
+        height: 0.3
+      - content: "&#39E0FF#5 &7| &#71E9FF%mpa_addon_ParkourAddon_parkour_leaderboard_5_name_lobby1% &8- &#71E9FF%mpa_addon_ParkourAddon_addon_parkour_leaderboard_5_time_lobby1%"
+        height: 0.3
+      - content: "&#39E0FF#6 &7| &#71E9FF%mpa_addon_ParkourAddon_parkour_leaderboard_6_name_lobby1% &8- &#71E9FF%mpa_addon_ParkourAddon_addon_parkour_leaderboard_6_time_lobby1%"
+        height: 0.3
+      - content: "&#39E0FF#7 &7| &#71E9FF%mpa_addon_ParkourAddon_parkour_leaderboard_7_name_lobby1% &8- &#71E9FF%mpa_addon_ParkourAddon_parkour_leaderboard_7_time_lobby1%"
+        height: 0.3
+      - content: "&#39E0FF#8 &7| &#71E9FF%mpa_addon_ParkourAddon_parkour_leaderboard_8_name_lobby1% &8- &#71E9FF%mpa_addon_ParkourAddon_parkour_leaderboard_8_time_lobby1%"
+        height: 0.3
+      - content: "&#39E0FF#9 &7| &#71E9FF%mpa_addon_ParkourAddon_parkour_leaderboard_9_name_lobby1% &8- &#71E9FF%mpa_addon_ParkourAddon_parkour_leaderboard_9_time_lobby1%"
+        height: 0.3
+      - content: "&#39E0FF#10 &7| &#71E9FF%mpa_addon_ParkourAddon_parkour_leaderboard_10_name_lobby1% &8- &#71E9FF%mpa_addon_ParkourAddon_parkour_leaderboard_10_time_lobby1%"
+        height: 0.3
+      - content: ""
+        height: 0.3
+      - content: "&fYour Best Time: &#71E9FF%mpa_addon_ParkourAddon_parkour_leaderboard_yourtime_lobby1%"
+        height: 0.3
+    actions: {}

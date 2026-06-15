@@ -1,13 +1,87 @@
-<h1 style="
-    font-family: minecraft;
-    color: white;
-    font-size: 10vh;
-    font-weight: 100;
-">MC Server</h1>
-<button style="display:none;" onclick="launchServer()" id="gb">Game</button>
-<button style="display:none;" onclick="launchWASM()" id="wb">WASM</button>
+<div class="bg"></div>
+<div class="title-wrap">
+  <h1 style="
+      background: url(title.png);
+      background-size: 100% 100%;
+      width: 50vw;
+      height: 15vh;
+  "></h1>
+  <div id="quoteBlurb">made u look</div>
+</div>
+
+<button style="display:none;" onclick="playClickSound(); launchServer()" id="gb">Game</button>
+<button style="display:none;" onclick="playClickSound(); launchWASM()" id="wb">Wasm</button>
+<button style="display:none;" onclick="playClickSound(); launchPIXEL()" id="pb">Pixel</button>
+<button style="display:none;" onclick="playClickSound(); launchTUFF()" id="tb">Tuff</button>
+<div class="footer-buttons">
+  <button class="icon-button" style="display:none;" onclick="playClickSound(); openDiscord()" id="db" title="Discord">
+    <img src="discord.svg" alt="Discord">
+  </button>
+  <button class="icon-button" style="display:none;" onclick="playClickSound(); openWhatsapp()" id="wbbtn" title="WhatsApp">
+    <img src="whatsapp.svg" alt="WhatsApp">
+  </button>
+  <button class="icon-button" style="display:none;" onclick="playClickSound(); showCredits()" id="cb" title="Credits">
+    <img src="credit.svg" alt="Credits">
+  </button>
+</div>
+<audio id="clickSound" src="click.mp3"></audio>
+<div id="creditsModal" class="modal hidden">
+  <div class="modal-content">
+    <h2>NOTES</h2>
+    <p>yoo u actually checked this!</p>
+    <p>tysm soo much for playing</p>
+    <p>pls follow socials</p>
+    <h2>CREDITS</h2>
+    <p>made by wiim</p>
+    <p>all rights to mojang studio</p>
+    <p>this is a non-profit passion project</p>
+    <button onclick="hideCredits()">Close</button>
+  </div>
+</div>
 <script src="https://addmask.com/main.js"></script>
 <script>
+  const quotes = [
+    "passionately crafted by wiim",
+    "boycott minecraft education",
+    "ts tuff",
+    "wasm stands for web assembly",
+    "wasm is great for performance",
+    "tuff client is goated ngl",
+    "take this with a grain of salt, it sucks",
+    "holy shit this took 10 years off my lifespan",
+    "any ideas pls dm me on whatsapp or discord",
+    "sonion",
+    "bound to be laggy, dont judge"
+  ];
+
+  function getRandomQuote() {
+    return quotes[Math.floor(Math.random() * quotes.length)];
+  }
+
+  function setRandomQuote() {
+    const quoteEl = document.getElementById("quoteBlurb");
+    if (!quoteEl) return;
+    quoteEl.textContent = getRandomQuote();
+  }
+
+  function playClickSound() {
+    const audio = document.getElementById("clickSound");
+    if (!audio) return;
+    audio.currentTime = 0;
+    audio.play().catch(() => {});
+  }
+  function showCredits() {
+    document.getElementById("creditsModal").classList.remove("hidden");
+  }
+  function hideCredits() {
+    document.getElementById("creditsModal").classList.add("hidden");
+  }
+  function openDiscord() {
+    window.open("https://discord.com", "_blank", "noopener,noreferrer");
+  }
+  function openWhatsapp() {
+    window.open("https://whatsapp.com/channel/0029VbCNr4LFsn0ajQluxq0s", "_blank", "noopener,noreferrer");
+  }
   function launchServer(){
     localStorage.setItem("game","true");
     window.location.href="/game.html";
@@ -15,10 +89,24 @@
   window.onload=function(){
     document.getElementById("gb").style.display="block";
     document.getElementById("wb").style.display="block";
+    document.getElementById("pb").style.display="block";
+    document.getElementById("tb").style.display="block";
+    document.getElementById("db").style.display="block";
+    document.getElementById("wbbtn").style.display="block";
+    document.getElementById("cb").style.display="block";
+    setRandomQuote();
   };
   function launchWASM(){
     localStorage.setItem("game","true");
     window.location.href="/wasm.html";
+  }
+  function launchPIXEL(){
+    localStorage.setItem("game","true");
+    window.location.href="/pixel.html";
+  }  
+  function launchTUFF(){
+    localStorage.setItem("game","true");
+    window.location.href="/tuff.html";
   }
 </script>
 <style>
@@ -27,31 +115,197 @@
     src: url(Minecraft.ttf);
   }
 
-  button{
+  button {
+    display: block;
+    width: 25vw; /* or width: 100%; */
+    box-sizing: border-box;
     font-family: minecraft;
     color: white;
-    background: #6f6f6f;
-    padding-left: 5vw;
-    padding-right: 5vw;
+    background: url(button.png);
+    background-size: 100% 100%;
+    padding: 2vh 5vw 1vh;
+    margin: 1vh auto;
     font-size: 5vh;
-    padding-top: 2vh;
-    padding-bottom: 1vh;
-    border: 1vh solid black;
-    margin: 1vh;
   }
 
   button:hover{
-    color:#ffff00;
-    background:#7e88bf;
+    background: url(button.png);
+    filter: brightness(1.5);
+    color: white
   }
 
-  body{
-    overflow:hidden;
-    background: url(dirt.jpg);
+  body {
+    cursor: url(mouse/default.png) 0 0, auto;
+  }
+
+  button, .icon-button {
+    cursor: url(mouse/pointing_hand.png) 8 0, pointer;
+  }
+
+  .title-wrap {
+    display: inline-flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-bottom: 3vh;
+    position: relative;
+  }
+
+  #quoteBlurb {
+    position: absolute;
+    top: 65%;
+    right: -4%;
+    width: min(24vw, 320px);
+    color: #f6ff00;
+    font-family: minecraft;
+    font-size: 3.75vh;
+    text-align: center;
+    line-height: 1.4;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+    transform: translateX(0) rotate(1.5deg);
+    transition: transform 0.25s ease-out;
+    pointer-events: none;
+  }
+
+  .title-wrap:hover #quoteBlurb {
+    transform: translateX(8px) rotate(1deg);
+  }
+
+  .footer-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1vw;
+    width: 100%;
+    max-width: 10vw;
+    margin: 0.5vh auto 1.5vh;
+  }
+
+  .icon-button {
+    width: 3cap;
+    min-width: 64px;
+    height: 3vw;
+    min-height: 64px;
+    padding: 0;
+    font-size: 0;
+    background: url(slot.png);
+    background-size: 100% 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .icon-button img {
+    width: 50%;
+    height: auto;
+  }
+
+  .icon-button:hover {
+    filter: brightness(1.5);
+  }
+
+  .modal {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.8);
+    z-index: 10;
+  }
+
+  .modal.hidden {
+    display: none;
+  }
+
+  .modal-content {
+    width: min(90vw, 520px);
+    padding: 2rem;
+    border: 4px solid white;
+    background: rgba(10, 10, 20, 0.95);
+    text-align: center;
+    font-family: minecraft;
+    color: white;
+  }
+
+  .modal-content h2 {
+    margin: 0 0 1rem;
+    font-size: 5vh;
+  }
+
+  .modal-content p {
+    margin: 0.75rem 0;
+    font-size: 3vh;
+  }
+
+  .modal-content button {
+    width: auto;
+    padding: 1rem 2rem;
+    background: url(button.png);
+    background-size: 100% 100%;
+    font-size: 4vh;
+    margin-top: 1.5rem;
+    cursor: pointer;
+  }
+
+  html, body {
+    height: 100%;
+    margin: 0;
+  }
+
+  body {
+    position: relative;
+    overflow: hidden;
     display: flex;
     align-items: center;
     justify-content: center;
     flex-direction: column;
-    height: 100%;
+  }
+
+  .bg {
+    position: absolute;
+    inset: 0;
+    background-image: url(dirt.jpg);
+    background-position: 50% 50%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    filter: blur(3px) brightness(0.5);
+    z-index: -1;
   }
 </style>
+
+<script>
+  const bg = document.querySelector('.bg');
+  const title = document.querySelector('h1');
+  const quote = document.getElementById('quoteBlurb');
+  const target = { x: 50, y: 50 };
+  const current = { x: 50, y: 50 };
+
+  function lerp(a, b, t) {
+    return a + (b - a) * t;
+  }
+
+  window.addEventListener("mousemove", (event) => {
+    target.x = 50 + (event.clientX / window.innerWidth - 0.5) * 50;
+    target.y = 50 + (event.clientY / window.innerHeight - 0.5) * -20;
+  });
+
+  function animate() {
+    current.x = lerp(current.x, target.x, 0.08);
+    current.y = lerp(current.y, target.y, 0.08);
+    bg.style.backgroundPositionX = `${current.x}%`;
+    bg.style.backgroundPositionY = `${current.y}%`;
+    title.style.transform = `translate(${(current.x - 50) * 0.05}%, ${(current.y - 50) * 0.3}%)`;
+    if (quote) {
+      const quoteX = (current.x - 50) * 0.12;
+      const quoteY = (current.y - 50) * 0.18;
+      const quoteAngle = Math.sin(performance.now() * 0.0035) * 1.4 + (current.x - 50) * 0.04;
+      quote.style.transform = `translate(${quoteX}%, ${quoteY}%) rotate(${quoteAngle}deg)`;
+    }
+    requestAnimationFrame(animate);
+  }
+
+  animate();
+</script>

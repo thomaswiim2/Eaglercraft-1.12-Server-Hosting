@@ -1,0 +1,145 @@
+Settings:
+  Default-Settings:
+    Cages: DefaultCage.schem
+    Pillar: BedrockPillar.schem
+    Bow_Particle: FLAME
+    Kill_Particle: FLAME
+    Win_Particle: FLAME
+  Cages:
+    '1':
+      Cage: PinkCage.schem
+      Permission: mpa.cosmetics.cage.1
+      Displayname: '&d&lPINK CAGE'
+      Item: PINK_WOOL
+      Lore:
+        - '&8Pillars Cosmetic'
+        - ''
+        - '&e&l➥ CLICK TO EQUIP'
+    '2':
+      Cage: OverworldCage.schem
+      Permission: mpa.cosmetics.cage.2
+      Displayname: '&a&lOVERWORLD CAGE'
+      Item: GRASS
+      Lore:
+        - '&8Pillars Cosmetic'
+        - ''
+        - '&e&l➥ CLICK TO EQUIP'
+  Pillars:
+    '1':
+      Pillar: RainBowWool.schem
+      Permission: mpa.cosmetics.pillars.1
+      Displayname: '&d&lRAINBOW WOOL PILLAR'
+      Item: WOOL
+      Lore:
+        - '&8Pillars Cosmetic'
+        - ''
+        - '&e&l➥ CLICK TO EQUIP'
+    '2':
+      Pillar: RainBowGlass.schem
+      Permission: mpa.cosmetics.pillars.2
+      Displayname: '&b&lRAINBOW GLASS PILLAR'
+      Item: GLASS
+      Lore:
+        - '&8Pillars Cosmetic'
+        - ''
+        - '&e&l➥ CLICK TO EQUIP'
+  Particles:
+    Bow:
+      '1':
+        Particle: LAVA
+        Permission: mpa.cosmetics.bow.16
+        Displayname: '&6&lLAVA PARTICLE'
+        Item: LAVA_BUCKET
+        Lore:
+          - '&8Pillars Cosmetic'
+          - ''
+          - '&e&l➥ CLICK TO EQUIP'
+      '2':
+        Particle: DRIP_LAVA
+        Permission: mpa.cosmetics.bow.18
+        Displayname: '&6&lLAVA DRIP PARTICLE'
+        Item: LAVA_BUCKET
+        Lore:
+          - '&8Pillars Cosmetic'
+          - ''
+          - '&e&l➥ CLICK TO EQUIP'
+    Kill:
+      '1':
+        Particle: EXPLOSION_LARGE
+        Permission: mpa.cosmetics.kill.1
+        Displayname: '&c&lLARGE EXPLOSION PARTICLE'
+        Item: TNT
+        Lore:
+          - '&8Pillars Cosmetic'
+          - ''
+          - '&e&l➥ CLICK TO EQUIP'
+      '2':
+        Particle: EXPLOSION_HUGE
+        Permission: mpa.cosmetics.kill.11
+        Displayname: '&c&lHUGE EXPLOSION PARTICLE'
+        Item: TNT
+        Lore:
+          - '&8Pillars Cosmetic'
+          - ''
+          - '&e&l➥ CLICK TO EQUIP'
+    Win:
+      '1':
+        Particle: CUSTOM_PIGS
+        Permission: mpa.cosmetics.win.2
+        Displayname: '&d&lPIG PARTICLE'
+        Item: PIG_SPAWN_EGG
+        Lore:
+          - '&8Pillars Cosmetic'
+          - ''
+          - '&e&l➥ CLICK TO EQUIP'
+      '2':
+        Particle: FIREWORKS_SPARK
+        Permission: mpa.cosmetics.win.3
+        Displayname: '&e&lFIREWORKS SPARK PARTICLE'
+        Item: FIREWORK_ROCKET
+        Lore:
+          - '&8Pillars Cosmetic'
+          - ''
+          - '&e&l➥ CLICK TO EQUIP'
+    Death:
+      '1':
+        Particle: EXPLOSION_LARGE
+        Permission: mpa.cosmetics.death.1
+        Displayname: '&c&lLARGE EXPLOSION PARTICLE'
+        Item: TNT
+        Lore:
+          - '&8Pillars Cosmetic'
+          - ''
+          - '&e&l➥ CLICK TO EQUIP'
+      '2':
+        Particle: EXPLOSION_HUGE
+        Permission: mpa.cosmetics.death.11
+        Displayname: '&c&lHUGE EXPLOSION PARTICLE'
+        Item: TNT
+        Lore:
+          - '&8Pillars Cosmetic'
+          - ''
+          - '&e&l➥ CLICK TO EQUIP'
+    KillMessage:
+      1:
+        Message: "&a&l[PILLARS]&r &c${killer} &7absolutely destroyed &c${death}"
+        Permission: mpa.cosmetics.killmessage.1
+        Displayname: '&c&lDESTROYER'
+        Item: NETHERITE_SWORD
+        Lore:
+          - '&8Pillars Cosmetic'
+          - ''
+          - '&7Message: "&c${killer} &7absolutely destroyed &c${death}"'
+          - ''
+          - '&e&l➥ CLICK TO EQUIP'
+      2:
+        Message: "&a&l[PILLARS]&r &c${death} &7was sent to the afterlife by &c${killer}"
+        Permission: mpa.cosmetics.killmessage.2
+        Displayname: '&5&lAFTERLIFE MESSENGER'
+        Item: SOUL_LANTERN
+        Lore:
+          - '&8Pillars Cosmetic'
+          - ''
+          - '&7Message: "&c${death} &7was sent to the afterlife by &c${killer}"'
+          - ''
+          - '&e&l➥ CLICK TO EQUIP'

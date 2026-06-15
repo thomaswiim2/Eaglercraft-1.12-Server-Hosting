@@ -1,0 +1,184 @@
+Items:
+  Lobby:
+    JoinGame:
+      Display-name: '&a&lJoin a Game!'
+      Lores:
+        - '&fClick to join a game!'
+        - '&fEdit this in ./plugins/MoonPillars/items.yml'
+      Item: SLIME_BALL
+      Slot: 4
+      Command: /joingamesgui
+      Permissions: MPA.Items.Lobby.JoinGame
+    JoinGameRandom:
+      Display-name: '&a&lJoin a Random Game!'
+      Lores:
+        - '&fClick to join a game!'
+        - '&fEdit this in ./plugins/MoonPillars/items.yml'
+      Item: FEATHER
+      Slot: 2
+      Command: /joingame random
+      Permissions: MPA.Items.Lobby.JoinGame
+  GameLobby:
+    ForceStart:
+      Display-name: '#ffe260Force Start!'
+      Lores:
+        - '&fClick to force start a game!'
+        - '&fEdit this in ./plugins/MoonPillars/items.yml'
+      Item: GOLD_INGOT
+      Slot: 3
+      Command: /forcestart
+      Permissions: MPA.Items.GameLobby.ForceStart
+    LeaveGame:
+      Display-name: '&c&lLeave the Game!'
+      Lores:
+        - '&fClick to leave the game!'
+        - '&fEdit this in ./plugins/MoonPillars/items.yml'
+      Item: BARRIER
+      Slot: 5
+      Command: /leavegame
+      Permissions: MPA.Items.GameLobby.LeaveGame
+
+  Spectator:
+    TeleportMenu:
+      Slot: 0
+      Display-name: '&b&l✦ Speed Selection ✦'
+      Item: FEATHER
+      Lores:
+        - '&7Open the &bSpeed Menu&7 to adjust your movement speed.'
+        - '&8Click to choose your speed!'
+      Command: $speed-menu
+      Permissions: moonpillars.spectator.SPEEDMENU
+    SpeedMenu:
+      Slot: 3
+      Display-name: '&e&l✦ Join Random Game ✦'
+      Item: NETHER_STAR
+      Lores:
+        - '&7Quickly join a random game from the list.'
+        - '&8Click to join instantly!'
+      Command: /joingame random
+      Permissions: moonpillars.spectator.speed
+    JoinGameRandom:
+      Slot: 4
+      Display-name: '&a&l✦ Join a Random Game! ✦'
+      Item: COMPASS
+      Lores:
+        - '&fClick to join a random game as a spectator.'
+        - '&8Find a new adventure!'
+      Command: /joingamesgui
+      Permissions: moonpillars.spectator.joinrandom
+    ToggleVisibility:
+      Slot: 5
+      Display-name: '&a&l✦ Toggle Spectators ✦'
+      Item: LIME_DYE
+      Lores:
+        - '&7Show or hide other spectators around you.'
+        - '&8Click to toggle visibility!'
+      Command: $update-visibility
+      Permissions: moonpillars.spectator.toggle
+    LeaveGame:
+      Slot: 8
+      Display-name: '&c&l✦ Leave Spectator Mode ✦'
+      Item: BARRIER
+      Lores:
+        - '&fClick to exit spectator mode and return.'
+        - '&8Back to the lobby!'
+      Command: /leavegame
+      Permissions: moonpillars.spectator.leave
+Menu:
+  Speed:
+    Title: "§8● §fSpeed Selection §8●"
+    Border:
+      Item: BLACK_STAINED_GLASS_PANE
+      Display-name: " "
+      Lores: []
+    Filler:
+      Item: GRAY_STAINED_GLASS_PANE
+      Display-name: " "
+      Lores: []
+    Close:
+      Item: BARRIER
+      Display-name: "§c§l✦ §f§lClose Menu §c§l✦"
+      Lores:
+        - "§7Click to close this menu"
+        - ""
+        - "§c§l► §fClick to exit"
+      Slot: 22
+    Info:
+      Item: COMPASS
+      Display-name: "§6§l✦ §f§lSpeed Selection §6§l✦"
+      Lores:
+        - "§7Select your preferred movement speed"
+        - "§7while spectating games"
+        - ""
+        - "§e§l► §7Current speed: §f%current_speed%x"
+    Speeds:
+      Speed1:
+        Item: LIME_CONCRETE
+        Display-name: "§f§lSpeed 1"
+        Lores:
+          - "§a§lCasual walking speed"
+          - "§7Movement multiplier: §f1x"
+          - ""
+          - "§f§l► §7Click to select"
+        Slot: 10
+        SpeedLevel: 1
+      Speed2:
+        Item: LIME_CONCRETE
+        Display-name: "§f§lSpeed 2"
+        Lores:
+          - "§a§lLight jogging pace"
+          - "§7Movement multiplier: §f2x"
+          - ""
+          - "§f§l► §7Click to select"
+        Slot: 11
+        SpeedLevel: 2
+      Speed3:
+        Item: YELLOW_CONCRETE
+        Display-name: "§f§lSpeed 3"
+        Lores:
+          - "§e§lQuick exploration speed"
+          - "§7Movement multiplier: §f3x"
+          - ""
+          - "§f§l► §7Click to select"
+        Slot: 12
+        SpeedLevel: 3
+      Speed4:
+        Item: YELLOW_CONCRETE
+        Display-name: "§f§lSpeed 4"
+        Lores:
+          - "§e§lFast navigation speed"
+          - "§7Movement multiplier: §f4x"
+          - ""
+          - "§f§l► §7Click to select"
+        Slot: 13
+        SpeedLevel: 4
+      Speed5:
+        Item: ORANGE_CONCRETE
+        Display-name: "§f§lSpeed 5"
+        Lores:
+          - "§6§lVery fast movement"
+          - "§7Movement multiplier: §f5x"
+          - ""
+          - "§f§l► §7Click to select"
+        Slot: 14
+        SpeedLevel: 5
+      Speed6:
+        Item: RED_CONCRETE
+        Display-name: "§f§lSpeed 6"
+        Lores:
+          - "§c§lMaximum velocity"
+          - "§7Movement multiplier: §f6x"
+          - ""
+          - "§f§l► §7Click to select"
+        Slot: 15
+        SpeedLevel: 6
+      Speed7:
+        Item: PURPLE_CONCRETE
+        Display-name: "§f§lSpeed 7"
+        Lores:
+          - "§5§lHyperspeed movement"
+          - "§7Movement multiplier: §f7x"
+          - ""
+          - "§f§l► §7Click to select"
+        Slot: 16
+        SpeedLevel: 7

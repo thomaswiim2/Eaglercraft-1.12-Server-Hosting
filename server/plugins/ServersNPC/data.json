@@ -16,7 +16,7 @@
     "npcType": "PLAYER",
     "hologramLines": [
       "&eclick2play",
-      "&8&lPILLARS"
+      "&8&lFORTUNEPYRAMID"
     ],
     "refreshSkinDuration": 0,
     "clickActions": [
@@ -62,6 +62,118 @@
         "delay": 0
       }
     ],
+    "bukkitAttributes": {},
+    "npcEquip": {},
+    "npcFunctions": {
+      "look": true
+    },
+    "customizationMap": {}
+  },
+  {
+    "id": 3,
+    "hologramHeight": 0.0,
+    "skin": "ewogICJ0aW1lc3RhbXAiIDogMTc3MzcxNTA1MTc2MiwKICAicHJvZmlsZUlkIiA6ICJmNzE5OWM0YjQzNWE0YzcxOGNhZWQzOGE0NzE0MmFkMSIsCiAgInByb2ZpbGVOYW1lIiA6ICJMaWZlc3RlYWwiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTYyOTZiMDkyZDhjNzU5N2FmODhhNzJmZDAyZDNhMThkZTBiMjQyNzg0MmUyY2Y0MjNjNDhiZjI5YWQ5NDczMiIKICAgIH0KICB9Cn0=",
+    "signature": "ExnBT2J4uGP+hb8KgChxSrPC044DYj90Ag1QUMku+qHuIvb9WykyvxY/k4hlsdi/jeKGZKH/xy+UTvXr3q7Pi/Wy6Y7I+tuSWrdKGh9NINLlbJfhyy3tfOWpXNZApnXsdwC9GwvOdjyRUy9lH8uGheFiPR8xTw5bpPaaCl6/uBSrcXpVTelOXM9lguLmf6nAqFa0FI1Yu+vD7+UuXlLI9lsuuywaNBp7LD4yknvwq9F04QMRvRLuILQlm/SpBfDdYuAzasKi5keFCf33YjvRbESb347BumahN7nYs5glGqJ/naC0oL0e7PTN4iFy+qXVJMPYv5tntmXIS+COIMZyJAP0RLQTosZL64K9Q19x3MCtNg1Qmlja5BoeCiFgxUPrffk04QyhtSHUlS8lnB/a8/8fkt8Y1+K0kXucgMXL2GS+X9HSCTXIstJ/6u+hgJdbSIh822wO7chYrN7DZlhnBQq/1tuOTsZPMXWZNd+5kpSUR/MzoGMDeCNSpjR/y2Epp2YJr7Y7SURpOD+w7K4sSTpBScT6XEcomAMO8OHw74auCdNSvSvsefc7MGGtcs9XDh+gBtQwEpx//5tx0nNR8n9mbL6iDPv4esXTsIyUvx1KRHr66A5Su0HHXJ+mDxwTxiXOZVDTs8fVa1lvKjDVudhIEvDXKJcs5jwzDr5+VXU=",
+    "skinName": "Steve",
+    "location": {
+      "world": "Lobby",
+      "x": 9.5,
+      "y": 143.0,
+      "z": 47.5,
+      "yaw": 38.85061,
+      "pitch": 75.899956
+    },
+    "npcType": "PLAYER",
+    "hologramLines": [
+      "&eclick2play",
+      "&c&lLIFESTEAL"
+    ],
+    "refreshSkinDuration": 0,
+    "clickActions": [],
+    "bukkitAttributes": {},
+    "npcEquip": {},
+    "npcFunctions": {
+      "look": true
+    },
+    "customizationMap": {}
+  },
+  {
+    "id": 4,
+    "hologramHeight": 0.0,
+    "skin": "ewogICJ0aW1lc3RhbXAiIDogMTc3MzcxNTA5NjM0NSwKICAicHJvZmlsZUlkIiA6ICI5YjBkNDI0OGI5NmQ0YTg0OWZlYjg0NzA4N2QxNmIxYiIsCiAgInByb2ZpbGVOYW1lIiA6ICJCZWRXYXJzIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzE4MDYzYTFhNDk3MGMxYjI2N2RlN2QxYTZlNmRkMGY5NjVkNWEyZjRlMGIxMTQxNjhlZGI4ZThlMjg4N2MxMmEiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfSwKICAgICJDQVBFIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8yMzQwYzBlMDNkZDI0YTExYjE1YThiMzNjMmE3ZTllMzJhYmIyMDUxYjI0ODFkMGJhN2RlZmQ2MzVjYTdhOTMzIgogICAgfQogIH0KfQ==",
+    "signature": "Vdb3gpv9W7VZ3gSjEfTrq7wz4JcdcBPKph9WYM3MXJkUgOZOFVkYvBAt/UsagMEHpWTTF44tEu7Fj1fUgVFQaa2jPA69e7YD9qjCj89PUV6dtYepqmRbd6zwmrTBy9L7gNvm81Y27Ft+iVNvnIz6amLVMYkNcad60FH9qr98acOOa6MDvUN3k/9Yw4N7j+yGUKx6YZjccYaq0J5YjMFFhyu5Ng8oQPNvJ0WU2nWdSsiB2HmbwHvLdmwqkJDxDv57tOp4JqiyweEspPTxLjO7uKzJZis6NBd59Jmep6iqbi1Uq10Krzvd/fAZei8fhSb6wcYq8Xuu8Imnplfn+O0dsOM3CbDQ0NtFo1+qDnRVkfusEMCiQP91XmKtEJhbhnuPdTBJMs/GiqoC3z48cjolNK9PpJWKuLlcqelVgjPETm7WeMC3NUFoftMNJutDuG5HLQpKtKGQ4zClSyZLu610kM3J8hs+NlcydL0ORNAsLT9+xMhSTDO0DIncByH+qNg6w3sdB9gX5SpZ4JlPukYSjbX3B4iOclk5EEYiRNBi9LjTR/rU6XrTHT7zbNK7hPEtaU3uM7k+Jjyy6C6/fIZ3+CnamwzAB85/rQEs/y/y/trwL6sw9wFGrmkkNBQmsmSXRVYs+HBxXkAfHEvfwHCggIAhk8Z7KgdBrlkpgQDWX3g=",
+    "skinName": "Steve",
+    "location": {
+      "world": "Lobby",
+      "x": -7.5,
+      "y": 143.0,
+      "z": 43.5,
+      "yaw": 52.800667,
+      "pitch": 74.70001
+    },
+    "npcType": "PLAYER",
+    "hologramLines": [
+      "&eclick2play",
+      "&4&lBEDWARS"
+    ],
+    "refreshSkinDuration": 0,
+    "clickActions": [],
+    "bukkitAttributes": {},
+    "npcEquip": {},
+    "npcFunctions": {
+      "look": true
+    },
+    "customizationMap": {}
+  },
+  {
+    "id": 5,
+    "hologramHeight": 0.0,
+    "skin": "ewogICJ0aW1lc3RhbXAiIDogMTc3MzcxOTc5ODI5NiwKICAicHJvZmlsZUlkIiA6ICJmNGRkOWU3MmI1OWM0MTQwYTY4OWUxNTA2MTY1Mjg0YiIsCiAgInByb2ZpbGVOYW1lIiA6ICJEdWVscyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS82ZjcwZjk3OWMzODdmODI4M2JmZGFjNTk1N2M4YWQ2MzY4N2QzNGE0OGFiZDk1M2FiNWI4ZjM3MTgwMjE5YWJiIgogICAgfQogIH0KfQ==",
+    "signature": "ca7uilVKgoGxQlMWwhd2wdwio5nHaH4Dusrn5eazXIHfTovnyPJhDTyMKKJTE506Hkh4y8Xuwj2phImWJcU47tiCDBGP6Bvups8htbIcEduCNOSjWTe0TYUD20FCG6ImfZ2qxvndB3b1Xm5KeuDLu7lKp3hjSUNVx+pprMd8RPin88kWZ/sa6s2p54JOg7gxh1Uq4i161UUdTrNhVPToQnW2/2/nF1/Hok0/VRHpJU0Z6mVjoNbu5py7YcMZaZOYqiGPGdG0wMJzphfeLqEIOyYefA2T+rw9k9eCzTUDan38aNZbPTpotzz3LjSyL2G8F7zmj8XS4In8hztIGuYoSo/SuW8Km1pReXu8VgykjUd/6JU4GIYRpA2TkDtouNRYLYwOzr/XODbY3HsrL2W95VDQ9yhiuvh+J6xg6kfthCboxRKtxzUKJKGq+TK6oOJE1zfyMOMfWJhOm5PznoESj7G48Os+pLOKy0+Mm8vdnFMRMlNIQWkiCSq7At/qL/ElAufnM7jl87ljksmxMaVlUHjv318PdaFVHuCjz0BNmbDKzebxxYT8pESyNp9z+cPv5cdjLJU6nFlzK2mLUT8VtUIA3CnomziZnT7lbvB2kF+sLanKGQNRSod1TNzzfyEmItnaeDs5MXRTLEwRSw7TFDngS++DyvVPakUvGTXkoKk=",
+    "skinName": "Steve",
+    "location": {
+      "world": "Lobby",
+      "x": 14.5,
+      "y": 143.0,
+      "z": 43.5,
+      "yaw": 99.30014,
+      "pitch": 49.050056
+    },
+    "npcType": "PLAYER",
+    "hologramLines": [
+      "&eclick2play",
+      "&6&lDUELS"
+    ],
+    "refreshSkinDuration": 0,
+    "clickActions": [],
+    "bukkitAttributes": {},
+    "npcEquip": {},
+    "npcFunctions": {
+      "look": true
+    },
+    "customizationMap": {}
+  },
+  {
+    "id": 6,
+    "hologramHeight": 0.0,
+    "skin": "ewogICJ0aW1lc3RhbXAiIDogMTc3Mzk1Njg1ODgxMiwKICAicHJvZmlsZUlkIiA6ICI5ZjY0MzdhNWNiMDc0Y2NkYTExMzAzNzRmOTlhOTlhYSIsCiAgInByb2ZpbGVOYW1lIiA6ICJBbW9uZ1VzIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2M1YzdiYjA1MGZkMDdiYmMwMTRiMmFjYTVhYjJhMjE0OTI0ZTA5ZWM1NWViY2FkYjg1NjJiYTUyYzI1YzBhNWQiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
+    "signature": "JEV8bVqyzno6/ZF1wTNdFaoC9rcQvVBni7VKmqJUokP/wWLHZLoI2PFb0L0IpfN1nOLIIF9bPGitNxzWURD1YZqUQYizmED1BZP+4KZIs/apTFJk1YyAD0TEKzEEn9//jF4Gr463fImah7gCm8UCbZoxP5QxSItG+U6uQ/CC+9iMgqQwb9y+RecP33YsIeueaILBnZL8CpNmLam+Cf+Y8byc/y5G6NGsv6AT117x52oPfGra+Hm+fAX6sLR1jzOVmPm4xn8XjW8zMU1jECiDpNf64ZjAD1qbVim3BcM6ZmCnk6POI1bfaF02LOU5voPR47/Oc4fSMynmmPwy3e6C005mEJZwFSENlOMgEr1s2mrnV/krmTi6imdQJWPr8mtVyMwFt0a/Zdn4PumJzTPpXoE4iXWmsxtFFiySpLWPUNgI1Rbc0KREZC7Mjeg/k3h4L+ggbirs3jcoyhqVhlMQkbrUkoBInJTuDXQWkK6bwN40VyrFfWjeF6KF5J5LDdpgYUC+sBpEUjIVYnaCb+5KjX7cPDMU/WXsGWNdHjsq/K7EhWwOQN6OXgHsanWcmzEWkFG6EzeRssa5R4EBRvQabiyiHMG6kdwrYEMVKrFtfSbEvhw5qbgqi+6Hft4X8YqQXTQQI/q8lLkBaBKs4jp6oS8mBritFCjPIFWErM5J5fo=",
+    "skinName": "Steve",
+    "location": {
+      "world": "Lobby",
+      "x": -8.5,
+      "y": 143.0,
+      "z": 38.5,
+      "yaw": -5.999373,
+      "pitch": 32.699963
+    },
+    "npcType": "PLAYER",
+    "hologramLines": [
+      "&eclick2play",
+      "&c&lAMONGUS"
+    ],
+    "refreshSkinDuration": 0,
+    "clickActions": [],
     "bukkitAttributes": {},
     "npcEquip": {},
     "npcFunctions": {

@@ -1,0 +1,26 @@
+# Portals.yml - MoonLab Portal System
+# This file defines areas that trigger actions when players enter them
+#
+# Action types:
+# - COMMAND: Executes a command
+# - TELEPORT: Teleports to coordinates (format: "worldname,x,y,z,yaw,pitch")
+#
+# Execute_Action_As:
+# - PLAYER: The command is executed as the player
+# - CONSOLE: The command is executed by the console
+
+Portals:
+  1:
+    World: "world"
+    Min:
+      X: 100
+      Y: 64
+      Z: 100
+    Max:
+      X: 105
+      Y: 68
+      Z: 105
+    Action: COMMAND
+    Execute_Action_As: PLAYER
+    Execute: "joingame random"
+    Message: "&aYou have entered a portal to a random game!"

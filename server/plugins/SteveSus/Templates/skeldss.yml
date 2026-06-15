@@ -1,0 +1,211 @@
+# Plugin by andrei1058.
+#  
+#  
+# This will override the arena map name in messages.
+# Leave this empty to use arena (folder) name as display name.
+display-name: ''
+# Should this arena be automatically enabled at server start up?
+load-at-start-up: true
+#  
+# How many active copies?
+# This is not used in BUNGEE_LEGACY mode.
+clones-available-at-once: 2
+#  
+# Leave this empty if you want to allow all players to join and spectate.
+# Eliminated players will always be able to spectate the game.
+spectate-permission: ''
+#  
+# How many players are required before starting the countdown?
+min-players: 4
+#  
+# How many players are allowed to join this game?
+max-players: 10
+#  
+# Which teleporter layout to use in this arena?
+# Leave empty for default.
+teleporter-layout: ''
+#  
+# Which exclusion layout to use in this arena?
+# Leave empty for default.
+exclusion-layout: ''
+waiting-lobby:
+    #  
+    # Will spawn players in sequence if you set more than one location.
+    spawn-locations: 
+    - -28.18,46.0,-7.39,270.15,25.95
+game-start:
+    #  
+    # Will spawn players in sequence if you set more than one location.
+    spawn-locations: 
+    - -18.69,46.0,-6.48,88.65,25.2
+    - -18.71,46.0,-8.2,88.65,25.2
+spectator-system:
+    #  
+    # Will spawn players in sequence if you set more than one location.
+    spawn-locations: 
+    - -18.5,46.0,-8.78,93.75,3.3
+    - -18.69,46.0,-5.19,88.65,25.2
+#  
+# Will spawn players in sequence when the game starts or when an emergency meeting is requested.
+emergency-meeting-locations: 
+- -27.54,46.0,-7.39,270.15,25.95
+- -23.44,46.0,-2.25,230.55,54.3
+- -23.55,46.0,-12.27,180.3,64.8
+- -18.57,46.0,-7.71,93.75,3.3
+#  
+# Location where to spawn meeting button.
+meeting-button-location: -23.65,47.0,-7.43,19.2,90.0
+#  
+# Imposter vents configuration. List of strings.
+# Syntax: vent_name;vent_connection1,conn2;x,y,z,yaw,pitch;material,data
+imposter-vents: 
+- 1;;-21.7,46.19,-22.62,231.75,59.7;BEDROCK,0
+- 2;;-10.7,46.19,-31.3,36.45,62.1;BEDROCK,0
+- 3;2,1;4.21,46.2,-8.46,73.35,49.65;BEDROCK,0
+- 4;2,1;15.51,46.19,-32.74,348.9,39.0;BEDROCK,0
+- 5;;-1.13,46.19,14.07,66.6,41.4;BEDROCK,0
+- 6;5;-2.3,46.19,21.44,241.94,46.5;BEDROCK,0
+- 7;5,6;-9.59,46.19,17.63,297.14,49.95;BEDROCK,0
+- 8;;10.6,46.19,25.48,312.29,56.25;BEDROCK,0
+- 9;8;-6.28,46.19,33.37,324.89,84.3;BEDROCK,0
+- 10;;-10.89,46.19,36.08,63.14,44.55;BEDROCK,0
+- 11;10;-26.37,46.19,25.31,86.1,53.7;BEDROCK,0
+- 12;;-30.35,46.19,-31.52,112.2,35.1;BEDROCK,0
+- 13;12;-15.7,46.19,-40.41,100.49,70.35;BEDROCK,0
+- 14;;-8.42,46.19,-40.3,285.29,60.3;BEDROCK,0
+- 15;14;15.36,46.19,-32.61,291.28,49.65;BEDROCK,0
+#  
+# Player tasks configuration. List of strings.
+# Syntax: localName,provider,taskName,taskData.
+crew-tasks: 
+- d;SteveSus;fix_wiring;{"stages":3,"panels":[{"location":"-4.97,47.5,-10.5,270.0,0.0","wires":4,"flag":"REGULAR"},{"location":"1.03,47.5,-3.5,270.0,0.0","wires":4,"flag":"REGULAR"},{"location":"-1.97,46.5,9.5,270.0,0.0","wires":4,"flag":"REGULAR"},{"location":"-8.97,47.5,26.5,270.0,0.0","wires":4,"flag":"REGULAR"},{"location":"-12.97,47.5,-38.5,270.0,0.0","wires":4,"flag":"REGULAR"}]}
+- skeld;SteveSus;upload_data;{"downloadTime":9,"uploadTime":9,"downloadPanels":["-31.97,47.5,-21.5,270.0,0.0","-2.97,47.5,14.5,270.0,0.0","-31.97,47.5,-31.5,270.0,0.0"],"uploadPanels":["-5.97,47.5,-14.5,270.0,0.0","11.03,47.5,-18.5,270.0,0.0","-15.97,47.5,-41.5,270.0,0.0"]}
+- skeld;SteveSus;empty_garbage;{"stages":2,"list":[{"location":"-31.0,46.0,-24.0,0.0,0.0","order":"NONE","drop":"17.0,46.0,-11.0,0.0,0.0"},{"location":"15.0,47.0,-13.0,0.0,0.0","order":"NONE"}]}
+- skeld;SteveSus;empty_garbage;{"stages":3,"list":[{"location":"15.0,47.0,-13.0,0.0,0.0","order":"NONE","drop":"17.0,46.0,-11.0,0.0,0.0"}]}
+- skeld;SteveSus;submit_scan;{"radius":1.0,"seconds":10,"location":"-7.97,46.46,10.13,176.12,86.1"}
+- skeld;SteveSus;fuel_engines;{"stages":2,"candidates":[{"storage":"14.0,46.0,-5.0,0.0,0.0","engine":"8.0,47.0,29.0,0.0,0.0"}]}
+- skeld;SteveSus;start_reactor;{"loc":"-8.0,47.0,37.0,0.0,0.0"}
+- skeld;SteveSus;unlock_manifolds;{"location":"-9.5,46.0,37.5,180.0,0.0"}
+- skeld;SteveSus;start_reactor;{"loc":"-8.0,47.0,37.0,0.0,0.0"}
+- skeld;SteveSus;prime_shields;{"loc":"15.0,47.0,-30.0,0.0,0.0"}
+- skeldss;SteveSus;fix_wiring;{"stages":3,"panels":[{"location":"1.03,47.5,-3.5,270.0,0.0","wires":4,"flag":"REGULAR"},{"location":"-1.97,46.5,9.5,270.0,0.0","wires":4,"flag":"REGULAR"},{"location":"-8.97,47.5,26.5,270.0,0.0","wires":4,"flag":"REGULAR"},{"location":"-12.97,47.5,-38.5,270.0,0.0","wires":4,"flag":"REGULAR"}]}
+- skelds;SteveSus;upload_data;{"downloadTime":9,"uploadTime":9,"downloadPanels":["-31.97,47.5,-31.5,270.0,0.0","-31.97,47.5,-21.5,270.0,0.0"],"uploadPanels":["11.03,47.5,-18.5,270.0,0.0","-2.97,47.5,14.5,270.0,0.0"]}
+#  
+# Map rooms.
+# Syntax: name;pos1;pos2.
+rooms: 
+- cafeteria;-8.0,45.0,-21.0,0.0,0.0;-40.0,50.0,8.0,0.0,0.0
+- weapons;-19.0,42.0,-28.0,0.0,0.0;-33.0,50.0,-40.0,0.0,0.0
+- o2;-11.0,50.0,-31.0,0.0,0.0;-16.0,45.0,-23.0,0.0,0.0
+- navigation;-17.0,45.0,-40.0,0.0,0.0;-8.0,50.0,-47.0,0.0,0.0
+- shields;-5.0,42.0,-40.0,0.0,0.0;17.0,49.0,-27.0,0.0,0.0
+- communications;10.0,45.0,-26.0,0.0,0.0;18.0,49.0,-16.0,0.0,0.0
+- storage;17.0,45.0,-14.0,0.0,0.0;0.0,49.0,2.0,0.0,0.0
+- electrical;9.0,45.0,16.0,0.0,0.0;-4.0,49.0,5.0,0.0,0.0
+- lowerengine;11.0,45.0,32.0,0.0,0.0;2.0,49.0,23.0,0.0,0.0
+- security;-2.0,45.0,25.0,0.0,0.0;-13.0,49.0,20.0,0.0,0.0
+- reactor;-18.0,45.0,30.0,0.0,0.0;2.0,49.0,40.0,0.0,0.0
+- upperengine;-28.0,49.0,24.0,0.0,0.0;-19.0,44.0,33.0,0.0,0.0
+- medbay;-20.0,45.0,6.0,0.0,0.0;-5.0,49.0,19.0,0.0,0.0
+- admin;-7.0,45.0,-14.0,0.0,0.0;4.0,49.0,-25.0,0.0,0.0
+#  
+# List of Sabotages.
+# Syntax: provider;sabotageName;sabotageConfig.
+sabotages: 
+- SteveSus;lights;{"location":"4.0,47.0,14.0,0.0,0.0"}
+- SteveSus;oxygen;{"locations":["-5.7,46.0,-22.74,124.8,38.25","-13.35,46.0,-23.89,22.2,63.6"],"deadLine":45}
+- SteveSus;reactor_meltdown;{"deadLine":45,"loc1":"-19.0,47.0,34.0,0.0,0.0","loc2":"2.0,47.0,34.0,0.0,0.0"}
+security:
+    # Security Cams. Syntax: identifier;location
+    cams: []
+    # Security Monitors. Syntax: location
+    monitors: []
+live-settings:
+    common-task:
+        # Amount of common tasks by default. -1 for all available.
+        default: 1
+        # Min amount of common tasks.
+        min: 1
+        # Max amount of common tasks. -1 for max available.
+        max: -1
+    short-task:
+        # Amount of short tasks.
+        default: 1
+        # Min amount of short tasks. -1 for all available.
+        min: 1
+        # Max amount of short tasks. -1 for max available.
+        max: -1
+    long-task:
+        # Amount of long tasks.
+        default: 2
+        # Min amount of long tasks. -1 for all available.
+        min: 0
+        # Max amount of long tasks. -1 for all available.
+        max: -1
+    meetings-per-player:
+        # How many meetings can a player start by default.
+        default: 2
+        # Min meetings a player can start.
+        min: 0
+        # Max meetings a player can start.
+        max: 10
+    meeting-talk-timer:
+        # Talking time.
+        default: 45
+        # Min Talking time.
+        min: 5
+        # Max Talking time.
+        max: 180
+    meeting-voting-timer:
+        # Default voting time.
+        default: 25
+        # Min voting time.
+        min: 2
+        # Max voting time.
+        max: 180
+    # Should visual effects be enabled for visual tasks?
+    enable-visual-tasks: true
+    meeting-button-cooldown:
+        # Cooldown before using emergency button again after a meeting. In seconds.
+        default: 15
+        # Min cooldown before using emergency button again after a meeting. In seconds.
+        min: 5
+        # Max cooldown before using emergency button again after a meeting. In seconds.
+        max: 160
+    sabotage-cooldown:
+        # Cooldown before using sabotage again. In seconds.
+        default: 45
+        # Min cooldown before using sabotage again. In seconds.
+        # This is also applied when the game starts.
+        min: 10
+        # Max cooldown before using sabotage again. In seconds.
+        max: 60
+    kill-cooldown:
+        # Cooldown before killing again. In seconds.
+        default: 45
+        # Min cooldown before killing again. In seconds.
+        min: 10
+        # Max cooldown before killing again. In seconds.
+        max: 180
+# Ignore color limit? If players amount is greater than color limit some players will have the same color.
+ignore-color-limit: true
+#  
+# Set gameplay time. Available choices: DAY, NIGHT.
+time-of-the-day: NIGHT
+game-selector-display-item:
+    waiting:
+        material: CONCRETE
+        data: 5
+        enchanted: false
+    starting:
+        material: CONCRETE
+        data: 4
+        enchanted: false
+    playing:
+        material: CONCRETE
+        data: 1
+        enchanted: false
+    ending:
+        material: CONCRETE
+        data: 14
+        enchanted: false

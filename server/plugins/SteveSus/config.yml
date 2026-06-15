@@ -1,0 +1,119 @@
+# Plugin made with love and M0nst3r Energy in Romania by andrei1058
+# Website: https://andrei1058.com
+# Discord: https://discord.gg/XdJfN2X
+#  
+#  
+# Server type defines the way you want to run the plugin.
+# Available types: 
+# MULTI_ARENA - when you want to run the plugin on a singe server and have a lobby where you can select arenas.
+# BUNGEE - if you want to run multiple arenas on this server without a lobby. Players will join from a remote server using SteveSus-Connector plugin.
+# BUNGEE_LEGACY - where the server will run a single arena. Players can join directly and will be added to the game.
+server-type: MULTI_ARENA
+# Server DNS replacement for {server_name} placeholder.
+server-display-name: mc.andrei1058.com
+#  
+# This link is opened when players click on certain chat messages. When vip features are required.
+store-link: https://andrei1058.com
+#  
+# Default/ fallBack server language.
+default-locale: en
+#  
+# Useful if you want to make your servers use the same files.
+# This is compatible as well with the Connector plugin. Leave empty for default.
+custom-path:
+    # Languages folder path.
+    locales-path: ''
+    # Database folder path. Where's database.yml located?
+    database-path: ''
+    # Templates folder path.
+    templates-path: ''
+    # Directory where to get selector.yml from.
+    selector-path: ''
+    # Sounds configuration path.
+    sounds-path: ''
+    # Stats GUIs configuration path.
+    stats-path: ''
+    # Join items configuration path.
+    join-items-path: ''
+    # Teleporter configuration path.
+    teleporter-path: ''
+    # Abuse prevention configuration path.
+    abuse-prevention-path: ''
+    # Exclusion vote configuration path.
+    exclusion-vote-path: ''
+#  
+#  
+# This configuration section is used by every server type.
+common-section:
+    # Game countdowns in seconds.
+    # Game countdowns can be configured per arena as well!
+    # Just add game-countdown.start-countdown for example in the arena file.
+    game-countdown:
+        # Set this to true if you want to store player data on a database.
+        start-countdown: 70
+        # Used when the maximum amount of players is reached. Time shortener.
+        shortened-countdown: 20
+    # Should /leave command be registered?
+    register-leave-cmd: true
+    # If not overwritten trough the API, list of servers (separated by comma)
+    # where to move players when a game ends or when they use a leave cmd.
+    internal-disconnect-handler: hub, lobby
+    #  
+    # Parties configuration.
+    parties:
+        # Allow parties?
+        enable: true
+        # Default parties implementation configuration.
+        internal:
+            # Should '/x party' sub-command be registered?
+            register-sub-command: true
+            # How many seconds before removing member from a party if he disconnects? -1/ 0 for always
+            offline-tolerance: 60
+            # How many players are allowed in a party?
+            party-size-limit: 10
+    sidebar:
+        # How often should placeholders be refreshed? In server ticks.
+        placeholders-refresh-interval: 20
+        # How often should scoreboard title be refreshed? In server ticks.
+        title-refresh-interval: 10
+#  
+#  
+# This configuration section contains settings used only when your server is running in MULTI_ARENA mode.
+multi-arena-section:
+    # Location where to spawn players when they join the server.
+    spawn-point: 'null'
+#  
+#  
+# This configuration section contains settings used only when your server is running in BUNGEE mode.
+bungee-section:
+    # Server's name in bungee config.
+    server-name: notSet
+    # List of IP:PORT where to send arenas data. Do not insert the minecraft server port here.
+    lobby-sockets: 
+    - localhost:11058
+    # How often to check for new started up lobbies in seconds.
+    update-lobbies-interval: 10
+    # How often to tell remote lobbies that this server is still online and arena data is up to date. In seconds
+    ping-lobbies-interval: 5
+#  
+#  
+# This configuration section contains settings used only when your server is running in BUNGEE_LEGACY mode.
+bungee-legacy-section:
+    # How many arena re-starts before re-starting the server itself?
+    # Hint: -1 to disable or 1 to always restart.
+    games-before-restart: 1
+    # When the countdown above reaches 0 it will execute this command.
+    restart-command: restart
+#  
+# List of commands that are allowed to be used in pre-game and in-game.
+# You can allow a root command like 'party' or with sub-commands: 'party leave'.
+whitelisted-commands:
+    # Commands allowed when game status is waiting or starting.
+    pre-game: 
+    - ss
+    - lang
+    # Commands allowed during the game.
+    in-game: 
+    - ss
+    - lang
+    - party

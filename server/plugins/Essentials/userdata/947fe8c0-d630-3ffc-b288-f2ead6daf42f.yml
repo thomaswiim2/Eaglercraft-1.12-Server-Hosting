@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 0:0:0:0:0:0:0:1
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1777339403904
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1779937155084
+  login: 1779936637384
+money: '0'
+last-account-name: thomaswiim
+logoutlocation:
+  world: 9630ccbf-9808-49f0-afe8-8da71bed2e9e
+  world-name: world
+  x: 13.0
+  y: 4.0
+  z: 10.0
+  yaw: 89.4000015258789
+  pitch: 0.0
+lastlocation:
+  world: 50dcbd28-9562-4d2f-9cad-a2e15e9490b4
+  world-name: Lobby
+  x: 0.42511198953374435
+  y: 157.0
+  z: 1.4825692895524933
+  yaw: 4.950592041015625
+  pitch: 37.949974060058594

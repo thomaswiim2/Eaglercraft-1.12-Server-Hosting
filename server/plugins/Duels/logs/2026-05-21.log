@@ -1,0 +1,242 @@
+[26-05-21 02:00:49] [INFO] [DEBUG] onEnable start -> 1779328849012
+
+[26-05-21 02:00:49] [INFO] Using Economy Provider: com.earth2me.essentials.economy.vault.VaultEconomyProvider
+[26-05-21 02:00:49] [INFO] [DEBUG] Starting load of Config at 1779328849074
+[26-05-21 02:00:49] [INFO] [DEBUG] Config has been loaded. (took 23ms)
+[26-05-21 02:00:49] [INFO] [DEBUG] Starting load of Lang at 1779328849098
+[26-05-21 02:00:49] [INFO] [DEBUG] Lang has been loaded. (took 23ms)
+[26-05-21 02:00:49] [INFO] [DEBUG] Starting load of UserManagerImpl at 1779328849122
+[26-05-21 02:00:49] [INFO] [DEBUG] UserManagerImpl has been loaded. (took 0ms)
+[26-05-21 02:00:49] [INFO] [DEBUG] Starting load of GuiListener at 1779328849122
+[26-05-21 02:00:49] [INFO] [DEBUG] GuiListener has been loaded. (took 0ms)
+[26-05-21 02:00:49] [INFO] [DEBUG] Starting load of KitManagerImpl at 1779328849122
+[26-05-21 02:00:49] [INFO] KitManagerImpl: Loaded 0 kit(s).
+[26-05-21 02:00:49] [INFO] [DEBUG] KitManagerImpl has been loaded. (took 11ms)
+[26-05-21 02:00:49] [INFO] [DEBUG] Starting load of ArenaManagerImpl at 1779328849133
+[26-05-21 02:00:49] [INFO] ArenaManagerImpl: Loaded 0 arena(s).
+[26-05-21 02:00:49] [INFO] [DEBUG] ArenaManagerImpl has been loaded. (took 3ms)
+[26-05-21 02:00:49] [INFO] [DEBUG] Starting load of SettingsManager at 1779328849136
+[26-05-21 02:00:49] [INFO] [DEBUG] SettingsManager has been loaded. (took 0ms)
+[26-05-21 02:00:49] [INFO] [DEBUG] Starting load of PlayerInfoManager at 1779328849137
+[26-05-21 02:00:49] [WARNING] PlayerInfoManager: Lobby location was not set, using world's spawn location as default. Use the command /duels setlobby in-game to set the lobby location.
+[26-05-21 02:00:49] [INFO] [DEBUG] PlayerInfoManager has been loaded. (took 0ms)
+[26-05-21 02:00:49] [INFO] [DEBUG] Starting load of SpectateManagerImpl at 1779328849137
+[26-05-21 02:00:49] [INFO] [DEBUG] SpectateManagerImpl has been loaded. (took 0ms)
+[26-05-21 02:00:49] [INFO] [DEBUG] Starting load of BettingManager at 1779328849137
+[26-05-21 02:00:49] [INFO] [DEBUG] BettingManager has been loaded. (took 0ms)
+[26-05-21 02:00:49] [INFO] [DEBUG] Starting load of InventoryManager at 1779328849137
+[26-05-21 02:00:49] [INFO] [DEBUG] InventoryManager has been loaded. (took 1ms)
+[26-05-21 02:00:49] [INFO] [DEBUG] Starting load of DuelManager at 1779328849138
+[26-05-21 02:00:49] [INFO] [DEBUG] DuelManager has been loaded. (took 0ms)
+[26-05-21 02:00:49] [INFO] [DEBUG] Starting load of QueueManager at 1779328849138
+[26-05-21 02:00:49] [INFO] QueueManager: Loaded 0 queue(s).
+[26-05-21 02:00:49] [INFO] [DEBUG] QueueManager has been loaded. (took 0ms)
+[26-05-21 02:00:49] [INFO] [DEBUG] Starting load of QueueSignManagerImpl at 1779328849140
+[26-05-21 02:00:49] [INFO] QueueSignManagerImpl: Loaded 0 queue sign(s).
+[26-05-21 02:00:49] [INFO] [DEBUG] QueueSignManagerImpl has been loaded. (took 2ms)
+[26-05-21 02:00:49] [INFO] [DEBUG] Starting load of RequestManager at 1779328849142
+[26-05-21 02:00:49] [INFO] [DEBUG] RequestManager has been loaded. (took 0ms)
+[26-05-21 02:00:49] [INFO] [DEBUG] Starting load of Teleport at 1779328849142
+[26-05-21 02:00:49] [INFO] [DEBUG] Teleport has been loaded. (took 0ms)
+[26-05-21 02:00:49] [INFO] [DEBUG] Starting load of ExtensionManager at 1779328849143
+[26-05-21 02:00:49] [INFO] [DEBUG] ExtensionManager has been loaded. (took 1ms)
+[26-05-21 02:00:49] [INFO] No updates were available. You are on the latest version!
+[26-05-21 10:34:53] [INFO] [DEBUG] onEnable start -> 1779359693989
+
+[26-05-21 10:34:54] [INFO] Using Economy Provider: com.earth2me.essentials.economy.vault.VaultEconomyProvider
+[26-05-21 10:34:54] [INFO] [DEBUG] Starting load of Config at 1779359694054
+[26-05-21 10:34:54] [INFO] [DEBUG] Config has been loaded. (took 21ms)
+[26-05-21 10:34:54] [INFO] [DEBUG] Starting load of Lang at 1779359694075
+[26-05-21 10:34:54] [INFO] [DEBUG] Lang has been loaded. (took 19ms)
+[26-05-21 10:34:54] [INFO] [DEBUG] Starting load of UserManagerImpl at 1779359694094
+[26-05-21 10:34:54] [INFO] [DEBUG] UserManagerImpl has been loaded. (took 0ms)
+[26-05-21 10:34:54] [INFO] [DEBUG] Starting load of GuiListener at 1779359694094
+[26-05-21 10:34:54] [INFO] [DEBUG] GuiListener has been loaded. (took 0ms)
+[26-05-21 10:34:54] [INFO] [DEBUG] Starting load of KitManagerImpl at 1779359694094
+[26-05-21 10:34:54] [INFO] KitManagerImpl: Loaded 0 kit(s).
+[26-05-21 10:34:54] [INFO] [DEBUG] KitManagerImpl has been loaded. (took 6ms)
+[26-05-21 10:34:54] [INFO] [DEBUG] Starting load of ArenaManagerImpl at 1779359694100
+[26-05-21 10:34:54] [INFO] ArenaManagerImpl: Loaded 0 arena(s).
+[26-05-21 10:34:54] [INFO] [DEBUG] ArenaManagerImpl has been loaded. (took 2ms)
+[26-05-21 10:34:54] [INFO] [DEBUG] Starting load of SettingsManager at 1779359694102
+[26-05-21 10:34:54] [INFO] [DEBUG] SettingsManager has been loaded. (took 1ms)
+[26-05-21 10:34:54] [INFO] [DEBUG] Starting load of PlayerInfoManager at 1779359694103
+[26-05-21 10:34:54] [WARNING] PlayerInfoManager: Lobby location was not set, using world's spawn location as default. Use the command /duels setlobby in-game to set the lobby location.
+[26-05-21 10:34:54] [INFO] [DEBUG] PlayerInfoManager has been loaded. (took 0ms)
+[26-05-21 10:34:54] [INFO] [DEBUG] Starting load of SpectateManagerImpl at 1779359694104
+[26-05-21 10:34:54] [INFO] [DEBUG] SpectateManagerImpl has been loaded. (took 0ms)
+[26-05-21 10:34:54] [INFO] [DEBUG] Starting load of BettingManager at 1779359694104
+[26-05-21 10:34:54] [INFO] [DEBUG] BettingManager has been loaded. (took 0ms)
+[26-05-21 10:34:54] [INFO] [DEBUG] Starting load of InventoryManager at 1779359694104
+[26-05-21 10:34:54] [INFO] [DEBUG] InventoryManager has been loaded. (took 0ms)
+[26-05-21 10:34:54] [INFO] [DEBUG] Starting load of DuelManager at 1779359694105
+[26-05-21 10:34:54] [INFO] [DEBUG] DuelManager has been loaded. (took 0ms)
+[26-05-21 10:34:54] [INFO] [DEBUG] Starting load of QueueManager at 1779359694105
+[26-05-21 10:34:54] [INFO] QueueManager: Loaded 0 queue(s).
+[26-05-21 10:34:54] [INFO] [DEBUG] QueueManager has been loaded. (took 1ms)
+[26-05-21 10:34:54] [INFO] [DEBUG] Starting load of QueueSignManagerImpl at 1779359694106
+[26-05-21 10:34:54] [INFO] QueueSignManagerImpl: Loaded 0 queue sign(s).
+[26-05-21 10:34:54] [INFO] [DEBUG] QueueSignManagerImpl has been loaded. (took 1ms)
+[26-05-21 10:34:54] [INFO] [DEBUG] Starting load of RequestManager at 1779359694107
+[26-05-21 10:34:54] [INFO] [DEBUG] RequestManager has been loaded. (took 0ms)
+[26-05-21 10:34:54] [INFO] [DEBUG] Starting load of Teleport at 1779359694107
+[26-05-21 10:34:54] [INFO] [DEBUG] Teleport has been loaded. (took 1ms)
+[26-05-21 10:34:54] [INFO] [DEBUG] Starting load of ExtensionManager at 1779359694108
+[26-05-21 10:34:54] [INFO] [DEBUG] ExtensionManager has been loaded. (took 0ms)
+[26-05-21 10:34:55] [INFO] No updates were available. You are on the latest version!
+[26-05-21 12:25:25] [INFO] [DEBUG] onDisable start -> 1779366325162
+
+[26-05-21 12:25:25] [INFO] [DEBUG] Starting unload of ExtensionManager at 1779366325166
+[26-05-21 12:25:25] [INFO] [DEBUG] ExtensionManager has been unloaded. (took 0ms)
+[26-05-21 12:25:25] [INFO] [DEBUG] Starting unload of Teleport at 1779366325166
+[26-05-21 12:25:25] [INFO] [DEBUG] Teleport has been unloaded. (took 0ms)
+[26-05-21 12:25:25] [INFO] [DEBUG] Starting unload of RequestManager at 1779366325166
+[26-05-21 12:25:25] [INFO] [DEBUG] RequestManager has been unloaded. (took 0ms)
+[26-05-21 12:25:25] [INFO] [DEBUG] Starting unload of QueueSignManagerImpl at 1779366325166
+[26-05-21 12:25:25] [INFO] [DEBUG] QueueSignManagerImpl has been unloaded. (took 0ms)
+[26-05-21 12:25:25] [INFO] [DEBUG] Starting unload of QueueManager at 1779366325166
+[26-05-21 12:25:25] [INFO] [DEBUG] QueueManager has been unloaded. (took 1ms)
+[26-05-21 12:25:25] [INFO] [DEBUG] Starting unload of DuelManager at 1779366325167
+[26-05-21 12:25:25] [INFO] [DEBUG] DuelManager has been unloaded. (took 0ms)
+[26-05-21 12:25:25] [INFO] [DEBUG] Starting unload of InventoryManager at 1779366325167
+[26-05-21 12:25:25] [INFO] [DEBUG] InventoryManager has been unloaded. (took 0ms)
+[26-05-21 12:25:25] [INFO] [DEBUG] Starting unload of BettingManager at 1779366325167
+[26-05-21 12:25:25] [INFO] [DEBUG] BettingManager has been unloaded. (took 0ms)
+[26-05-21 12:25:25] [INFO] [DEBUG] Starting unload of SpectateManagerImpl at 1779366325167
+[26-05-21 12:25:25] [INFO] [DEBUG] SpectateManagerImpl has been unloaded. (took 0ms)
+[26-05-21 12:25:25] [INFO] [DEBUG] Starting unload of PlayerInfoManager at 1779366325167
+[26-05-21 12:25:25] [INFO] [DEBUG] PlayerInfoManager has been unloaded. (took 0ms)
+[26-05-21 12:25:25] [INFO] [DEBUG] Starting unload of SettingsManager at 1779366325167
+[26-05-21 12:25:25] [INFO] [DEBUG] SettingsManager has been unloaded. (took 0ms)
+[26-05-21 12:25:25] [INFO] [DEBUG] Starting unload of ArenaManagerImpl at 1779366325167
+[26-05-21 12:25:25] [INFO] [DEBUG] ArenaManagerImpl has been unloaded. (took 0ms)
+[26-05-21 12:25:25] [INFO] [DEBUG] Starting unload of KitManagerImpl at 1779366325167
+[26-05-21 12:25:25] [INFO] [DEBUG] KitManagerImpl has been unloaded. (took 1ms)
+[26-05-21 12:25:25] [INFO] [DEBUG] Starting unload of GuiListener at 1779366325168
+[26-05-21 12:25:25] [INFO] [DEBUG] GuiListener has been unloaded. (took 0ms)
+[26-05-21 12:25:25] [INFO] [DEBUG] Starting unload of UserManagerImpl at 1779366325169
+[26-05-21 12:25:25] [INFO] [DEBUG] UserManagerImpl has been unloaded. (took 0ms)
+[26-05-21 12:25:25] [INFO] [DEBUG] Starting unload of Lang at 1779366325169
+[26-05-21 12:25:25] [INFO] [DEBUG] Lang has been unloaded. (took 0ms)
+[26-05-21 12:25:25] [INFO] [DEBUG] Starting unload of Config at 1779366325169
+[26-05-21 12:25:25] [INFO] [DEBUG] Config has been unloaded. (took 0ms)
+[26-05-21 12:25:25] [INFO] [DEBUG] unload done (took 7ms)
+[26-05-21 12:25:25] [INFO] [DEBUG] Log#clearSources done (took 0ms)
+[26-05-21 12:26:13] [INFO] [DEBUG] onEnable start -> 1779366373306
+
+[26-05-21 12:26:13] [INFO] Using Economy Provider: com.earth2me.essentials.economy.vault.VaultEconomyProvider
+[26-05-21 12:26:13] [INFO] [DEBUG] Starting load of Config at 1779366373434
+[26-05-21 12:26:13] [INFO] [DEBUG] Config has been loaded. (took 71ms)
+[26-05-21 12:26:13] [INFO] [DEBUG] Starting load of Lang at 1779366373505
+[26-05-21 12:26:13] [INFO] [DEBUG] Lang has been loaded. (took 88ms)
+[26-05-21 12:26:13] [INFO] [DEBUG] Starting load of UserManagerImpl at 1779366373593
+[26-05-21 12:26:13] [INFO] [DEBUG] UserManagerImpl has been loaded. (took 5ms)
+[26-05-21 12:26:13] [INFO] [DEBUG] Starting load of GuiListener at 1779366373600
+[26-05-21 12:26:13] [INFO] [DEBUG] GuiListener has been loaded. (took 2ms)
+[26-05-21 12:26:13] [INFO] [DEBUG] Starting load of KitManagerImpl at 1779366373602
+[26-05-21 12:26:13] [INFO] KitManagerImpl: Loaded 0 kit(s).
+[26-05-21 12:26:13] [INFO] [DEBUG] KitManagerImpl has been loaded. (took 14ms)
+[26-05-21 12:26:13] [INFO] [DEBUG] Starting load of ArenaManagerImpl at 1779366373616
+[26-05-21 12:26:13] [INFO] ArenaManagerImpl: Loaded 0 arena(s).
+[26-05-21 12:26:13] [INFO] [DEBUG] ArenaManagerImpl has been loaded. (took 2ms)
+[26-05-21 12:26:13] [INFO] [DEBUG] Starting load of SettingsManager at 1779366373618
+[26-05-21 12:26:13] [INFO] [DEBUG] SettingsManager has been loaded. (took 0ms)
+[26-05-21 12:26:13] [INFO] [DEBUG] Starting load of PlayerInfoManager at 1779366373618
+[26-05-21 12:26:13] [WARNING] PlayerInfoManager: Lobby location was not set, using world's spawn location as default. Use the command /duels setlobby in-game to set the lobby location.
+[26-05-21 12:26:13] [INFO] [DEBUG] PlayerInfoManager has been loaded. (took 3ms)
+[26-05-21 12:26:13] [INFO] [DEBUG] Starting load of SpectateManagerImpl at 1779366373621
+[26-05-21 12:26:13] [INFO] [DEBUG] SpectateManagerImpl has been loaded. (took 0ms)
+[26-05-21 12:26:13] [INFO] [DEBUG] Starting load of BettingManager at 1779366373621
+[26-05-21 12:26:13] [INFO] [DEBUG] BettingManager has been loaded. (took 0ms)
+[26-05-21 12:26:13] [INFO] [DEBUG] Starting load of InventoryManager at 1779366373621
+[26-05-21 12:26:13] [INFO] [DEBUG] InventoryManager has been loaded. (took 0ms)
+[26-05-21 12:26:13] [INFO] [DEBUG] Starting load of DuelManager at 1779366373621
+[26-05-21 12:26:13] [INFO] [DEBUG] DuelManager has been loaded. (took 0ms)
+[26-05-21 12:26:13] [INFO] [DEBUG] Starting load of QueueManager at 1779366373621
+[26-05-21 12:26:13] [INFO] QueueManager: Loaded 0 queue(s).
+[26-05-21 12:26:13] [INFO] [DEBUG] QueueManager has been loaded. (took 3ms)
+[26-05-21 12:26:13] [INFO] [DEBUG] Starting load of QueueSignManagerImpl at 1779366373624
+[26-05-21 12:26:13] [INFO] QueueSignManagerImpl: Loaded 0 queue sign(s).
+[26-05-21 12:26:13] [INFO] [DEBUG] QueueSignManagerImpl has been loaded. (took 3ms)
+[26-05-21 12:26:13] [INFO] [DEBUG] Starting load of RequestManager at 1779366373627
+[26-05-21 12:26:13] [INFO] [DEBUG] RequestManager has been loaded. (took 0ms)
+[26-05-21 12:26:13] [INFO] [DEBUG] Starting load of Teleport at 1779366373627
+[26-05-21 12:26:13] [INFO] [DEBUG] Teleport has been loaded. (took 0ms)
+[26-05-21 12:26:13] [INFO] [DEBUG] Starting load of ExtensionManager at 1779366373627
+[26-05-21 12:26:13] [INFO] [DEBUG] ExtensionManager has been loaded. (took 81ms)
+[26-05-21 12:26:15] [INFO] No updates were available. You are on the latest version!
+[26-05-21 12:26:19] [SEVERE] UserManagerImpl: An error occured while loading userdata of thomaswiim!
+com.fasterxml.jackson.databind.exc.MismatchedInputException: No content to map due to end-of-input
+ at [Source: (InputStreamReader); line: 1, column: 0]
+	at com.fasterxml.jackson.databind.exc.MismatchedInputException.from(MismatchedInputException.java:59)
+	at com.fasterxml.jackson.databind.ObjectMapper._initForReading(ObjectMapper.java:4765)
+	at com.fasterxml.jackson.databind.ObjectMapper._readMapAndClose(ObjectMapper.java:4667)
+	at com.fasterxml.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:3642)
+	at me.realized.duels.data.UserManagerImpl.tryLoad(UserManagerImpl.java:259)
+	at me.realized.duels.data.UserManagerImpl.lambda$on$32(UserManagerImpl.java:313)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftTask.run(CraftTask.java:64)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:52)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+[26-05-21 12:26:19] [SEVERE] UserManagerImpl: An error occured while loading userdata of thomaswiim!
+com.fasterxml.jackson.databind.exc.MismatchedInputException: No content to map due to end-of-input
+ at [Source: (InputStreamReader); line: 1, column: 0]
+	at com.fasterxml.jackson.databind.exc.MismatchedInputException.from(MismatchedInputException.java:59)
+	at com.fasterxml.jackson.databind.ObjectMapper._initForReading(ObjectMapper.java:4765)
+	at com.fasterxml.jackson.databind.ObjectMapper._readMapAndClose(ObjectMapper.java:4667)
+	at com.fasterxml.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:3642)
+	at me.realized.duels.data.UserManagerImpl.tryLoad(UserManagerImpl.java:259)
+	at me.realized.duels.data.UserManagerImpl.lambda$on$32(UserManagerImpl.java:313)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftTask.run(CraftTask.java:64)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:52)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+[26-05-21 12:26:19] [SEVERE] UserManagerImpl: An error occured while loading userdata of thomaswiim!
+com.fasterxml.jackson.databind.exc.MismatchedInputException: No content to map due to end-of-input
+ at [Source: (InputStreamReader); line: 1, column: 0]
+	at com.fasterxml.jackson.databind.exc.MismatchedInputException.from(MismatchedInputException.java:59)
+	at com.fasterxml.jackson.databind.ObjectMapper._initForReading(ObjectMapper.java:4765)
+	at com.fasterxml.jackson.databind.ObjectMapper._readMapAndClose(ObjectMapper.java:4667)
+	at com.fasterxml.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:3642)
+	at me.realized.duels.data.UserManagerImpl.tryLoad(UserManagerImpl.java:259)
+	at me.realized.duels.data.UserManagerImpl.lambda$on$32(UserManagerImpl.java:313)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftTask.run(CraftTask.java:64)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:52)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+[26-05-21 12:26:19] [SEVERE] UserManagerImpl: An error occured while loading userdata of thomaswiim!
+com.fasterxml.jackson.databind.exc.MismatchedInputException: No content to map due to end-of-input
+ at [Source: (InputStreamReader); line: 1, column: 0]
+	at com.fasterxml.jackson.databind.exc.MismatchedInputException.from(MismatchedInputException.java:59)
+	at com.fasterxml.jackson.databind.ObjectMapper._initForReading(ObjectMapper.java:4765)
+	at com.fasterxml.jackson.databind.ObjectMapper._readMapAndClose(ObjectMapper.java:4667)
+	at com.fasterxml.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:3642)
+	at me.realized.duels.data.UserManagerImpl.tryLoad(UserManagerImpl.java:259)
+	at me.realized.duels.data.UserManagerImpl.lambda$on$32(UserManagerImpl.java:313)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftTask.run(CraftTask.java:64)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:52)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+[26-05-21 12:26:19] [SEVERE] UserManagerImpl: An error occured while loading userdata of thomaswiim!
+com.fasterxml.jackson.databind.exc.MismatchedInputException: No content to map due to end-of-input
+ at [Source: (InputStreamReader); line: 1, column: 0]
+	at com.fasterxml.jackson.databind.exc.MismatchedInputException.from(MismatchedInputException.java:59)
+	at com.fasterxml.jackson.databind.ObjectMapper._initForReading(ObjectMapper.java:4765)
+	at com.fasterxml.jackson.databind.ObjectMapper._readMapAndClose(ObjectMapper.java:4667)
+	at com.fasterxml.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:3642)
+	at me.realized.duels.data.UserManagerImpl.tryLoad(UserManagerImpl.java:259)
+	at me.realized.duels.data.UserManagerImpl.lambda$on$32(UserManagerImpl.java:313)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftTask.run(CraftTask.java:64)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:52)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)

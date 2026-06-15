@@ -1,0 +1,19 @@
+# Plugin made with love and M0nst3r Energy in Romania by andrei1058
+# Website: https://andrei1058.com
+# Discord: https://discord.gg/XdJfN2X
+#  
+# Database information is not a must.
+# Set this to true if you want to store player data on a database.
+enabled: false
+# Database host address.
+host: localhost
+# Database host address.
+port: 3306
+# Database SSL/ TSL encryption.
+ssl: false
+# Database name.
+name: myDatabase
+# Database user.
+user: notRoot
+# Database user password.
+password: somethingIntelligent

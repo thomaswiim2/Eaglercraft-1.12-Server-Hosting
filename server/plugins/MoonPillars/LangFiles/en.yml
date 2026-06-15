@@ -1,0 +1,632 @@
+# These settings are used to show Title messages!
+Settings:
+  FadeIn: 10
+  Stay: 70
+  FadeOut: 20
+
+Report:
+  Usage:
+    Text: "&cUsage: /report <player> <reason>"
+    Type: CHAT
+  Player-Not-Found:
+    Text: "&cPlayer %s was not found."
+    Type: CHAT
+  Cannot-Report-Self:
+    Text: "&cYou cannot report yourself."
+    Type: CHAT
+  Invalid-Reason:
+    Text: "&c'%s' is not a valid reason. Use tab completion to see valid reasons."
+    Type: CHAT
+  Success:
+    Text: "&aYou have successfully reported %s for %s."
+    Type: CHAT
+  Cooldown:
+    Text: "&cYou have already reported %s for this reason recently. Please wait %s before reporting again."
+    Type: CHAT
+  Not-Found:
+    Text: "&cReport #%s could not be found."
+    Type: CHAT
+  Already-Closed:
+    Text: "&cReport #%s is already closed."
+    Type: CHAT
+  Closed-Success:
+    Text: "&aReport #%s for %s has been closed successfully."
+    Type: CHAT
+  Your-Report-Closed:
+    Text: "&6Your report against %s (ID: %s) has been handled by a staff member."
+    Type: CHAT
+  Admin:
+    Reset-Cooldown:
+      Text: "&aReport cooldown has been reset for that player."
+      Type: CHAT
+    Reopen-Report:
+      Text: "&aReport #%s has been reopened."
+      Type: CHAT
+
+Report-Commands:
+  Permissions-Denied:
+    Text: "&cYou don't have permission to use this command."
+    Type: CHAT
+  Report-Header:
+    Text: "&6===== Report System =====&r"
+    Type: CHAT
+  Report-Help:
+    - "&6/report <player> <reason> &7- Report a player"
+    - "&6/checkreports list [page] &7- List all reports"
+    - "&6/checkreports view <id> &7- View report details"
+    - "&6/checkreports close <id> &7- Close a report"
+    - "&6/checkreports pending &7- Show pending reports"
+    - "&6/checkreports reopen <id> &7- Reopen a closed report (Admin)"
+    - "&6/checkreports reset <player> &7- Reset report cooldowns (Admin)"
+
+Report-Notifications:
+  New-Report:
+    Text: "&c[Report] &6%s &7reported &6%s &7for &6%s &7(ID: &6%s&7)"
+    Type: CHAT
+  Report-Closed:
+    Text: "&c[Report] &7Report #&6%s &7has been closed by &6%s"
+    Type: CHAT
+  Report-Reopened:
+    Text: "&c[Report] &7Report #&6%s &7has been reopened by &6%s"
+    Type: CHAT
+  Staff-Join:
+    Text: "&6There are %s pending reports. Use /checkreports pending to view them."
+    Type: CHAT
+
+
+Commands:
+  Invalid-Number:
+    Text: "§cPlease enter a valid positive number."
+    Type: CHAT
+  Cooldown:
+    Text: '&cThis command is on cooldown! You need to wait {seconds} seconds before using this again!'
+    Type: CHAT
+  Permissions-Denied:
+    Text: '&cYou do not have the permissions for this command!'
+    Type: CHAT
+  Spectate-No-Game:
+    Text: '&c{target} is not in a game!'
+    Type: CHAT
+  Spectating-Game:
+    Text: '&eYou started spectating Game: {gameid}'
+    Type: CHAT
+  Spectating-Player:
+    Text: '&eYou started spectating player: {target}'
+    Type: CHAT
+  Spectate-Is-Player:
+    Text: '&cYou can''t spectate yourself!'
+    Type: CHAT
+  Invalid-Target:
+    Text: '&c{target} is not a player!'
+    Type: CHAT
+  SpectateUsage:
+    Text: '&cUsage, /spectate {Player/GameID}'
+    Type: CHAT
+
+  Setup-Area:
+    Unknown-Usage:
+      Text: '&cPlease use /mpa setup {name}'
+      Type: CHAT
+    Area-Created:
+      Text: '&aNew Area successfully created!'
+      Type: CHAT
+    Edit-Mode:
+      Text: '&cYou are already editing a map!'
+      Type: CHAT
+    Area-Found:
+      Text: '&cArea found with the same name! Please edit it instead of creating a new one!'
+      Type: CHAT
+
+  Import-Cage:
+    Imported-UnSuccessful:
+      Text: '&cError while trying to import cage: {name}'
+      Type: CHAT
+    Imported-Successful:
+      Text: '&aImported the cage {name} successfully!'
+      Type: CHAT
+    Unknown-Usage:
+      Text: '&cPlease use /mpa importcage {name}'
+      Type: CHAT
+
+  Give-Shards:
+    Unknown-Usage:
+      Text: '&cPlease use /mpa giveshards {name} {amount}'
+      Type: CHAT
+    Invalid-Amount:
+      Text: '&cPlease use a numeric amount of shards!'
+      Type: CHAT
+    Added-Shards:
+      Text: '&aSuccessfully gave {amount} shards to {player}!'
+      Type: CHAT
+    Player-Not-Online:
+      Text: '&cThe player {player} is not online!'
+      Type: CHAT
+
+  Give-XP:
+    Unknown-Usage:
+      Text: '&cPlease use /mpa givexp {name} {amount}'
+      Type: CHAT
+    Invalid-Amount:
+      Text: '&cPlease use a numeric amount of XP!'
+      Type: CHAT
+    Added-XP:
+      Text: '&aSuccessfully gave {amount} XP to {player}!'
+      Type: CHAT
+    Player-Not-Online:
+      Text: '&cThe player {player} is not online!'
+      Type: CHAT
+
+  Give-Cosmetic:
+    Unknown-Usage:
+      Text: '&cPlease use /mpa givecosmetic <Name> <Section> <ID>'
+      Type: CHAT
+    Added-Cosmetic:
+      Text: '&aCosmetic has successfully been added to the player''s collection!'
+      Type: CHAT
+    Player-Not-Online:
+      Text: '&cThe player {player} is not online!'
+      Type: CHAT
+    Unknown-Section:
+      Text: '&cSection not found! Choose between <Cages,Win,Kill,Bow>'
+      Type: CHAT
+    Unknown-ID:
+      Text: '&cID Not found!'
+      Type: CHAT
+
+  Select-Cosmetic:
+    Unknown-Usage:
+      Text: '&cPlease use /mpa selectcosmetic <Name> <Section> <ID>'
+      Type: CHAT
+    Selected-Cosmetic:
+      Text: '&aCosmetic has successfully been selected for the player!'
+      Type: CHAT
+    Player-Not-Online:
+      Text: '&cThe player {player} is not online!'
+      Type: CHAT
+    Unknown-Section:
+      Text: '&cSection not found! Choose between <Cages,Win,Kill,Bow>'
+      Type: CHAT
+    Unknown-ID:
+      Text: '&cID Not found!'
+      Type: CHAT
+
+  Cosmetic-Events:
+    Cosmetic-Selected:
+      Text: '&aYou''ve selected the cosmetic!'
+      Type: CHAT
+    Player-Dont-Own:
+      Text: '&cYou do not own this cosmetic!'
+      Type: CHAT
+    Bought-Success:
+      Text: '&aYou successfully bought the cosmetic!'
+      Type: CHAT
+    Bought-UnSuccess:
+      Text: '&cYou do not have enough shards to buy this cosmetic!'
+      Type: CHAT
+
+# All Game Messages!
+Games:
+  Forced-End-Game:
+    Text: '&cGame has been Force-Ended! No Rewards are given!'
+    Type: CHAT
+  Already-In-Game:
+    Text: '&cYou are already in a game!'
+    Type: CHAT
+  Not-Party-Owner:
+    Text: '&cYou are not the party owner!'
+    Type: CHAT
+  Failed-To-Join:
+    Text: '&cFailed to join the game! Please try again later!'
+    Type: CHAT
+  No-Available-Games:
+    Text: '&cThere are no available games to join!'
+    Type: CHAT
+  Forced-Kicked:
+    Text: '&cYou''ve been Forced-Kicked from the game!'
+    Type: CHAT
+  Teleported-World:
+    Text: '&aYou''ve been teleported to the game world!'
+    Type: CHAT
+  Teleported-Cage:
+    Text: '&aYou''ve been teleported to the cage!'
+    Type: CHAT
+  No-Active-Games:
+    Text: '&cThere are no active games at the moment!'
+    Type: CHAT
+  Game-Not-Found:
+    Text: '&c{gameid} not found!'
+    Type: CHAT
+  Max-Games-Limit:
+    Text: '&cThe server has reached the max-games limit!'
+    Type: CHAT
+  Not-Enough-Players:
+    Text: '&cThe game does not have enough players to start!'
+    Type: CHAT
+  Map-Block:
+    Text: '&cYou can''t break a block that isn''t placed by a player!'
+    Type: CHAT
+  Player-Not-In-Game:
+    Text: '&cYou are not in a game!'
+    Type: CHAT
+  Player-Is-In-Game:
+    Text: '&cYou are already in a game!'
+    Type: CHAT
+  Player-Not-Party-Owner:
+    Text: '&cOnly the party owner can join a game.'
+    Type: CHAT
+  No-Players-Left:
+    Text: '&cThere are no players left in the game! Game {gameid} has been ended!'
+  No-Game-Found:
+    Text: '&cWe did not find a game! Try again later!'
+    Type: CHAT
+  Game-Is-Started:
+    Text: '&cThe game has already been started!'
+    Type: CHAT
+  Game-Not-Started:
+    Text: '&cThe game is not started yet!'
+    Type: CHAT
+  Game-Failed:
+    Text: '&cA fatal error occurred, please try again later!'
+    Type: CHAT
+  Joined-Game:
+    Text: '&eYou have been send to &6{gameid}'
+    Type: CHAT
+  Build-Limit:
+    Text: '&cYou cannot build above the build limit!'
+    Type: CHAT
+  Range-Limit:
+    Text: '&cYou cannot build outside the map!'
+    Type: CHAT
+  Game-Has-Started:
+    Text: '&aThe game has started!'
+    Type: CHAT
+  Player-Died:
+    Text: '&c{player} died! {amount} players are still in the game!'
+    Type: CHAT
+  Player-Won:
+    Text: '&a{player} won the game!'
+    Type: CHAT
+  Player-Left:
+    Text: '&c{player} left the game!'
+    Type: CHAT
+  Left-Game:
+    Text: '&cYou left the game!'
+    Type: CHAT
+  Starting-Teleport:
+    Text: '&eYou will be teleported to your cage in {time}'
+    Type: HOTBAR
+  Starting-Game:
+    Text: '&eThe game will start in {time}'
+    Type: TITLE
+  Time-Left:
+    Text: '&eThe game will end in {time}'
+    Type: HOTBAR
+  Border-Shrinking:
+    Text: '&eThe border is shrinking! &6{time} &eleft until the border is closed!'
+    Type: HOTBAR
+  Team-Died:
+    Text: '&c{team} has lost all the players!'
+    Type: CHAT
+  Team-Won:
+    Text: '&c{team} Won the game!'
+    Type: CHAT
+  Border-Shrink-End:
+    Text: '&cThe border has stopped shrinking. The game will end in 5 seconds.'
+    Type: CHAT
+  Spectators-Hide:
+    Text: '§7Spectators are now §chidden§7.'
+    Type: CHAT
+  Spectators-Show:
+    Text: '§7Spectators are now §avisible§7.'
+    Type: CHAT
+
+# All Party Messages!
+Party:
+  No-Ban-Permission:
+    Text: '&cYou do not have permission to ban players from the party.'
+    Type: CHAT
+  No-Partyinfo-Permission:
+    Text: '&cYou do not have permission to view party information.'
+    Type: CHAT
+  No-Accept-Permission:
+    Text: '&cYou do not have permission to accept party invites.'
+    Type: CHAT
+  No-Create-Permission:
+    Text: '&cYou do not have permission to create a party.'
+    Type: CHAT
+  No-Disband-Permission:
+    Text: '&cYou do not have permission to disband the party.'
+    Type: CHAT
+  invite-usage:
+    Text: '&cUsage: /party invite <player>'
+    Type: CHAT
+  No-Invite-Permission:
+    Text: '&cYou do not have permission to invite players to the party.'
+    Type: CHAT
+  join-usage:
+    Text: '&cUsage: /party join <player>'
+    Type: CHAT
+  No-Join-Permission:
+    Text: '&cYou do not have permission to join parties.'
+    Type: CHAT
+  kick-usage:
+    Text: '&cUsage: /party kick <player>'
+    Type: CHAT
+  No-Kick-Permission:
+    Text: '&cYou do not have permission to kick players from the party.'
+    Type: CHAT
+  No-Leave-Permission:
+    Text: '&cYou do not have permission to leave the party.'
+    Type: CHAT
+  setLeader-usage:
+    Text: '&cUsage: /party setLeader <player>'
+    Type: CHAT
+  No-SetLeader-Permission:
+    Text: '&cYou do not have permission to set the party leader.'
+    Type: CHAT
+  setpublic-usage:
+    Text: '&cUsage: /party setpublic <true|false>'
+    Type: CHAT
+  No-SetPublic-Permission:
+    Text: '&cYou do not have permission to set the party public.'
+    Type: CHAT
+  unban-usage:
+    Text: '&cUsage: /party unban <player>'
+    Type: CHAT
+  No-Unban-Permission:
+    Text: '&cYou do not have permission to unban players from the party.'
+    Type: CHAT
+  No-Warp-Permission:
+    Text: '&cYou do not have permission to warp to the party game.'
+    Type: CHAT
+  ban-usage:
+    Text: '&cUsage: /party ban <player>'
+    Type: CHAT
+  create-usage:
+    Text: '&cUsage: /party create'
+    Type: CHAT
+  Invite-Already-In-Other-Party:
+    Text: '&c{invitedPlayer} is already in another party!'
+    Type: CHAT
+  Owner-Not-Found:
+    Text: '&cParty owner not found.'
+    Type: CHAT
+  Player-Not-Found:
+    Text: '&cPlayer not found.'
+    Type: CHAT
+  Promoted-New-Leader:
+    Text: '&aYou have promoted {newOwner} to party leader.'
+    Type: CHAT
+  Promoted-To-Leader:
+    Text: '&aYou have been promoted to party leader.'
+    Type: CHAT
+  Other-Player-Not-In-Party:
+    Text: '&c{player} is not in a party.'
+    Type: CHAT
+  Not-In-Party:
+    Text: '&cYou are not in a party.'
+    Type: CHAT
+  Not-Owner:
+    Text: '&cYou are not the party owner.'
+    Type: CHAT
+  Set-To-Public:
+    Text: '&aYour party is now public.'
+    Type: CHAT
+  Set-To-Private:
+    Text: '&cYour party is now private.'
+    Type: CHAT
+  Cannot-Leave-Own-Party:
+    Text: '&cYou cannot leave your own party.'
+    Type: CHAT
+  Left-Party:
+    Text: '&aYou have left the party.'
+    Type: CHAT
+  Member-Left-Party:
+    Text: '&c{player} has left the party.'
+    Type: CHAT
+  Error-Occurred:
+    Text: '&cAn error occurred. Report it to Kloppie74 with ID #709.'
+    Type: CHAT
+  In-Game-Cannot-Spectate:
+    Text: '&cYou are in a game! You cannot spectate another game.'
+    Type: CHAT
+  Cannot-Ban-Owner:
+    Text: '&cYou cannot ban the party owner.'
+    Type: CHAT
+  Banned-Player:
+    Text: '&aYou have banned {target} from the party.'
+    Type: CHAT
+  Banned-By-Player:
+    Text: '&cYou have been banned from the party by {player}.'
+    Type: CHAT
+  Cannot-Kick-Owner:
+    Text: '&cYou cannot kick the party owner.'
+    Type: CHAT
+  Kicked-Player:
+    Text: '&a{target} has been kicked from the party.'
+    Type: CHAT
+  Kicked-By-Player:
+    Text: '&cYou have been kicked from the party by {player}.'
+    Type: CHAT
+  Disbanded:
+    Text: '&cThe party has been disbanded.'
+    Type: CHAT
+  Unbanned-Player:
+    Text: '&a{target} has been unbanned from the party.'
+    Type: CHAT
+  Unbanned-By-Player:
+    Text: '&aYou have been unbanned from the party by {player}.'
+    Type: CHAT
+  Invite-Banned-Player:
+    Text: '&c{invitedPlayer} is banned from the party.'
+    Type: CHAT
+  Invite-Already-In-Party:
+    Text: '&c{invitedPlayer} is already in the party.'
+    Type: CHAT
+  Invited-To-Party:
+    Text: '&aYou have been invited to the party by {player}.'
+    Type: CHAT
+  Invited-Player:
+    Text: '&aYou have invited {invitedPlayer} to the party.'
+    Type: CHAT
+  No-Pending-Invites:
+    Text: '&cYou have no pending party invites.'
+    Type: CHAT
+  Not-Invited:
+    Text: '&cYou are not invited to this party!'
+    Type: CHAT
+  Already-In-Party:
+    Text: '&cYou are already in a party.'
+    Type: CHAT
+  Full:
+    Text: '&cThe party is full.'
+    Type: CHAT
+  Member-Joined-Party:
+    Text: '&a{player} has joined the party.'
+    Type: CHAT
+  Joined-Party:
+    Text: '&aYou have joined the party of {PartyOwner}.'
+    Type: CHAT
+  Not-Public:
+    Text: '&cThis party is not public.'
+    Type: CHAT
+  Banned-From-Party:
+    Text: '&cYou are banned from this party.'
+    Type: CHAT
+  Joined-Public-Party:
+    Text: '&aYou have joined the public party.'
+    Type: CHAT
+  Created-New-Party:
+    Text: '&aYou have created a new party.'
+    Type: CHAT
+  Usage:
+    - '&7&l&m-----==&r&7&l[ #AECCFFParty &r&7&l]&7&l&m==-----'
+    - '&7'
+    - '&7Available Commands:'
+    - '#7CAAF9/party &7- #AECCFFPrimary command'
+    - '#7CAAF9/party create <Name> &7- #AECCFFCreate a new party'
+    - '#7CAAF9/party invite <PlayerName> &7- #AECCFFInvite a player to your party'
+    - '#7CAAF9/party join <PartyID> &7- #AECCFFJoin an open party'
+    - '#7CAAF9/party accept &7- #AECCFFAccept a party invitation'
+    - '#7CAAF9/party information &7- #AECCFFView your party information'
+    - '#7CAAF9/party setleader <PlayerName> &7- #AECCFFTransfer party leadership'
+    - '#7CAAF9/party setpublic <True/False> &7- #AECCFFSet your party to public or private'
+    - '#7CAAF9/party kick <PlayerName> &7- #AECCFFKick a player from your party'
+    - '#7CAAF9/party ban <PlayerName> &7- #AECCFFBan a player from your party'
+    - '#7CAAF9/party unban <PlayerName> &7- #AECCFFUnban a player from your party'
+    - '#7CAAF9/party leave &7- #AECCFFLeave your party'
+    - '#7CAAF9/party disband &7- #AECCFFDisband your party'
+    - '&7'
+  Information:
+    - '&7-----==[ Party Information &7]==-----'
+    - '&7'
+    - '#7CAAF9Party Owner &7- #AECCFF%partyowner%'
+    - '#7CAAF9Party is Public &7- #AECCFF%ispublic%'
+    - '#7CAAF9Party Member Count &7- #AECCFF%membercount%&7/#AECCFF%maxmembers%'
+    - '#7CAAF9Party Members &7- #AECCFF%members%'
+    - '#7CAAF9Party Banned Users &7- #AECCFF%banned%'
+    - '&7'
+
+
+Events:
+  Voting:
+    Messages:
+      Tie: "§3§l[Pillars] §8§l[ §b§lVOTE §8§l]§r §eThere was a tie between: §6{modes}"
+      TieChosen: "§3§l[Pillars] §8§l[ §b§lVOTE §8§l]§r §eRandomly chosen: §6{mode}"
+      NoVoters: "§3§l[Pillars] §7No one voted for this mode."
+      VotedBy: "§3§l[Pillars] §7Voted by: §f{voters}"
+      ModeActivated: "§3§l[Pillars] §8§l[ §b§lVOTE §8§l]§r §aThe §6{mode} §amode has been activated!"
+      Explanation:
+        FloorisLava: "§3§l[Pillars] §7§oThe floor slowly turns into lava. Stay above it!"
+        ElytraMode: "§3§l[Pillars] §7§oYou have received an elytra to fly!"
+        NoFallMode: "§3§l[Pillars] §7§oYou now have slow falling. No fall damage!"
+        1HeartMode: "§3§l[Pillars] §7§oYou only have 1 heart. Be careful!"
+        DoubleHP: "§3§l[Pillars] §7§oYou now have 20 hearts!"
+        PlayerSwap: "§3§l[Pillars] §7§oPlayers swap positions every 30 seconds!"
+        InventorySwap: "§3§l[Pillars] §7§oInventories swap every 30 seconds!"
+        Default: "§3§l[Pillars] §7§oThis special mode changes your gameplay experience!"
+      InventorySwapped: "§6Your inventory has been swapped with §e{player}§6!"
+      InventoryLucky: "§6You were lucky! No inventory swap for you."
+      InventorySwapTriggered: "§cInventory swap§6 activated!"
+      PositionSwapped: "§6Your position has been swapped with §e{player}§6!"
+      PositionLucky: "§6You were lucky! No position swap for you."
+      PlayerSwapTriggered: "§cPlayer swap§6 activated!"
+      WorldNotFound: "Could not find world for game ID: {gameID}"
+      GameIDNotFound: "Could not find a game ID for player: {player}"
+    Menu:
+      Title: "§b§lVote for a Game Mode"
+      Votes: "§7Current votes: §e{votes}"
+      ClickToVote: "§eClick to vote!"
+      Voted: "§a§lYou've voted for §e{mode} §a§l(§e{votes} votes§a§l)"
+      FloorisLava:
+        Name: "§6Floor is Lava"
+        Lore:
+          - "§7The floor will turn to lava"
+          - "§7rising slowly from the bottom"
+          - "§8---------------------"
+          - "§3§lMAC §7rank required"
+      ElytraMode:
+        Name: "§bElytra Mode"
+        Lore:
+          - "§7Everyone gets an elytra"
+          - "§7with Curse of Binding"
+          - "§8---------------------"
+          - "§a§lVIP §7rank required"
+      NoFallMode:
+        Name: "§fNoFall Mode"
+        Lore:
+          - "§7Everyone gets slow falling"
+          - "§7effect permanently"
+          - "§8---------------------"
+          - "§a§lVIP §7rank required"
+      1HeartMode:
+        Name: "§c1 Heart Mode"
+        Lore:
+          - "§7Everyone only has 1 heart"
+          - "§7making combat extra dangerous"
+          - "§8---------------------"
+          - "§a§lVIP §7rank required"
+      DoubleHP:
+        Name: "§eDouble HP"
+        Lore:
+          - "§7Everyone gets 20 hearts"
+          - "§7(double the normal amount)"
+          - "§8---------------------"
+          - "§a§lVIP §7rank required"
+      PlayerSwap:
+        Name: "§dPlayer Swap"
+        Lore:
+          - "§7Every 30 seconds, players"
+          - "§7will swap positions with each other"
+          - "§8---------------------"
+          - "§b§lMVP §7rank required"
+      InventorySwap:
+        Name: "§6Inventory Swap"
+        Lore:
+          - "§7Every 30 seconds, players"
+          - "§7will swap inventories with each other"
+          - "§8---------------------"
+          - "§b§lMVP §7rank required"
+      FasterItems:
+        Name: "§3Faster Items"
+        Lore:
+          - "§7Items will spawn twice as fast"
+          - "§7doubling your resources"
+          - "§8---------------------"
+          - "§3§lMAC §7rank required"
+
+# All Voting GUI Messages
+Votes:
+  Disabled:
+    Text: '&cVoting has been disabled for this game!'
+    Type: CHAT
+  No-Perms:
+    Text: '&cYou do not have perms to vote!'
+    Type: CHAT
+  Vote-Gui-Title: '&aVote for a game-type!'
+  Player-Has-Voted:
+    Text: '&cYou have already voted in this game!'
+    Type: CHAT
+  Player-Voted:
+    Text: '&aYou have voted for {vote}! Current votes: {votes}'
+    Type: CHAT

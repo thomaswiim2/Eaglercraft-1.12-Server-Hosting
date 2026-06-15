@@ -1,0 +1,1255 @@
+[26-05-20 01:10:21] [INFO] [DEBUG] onEnable start -> 1779239421202
+
+[26-05-20 01:10:21] [INFO] Using Economy Provider: com.earth2me.essentials.economy.vault.VaultEconomyProvider
+[26-05-20 01:10:21] [INFO] [DEBUG] Starting load of Config at 1779239421254
+[26-05-20 01:10:21] [INFO] [DEBUG] Config has been loaded. (took 20ms)
+[26-05-20 01:10:21] [INFO] [DEBUG] Starting load of Lang at 1779239421274
+[26-05-20 01:10:21] [INFO] [DEBUG] Lang has been loaded. (took 20ms)
+[26-05-20 01:10:21] [INFO] [DEBUG] Starting load of UserManagerImpl at 1779239421294
+[26-05-20 01:10:21] [INFO] [DEBUG] UserManagerImpl has been loaded. (took 1ms)
+[26-05-20 01:10:21] [INFO] [DEBUG] Starting load of GuiListener at 1779239421295
+[26-05-20 01:10:21] [INFO] [DEBUG] GuiListener has been loaded. (took 0ms)
+[26-05-20 01:10:21] [INFO] [DEBUG] Starting load of KitManagerImpl at 1779239421295
+[26-05-20 01:10:21] [INFO] KitManagerImpl: Loaded 0 kit(s).
+[26-05-20 01:10:21] [INFO] [DEBUG] KitManagerImpl has been loaded. (took 5ms)
+[26-05-20 01:10:21] [INFO] [DEBUG] Starting load of ArenaManagerImpl at 1779239421302
+[26-05-20 01:10:21] [INFO] ArenaManagerImpl: Loaded 0 arena(s).
+[26-05-20 01:10:21] [INFO] [DEBUG] ArenaManagerImpl has been loaded. (took 0ms)
+[26-05-20 01:10:21] [INFO] [DEBUG] Starting load of SettingsManager at 1779239421302
+[26-05-20 01:10:21] [INFO] [DEBUG] SettingsManager has been loaded. (took 0ms)
+[26-05-20 01:10:21] [INFO] [DEBUG] Starting load of PlayerInfoManager at 1779239421302
+[26-05-20 01:10:21] [WARNING] PlayerInfoManager: Lobby location was not set, using world's spawn location as default. Use the command /duels setlobby in-game to set the lobby location.
+[26-05-20 01:10:21] [INFO] [DEBUG] PlayerInfoManager has been loaded. (took 1ms)
+[26-05-20 01:10:21] [INFO] [DEBUG] Starting load of SpectateManagerImpl at 1779239421303
+[26-05-20 01:10:21] [INFO] [DEBUG] SpectateManagerImpl has been loaded. (took 0ms)
+[26-05-20 01:10:21] [INFO] [DEBUG] Starting load of BettingManager at 1779239421303
+[26-05-20 01:10:21] [INFO] [DEBUG] BettingManager has been loaded. (took 0ms)
+[26-05-20 01:10:21] [INFO] [DEBUG] Starting load of InventoryManager at 1779239421303
+[26-05-20 01:10:21] [INFO] [DEBUG] InventoryManager has been loaded. (took 0ms)
+[26-05-20 01:10:21] [INFO] [DEBUG] Starting load of DuelManager at 1779239421304
+[26-05-20 01:10:21] [INFO] [DEBUG] DuelManager has been loaded. (took 0ms)
+[26-05-20 01:10:21] [INFO] [DEBUG] Starting load of QueueManager at 1779239421304
+[26-05-20 01:10:21] [INFO] QueueManager: Loaded 0 queue(s).
+[26-05-20 01:10:21] [INFO] [DEBUG] QueueManager has been loaded. (took 1ms)
+[26-05-20 01:10:21] [INFO] [DEBUG] Starting load of QueueSignManagerImpl at 1779239421305
+[26-05-20 01:10:21] [INFO] QueueSignManagerImpl: Loaded 0 queue sign(s).
+[26-05-20 01:10:21] [INFO] [DEBUG] QueueSignManagerImpl has been loaded. (took 0ms)
+[26-05-20 01:10:21] [INFO] [DEBUG] Starting load of RequestManager at 1779239421306
+[26-05-20 01:10:21] [INFO] [DEBUG] RequestManager has been loaded. (took 0ms)
+[26-05-20 01:10:21] [INFO] [DEBUG] Starting load of Teleport at 1779239421306
+[26-05-20 01:10:21] [INFO] [DEBUG] Teleport has been loaded. (took 2ms)
+[26-05-20 01:10:21] [INFO] [DEBUG] Starting load of ExtensionManager at 1779239421308
+[26-05-20 01:10:21] [INFO] [DEBUG] ExtensionManager has been loaded. (took 0ms)
+[26-05-20 01:10:22] [INFO] No updates were available. You are on the latest version!
+[26-05-20 01:21:33] [INFO] [DEBUG] onDisable start -> 1779240093099
+
+[26-05-20 01:21:33] [INFO] [DEBUG] Starting unload of ExtensionManager at 1779240093104
+[26-05-20 01:21:33] [INFO] [DEBUG] ExtensionManager has been unloaded. (took 0ms)
+[26-05-20 01:21:33] [INFO] [DEBUG] Starting unload of Teleport at 1779240093104
+[26-05-20 01:21:33] [INFO] [DEBUG] Teleport has been unloaded. (took 0ms)
+[26-05-20 01:21:33] [INFO] [DEBUG] Starting unload of RequestManager at 1779240093106
+[26-05-20 01:21:33] [INFO] [DEBUG] RequestManager has been unloaded. (took 0ms)
+[26-05-20 01:21:33] [INFO] [DEBUG] Starting unload of QueueSignManagerImpl at 1779240093106
+[26-05-20 01:21:33] [INFO] [DEBUG] QueueSignManagerImpl has been unloaded. (took 1ms)
+[26-05-20 01:21:33] [INFO] [DEBUG] Starting unload of QueueManager at 1779240093107
+[26-05-20 01:21:33] [INFO] [DEBUG] QueueManager has been unloaded. (took 0ms)
+[26-05-20 01:21:33] [INFO] [DEBUG] Starting unload of DuelManager at 1779240093107
+[26-05-20 01:21:33] [INFO] [DEBUG] DuelManager has been unloaded. (took 0ms)
+[26-05-20 01:21:33] [INFO] [DEBUG] Starting unload of InventoryManager at 1779240093107
+[26-05-20 01:21:33] [INFO] [DEBUG] InventoryManager has been unloaded. (took 0ms)
+[26-05-20 01:21:33] [INFO] [DEBUG] Starting unload of BettingManager at 1779240093107
+[26-05-20 01:21:33] [INFO] [DEBUG] BettingManager has been unloaded. (took 0ms)
+[26-05-20 01:21:33] [INFO] [DEBUG] Starting unload of SpectateManagerImpl at 1779240093107
+[26-05-20 01:21:33] [INFO] [DEBUG] SpectateManagerImpl has been unloaded. (took 0ms)
+[26-05-20 01:21:33] [INFO] [DEBUG] Starting unload of PlayerInfoManager at 1779240093107
+[26-05-20 01:21:33] [INFO] [DEBUG] PlayerInfoManager has been unloaded. (took 1ms)
+[26-05-20 01:21:33] [INFO] [DEBUG] Starting unload of SettingsManager at 1779240093108
+[26-05-20 01:21:33] [INFO] [DEBUG] SettingsManager has been unloaded. (took 0ms)
+[26-05-20 01:21:33] [INFO] [DEBUG] Starting unload of ArenaManagerImpl at 1779240093108
+[26-05-20 01:21:33] [INFO] [DEBUG] ArenaManagerImpl has been unloaded. (took 0ms)
+[26-05-20 01:21:33] [INFO] [DEBUG] Starting unload of KitManagerImpl at 1779240093108
+[26-05-20 01:21:33] [INFO] [DEBUG] KitManagerImpl has been unloaded. (took 0ms)
+[26-05-20 01:21:33] [INFO] [DEBUG] Starting unload of GuiListener at 1779240093108
+[26-05-20 01:21:33] [INFO] [DEBUG] GuiListener has been unloaded. (took 1ms)
+[26-05-20 01:21:33] [INFO] [DEBUG] Starting unload of UserManagerImpl at 1779240093109
+[26-05-20 01:21:33] [INFO] [DEBUG] UserManagerImpl has been unloaded. (took 0ms)
+[26-05-20 01:21:33] [INFO] [DEBUG] Starting unload of Lang at 1779240093109
+[26-05-20 01:21:33] [INFO] [DEBUG] Lang has been unloaded. (took 0ms)
+[26-05-20 01:21:33] [INFO] [DEBUG] Starting unload of Config at 1779240093109
+[26-05-20 01:21:33] [INFO] [DEBUG] Config has been unloaded. (took 0ms)
+[26-05-20 01:21:33] [INFO] [DEBUG] unload done (took 11ms)
+[26-05-20 01:21:33] [INFO] [DEBUG] Log#clearSources done (took 0ms)
+[26-05-20 01:22:06] [INFO] [DEBUG] onEnable start -> 1779240126533
+
+[26-05-20 01:22:06] [INFO] Using Economy Provider: com.earth2me.essentials.economy.vault.VaultEconomyProvider
+[26-05-20 01:22:06] [INFO] [DEBUG] Starting load of Config at 1779240126609
+[26-05-20 01:22:06] [INFO] [DEBUG] Config has been loaded. (took 25ms)
+[26-05-20 01:22:06] [INFO] [DEBUG] Starting load of Lang at 1779240126635
+[26-05-20 01:22:06] [INFO] [DEBUG] Lang has been loaded. (took 20ms)
+[26-05-20 01:22:06] [INFO] [DEBUG] Starting load of UserManagerImpl at 1779240126655
+[26-05-20 01:22:06] [INFO] [DEBUG] UserManagerImpl has been loaded. (took 1ms)
+[26-05-20 01:22:06] [INFO] [DEBUG] Starting load of GuiListener at 1779240126656
+[26-05-20 01:22:06] [INFO] [DEBUG] GuiListener has been loaded. (took 0ms)
+[26-05-20 01:22:06] [INFO] [DEBUG] Starting load of KitManagerImpl at 1779240126657
+[26-05-20 01:22:06] [INFO] KitManagerImpl: Loaded 0 kit(s).
+[26-05-20 01:22:06] [INFO] [DEBUG] KitManagerImpl has been loaded. (took 7ms)
+[26-05-20 01:22:06] [INFO] [DEBUG] Starting load of ArenaManagerImpl at 1779240126664
+[26-05-20 01:22:06] [INFO] ArenaManagerImpl: Loaded 0 arena(s).
+[26-05-20 01:22:06] [INFO] [DEBUG] ArenaManagerImpl has been loaded. (took 1ms)
+[26-05-20 01:22:06] [INFO] [DEBUG] Starting load of SettingsManager at 1779240126665
+[26-05-20 01:22:06] [INFO] [DEBUG] SettingsManager has been loaded. (took 0ms)
+[26-05-20 01:22:06] [INFO] [DEBUG] Starting load of PlayerInfoManager at 1779240126665
+[26-05-20 01:22:06] [WARNING] PlayerInfoManager: Lobby location was not set, using world's spawn location as default. Use the command /duels setlobby in-game to set the lobby location.
+[26-05-20 01:22:06] [INFO] [DEBUG] PlayerInfoManager has been loaded. (took 0ms)
+[26-05-20 01:22:06] [INFO] [DEBUG] Starting load of SpectateManagerImpl at 1779240126665
+[26-05-20 01:22:06] [INFO] [DEBUG] SpectateManagerImpl has been loaded. (took 1ms)
+[26-05-20 01:22:06] [INFO] [DEBUG] Starting load of BettingManager at 1779240126666
+[26-05-20 01:22:06] [INFO] [DEBUG] BettingManager has been loaded. (took 0ms)
+[26-05-20 01:22:06] [INFO] [DEBUG] Starting load of InventoryManager at 1779240126666
+[26-05-20 01:22:06] [INFO] [DEBUG] InventoryManager has been loaded. (took 0ms)
+[26-05-20 01:22:06] [INFO] [DEBUG] Starting load of DuelManager at 1779240126666
+[26-05-20 01:22:06] [INFO] [DEBUG] DuelManager has been loaded. (took 0ms)
+[26-05-20 01:22:06] [INFO] [DEBUG] Starting load of QueueManager at 1779240126666
+[26-05-20 01:22:06] [INFO] QueueManager: Loaded 0 queue(s).
+[26-05-20 01:22:06] [INFO] [DEBUG] QueueManager has been loaded. (took 3ms)
+[26-05-20 01:22:06] [INFO] [DEBUG] Starting load of QueueSignManagerImpl at 1779240126669
+[26-05-20 01:22:06] [INFO] QueueSignManagerImpl: Loaded 0 queue sign(s).
+[26-05-20 01:22:06] [INFO] [DEBUG] QueueSignManagerImpl has been loaded. (took 0ms)
+[26-05-20 01:22:06] [INFO] [DEBUG] Starting load of RequestManager at 1779240126669
+[26-05-20 01:22:06] [INFO] [DEBUG] RequestManager has been loaded. (took 0ms)
+[26-05-20 01:22:06] [INFO] [DEBUG] Starting load of Teleport at 1779240126669
+[26-05-20 01:22:06] [INFO] [DEBUG] Teleport has been loaded. (took 6ms)
+[26-05-20 01:22:06] [INFO] [DEBUG] Starting load of ExtensionManager at 1779240126676
+[26-05-20 01:22:06] [INFO] [DEBUG] ExtensionManager has been loaded. (took 0ms)
+[26-05-20 01:22:08] [INFO] No updates were available. You are on the latest version!
+[26-05-20 01:25:09] [INFO] [DEBUG] onDisable start -> 1779240309382
+
+[26-05-20 01:25:09] [INFO] [DEBUG] Starting unload of ExtensionManager at 1779240309385
+[26-05-20 01:25:09] [INFO] [DEBUG] ExtensionManager has been unloaded. (took 1ms)
+[26-05-20 01:25:09] [INFO] [DEBUG] Starting unload of Teleport at 1779240309386
+[26-05-20 01:25:09] [INFO] [DEBUG] Teleport has been unloaded. (took 0ms)
+[26-05-20 01:25:09] [INFO] [DEBUG] Starting unload of RequestManager at 1779240309386
+[26-05-20 01:25:09] [INFO] [DEBUG] RequestManager has been unloaded. (took 0ms)
+[26-05-20 01:25:09] [INFO] [DEBUG] Starting unload of QueueSignManagerImpl at 1779240309386
+[26-05-20 01:25:09] [INFO] [DEBUG] QueueSignManagerImpl has been unloaded. (took 1ms)
+[26-05-20 01:25:09] [INFO] [DEBUG] Starting unload of QueueManager at 1779240309387
+[26-05-20 01:25:09] [INFO] [DEBUG] QueueManager has been unloaded. (took 0ms)
+[26-05-20 01:25:09] [INFO] [DEBUG] Starting unload of DuelManager at 1779240309388
+[26-05-20 01:25:09] [INFO] [DEBUG] DuelManager has been unloaded. (took 0ms)
+[26-05-20 01:25:09] [INFO] [DEBUG] Starting unload of InventoryManager at 1779240309388
+[26-05-20 01:25:09] [INFO] [DEBUG] InventoryManager has been unloaded. (took 0ms)
+[26-05-20 01:25:09] [INFO] [DEBUG] Starting unload of BettingManager at 1779240309388
+[26-05-20 01:25:09] [INFO] [DEBUG] BettingManager has been unloaded. (took 0ms)
+[26-05-20 01:25:09] [INFO] [DEBUG] Starting unload of SpectateManagerImpl at 1779240309389
+[26-05-20 01:25:09] [INFO] [DEBUG] SpectateManagerImpl has been unloaded. (took 0ms)
+[26-05-20 01:25:09] [INFO] [DEBUG] Starting unload of PlayerInfoManager at 1779240309389
+[26-05-20 01:25:09] [INFO] [DEBUG] PlayerInfoManager has been unloaded. (took 0ms)
+[26-05-20 01:25:09] [INFO] [DEBUG] Starting unload of SettingsManager at 1779240309390
+[26-05-20 01:25:09] [INFO] [DEBUG] SettingsManager has been unloaded. (took 0ms)
+[26-05-20 01:25:09] [INFO] [DEBUG] Starting unload of ArenaManagerImpl at 1779240309390
+[26-05-20 01:25:09] [INFO] [DEBUG] ArenaManagerImpl has been unloaded. (took 0ms)
+[26-05-20 01:25:09] [INFO] [DEBUG] Starting unload of KitManagerImpl at 1779240309390
+[26-05-20 01:25:09] [INFO] [DEBUG] KitManagerImpl has been unloaded. (took 0ms)
+[26-05-20 01:25:09] [INFO] [DEBUG] Starting unload of GuiListener at 1779240309391
+[26-05-20 01:25:09] [INFO] [DEBUG] GuiListener has been unloaded. (took 0ms)
+[26-05-20 01:25:09] [INFO] [DEBUG] Starting unload of UserManagerImpl at 1779240309391
+[26-05-20 01:25:09] [INFO] [DEBUG] UserManagerImpl has been unloaded. (took 23ms)
+[26-05-20 01:25:09] [INFO] [DEBUG] Starting unload of Lang at 1779240309414
+[26-05-20 01:25:09] [INFO] [DEBUG] Lang has been unloaded. (took 0ms)
+[26-05-20 01:25:09] [INFO] [DEBUG] Starting unload of Config at 1779240309414
+[26-05-20 01:25:09] [INFO] [DEBUG] Config has been unloaded. (took 0ms)
+[26-05-20 01:25:09] [INFO] [DEBUG] unload done (took 32ms)
+[26-05-20 01:25:09] [INFO] [DEBUG] Log#clearSources done (took 0ms)
+[26-05-20 01:26:02] [INFO] [DEBUG] onEnable start -> 1779240362500
+
+[26-05-20 01:26:02] [INFO] Using Economy Provider: com.earth2me.essentials.economy.vault.VaultEconomyProvider
+[26-05-20 01:26:02] [INFO] [DEBUG] Starting load of Config at 1779240362571
+[26-05-20 01:26:02] [INFO] [DEBUG] Config has been loaded. (took 25ms)
+[26-05-20 01:26:02] [INFO] [DEBUG] Starting load of Lang at 1779240362597
+[26-05-20 01:26:02] [INFO] [DEBUG] Lang has been loaded. (took 37ms)
+[26-05-20 01:26:02] [INFO] [DEBUG] Starting load of UserManagerImpl at 1779240362635
+[26-05-20 01:26:02] [INFO] [DEBUG] UserManagerImpl has been loaded. (took 0ms)
+[26-05-20 01:26:02] [INFO] [DEBUG] Starting load of GuiListener at 1779240362636
+[26-05-20 01:26:02] [INFO] [DEBUG] GuiListener has been loaded. (took 0ms)
+[26-05-20 01:26:02] [INFO] [DEBUG] Starting load of KitManagerImpl at 1779240362636
+[26-05-20 01:26:02] [INFO] KitManagerImpl: Loaded 0 kit(s).
+[26-05-20 01:26:02] [INFO] [DEBUG] KitManagerImpl has been loaded. (took 6ms)
+[26-05-20 01:26:02] [INFO] [DEBUG] Starting load of ArenaManagerImpl at 1779240362642
+[26-05-20 01:26:02] [INFO] ArenaManagerImpl: Loaded 0 arena(s).
+[26-05-20 01:26:02] [INFO] [DEBUG] ArenaManagerImpl has been loaded. (took 1ms)
+[26-05-20 01:26:02] [INFO] [DEBUG] Starting load of SettingsManager at 1779240362643
+[26-05-20 01:26:02] [INFO] [DEBUG] SettingsManager has been loaded. (took 0ms)
+[26-05-20 01:26:02] [INFO] [DEBUG] Starting load of PlayerInfoManager at 1779240362643
+[26-05-20 01:26:02] [WARNING] PlayerInfoManager: Lobby location was not set, using world's spawn location as default. Use the command /duels setlobby in-game to set the lobby location.
+[26-05-20 01:26:02] [INFO] [DEBUG] PlayerInfoManager has been loaded. (took 1ms)
+[26-05-20 01:26:02] [INFO] [DEBUG] Starting load of SpectateManagerImpl at 1779240362644
+[26-05-20 01:26:02] [INFO] [DEBUG] SpectateManagerImpl has been loaded. (took 0ms)
+[26-05-20 01:26:02] [INFO] [DEBUG] Starting load of BettingManager at 1779240362644
+[26-05-20 01:26:02] [INFO] [DEBUG] BettingManager has been loaded. (took 0ms)
+[26-05-20 01:26:02] [INFO] [DEBUG] Starting load of InventoryManager at 1779240362644
+[26-05-20 01:26:02] [INFO] [DEBUG] InventoryManager has been loaded. (took 0ms)
+[26-05-20 01:26:02] [INFO] [DEBUG] Starting load of DuelManager at 1779240362645
+[26-05-20 01:26:02] [INFO] [DEBUG] DuelManager has been loaded. (took 0ms)
+[26-05-20 01:26:02] [INFO] [DEBUG] Starting load of QueueManager at 1779240362645
+[26-05-20 01:26:02] [INFO] QueueManager: Loaded 0 queue(s).
+[26-05-20 01:26:02] [INFO] [DEBUG] QueueManager has been loaded. (took 1ms)
+[26-05-20 01:26:02] [INFO] [DEBUG] Starting load of QueueSignManagerImpl at 1779240362646
+[26-05-20 01:26:02] [INFO] QueueSignManagerImpl: Loaded 0 queue sign(s).
+[26-05-20 01:26:02] [INFO] [DEBUG] QueueSignManagerImpl has been loaded. (took 1ms)
+[26-05-20 01:26:02] [INFO] [DEBUG] Starting load of RequestManager at 1779240362647
+[26-05-20 01:26:02] [INFO] [DEBUG] RequestManager has been loaded. (took 0ms)
+[26-05-20 01:26:02] [INFO] [DEBUG] Starting load of Teleport at 1779240362649
+[26-05-20 01:26:02] [INFO] [DEBUG] Teleport has been loaded. (took 0ms)
+[26-05-20 01:26:02] [INFO] [DEBUG] Starting load of ExtensionManager at 1779240362649
+[26-05-20 01:26:02] [INFO] [DEBUG] ExtensionManager has been loaded. (took 1ms)
+[26-05-20 01:26:03] [INFO] No updates were available. You are on the latest version!
+[26-05-20 01:26:08] [SEVERE] UserManagerImpl: An error occured while loading userdata of thomaswiim!
+com.fasterxml.jackson.databind.exc.MismatchedInputException: No content to map due to end-of-input
+ at [Source: (InputStreamReader); line: 1, column: 0]
+	at com.fasterxml.jackson.databind.exc.MismatchedInputException.from(MismatchedInputException.java:59)
+	at com.fasterxml.jackson.databind.ObjectMapper._initForReading(ObjectMapper.java:4765)
+	at com.fasterxml.jackson.databind.ObjectMapper._readMapAndClose(ObjectMapper.java:4667)
+	at com.fasterxml.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:3642)
+	at me.realized.duels.data.UserManagerImpl.tryLoad(UserManagerImpl.java:259)
+	at me.realized.duels.data.UserManagerImpl.lambda$on$32(UserManagerImpl.java:313)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftTask.run(CraftTask.java:64)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:52)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+[26-05-20 01:26:08] [SEVERE] UserManagerImpl: An error occured while loading userdata of thomaswiim!
+com.fasterxml.jackson.databind.exc.MismatchedInputException: No content to map due to end-of-input
+ at [Source: (InputStreamReader); line: 1, column: 0]
+	at com.fasterxml.jackson.databind.exc.MismatchedInputException.from(MismatchedInputException.java:59)
+	at com.fasterxml.jackson.databind.ObjectMapper._initForReading(ObjectMapper.java:4765)
+	at com.fasterxml.jackson.databind.ObjectMapper._readMapAndClose(ObjectMapper.java:4667)
+	at com.fasterxml.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:3642)
+	at me.realized.duels.data.UserManagerImpl.tryLoad(UserManagerImpl.java:259)
+	at me.realized.duels.data.UserManagerImpl.lambda$on$32(UserManagerImpl.java:313)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftTask.run(CraftTask.java:64)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:52)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+[26-05-20 01:26:24] [INFO] [DEBUG] onDisable start -> 1779240384604
+
+[26-05-20 01:26:24] [INFO] [DEBUG] Starting unload of ExtensionManager at 1779240384610
+[26-05-20 01:26:24] [INFO] [DEBUG] ExtensionManager has been unloaded. (took 0ms)
+[26-05-20 01:26:24] [INFO] [DEBUG] Starting unload of Teleport at 1779240384610
+[26-05-20 01:26:24] [INFO] [DEBUG] Teleport has been unloaded. (took 0ms)
+[26-05-20 01:26:24] [INFO] [DEBUG] Starting unload of RequestManager at 1779240384610
+[26-05-20 01:26:24] [INFO] [DEBUG] RequestManager has been unloaded. (took 0ms)
+[26-05-20 01:26:24] [INFO] [DEBUG] Starting unload of QueueSignManagerImpl at 1779240384613
+[26-05-20 01:26:24] [INFO] [DEBUG] QueueSignManagerImpl has been unloaded. (took 1ms)
+[26-05-20 01:26:24] [INFO] [DEBUG] Starting unload of QueueManager at 1779240384614
+[26-05-20 01:26:24] [INFO] [DEBUG] QueueManager has been unloaded. (took 0ms)
+[26-05-20 01:26:24] [INFO] [DEBUG] Starting unload of DuelManager at 1779240384614
+[26-05-20 01:26:24] [INFO] [DEBUG] DuelManager has been unloaded. (took 1ms)
+[26-05-20 01:26:24] [INFO] [DEBUG] Starting unload of InventoryManager at 1779240384615
+[26-05-20 01:26:24] [INFO] [DEBUG] InventoryManager has been unloaded. (took 0ms)
+[26-05-20 01:26:24] [INFO] [DEBUG] Starting unload of BettingManager at 1779240384615
+[26-05-20 01:26:24] [INFO] [DEBUG] BettingManager has been unloaded. (took 0ms)
+[26-05-20 01:26:24] [INFO] [DEBUG] Starting unload of SpectateManagerImpl at 1779240384615
+[26-05-20 01:26:24] [INFO] [DEBUG] SpectateManagerImpl has been unloaded. (took 0ms)
+[26-05-20 01:26:24] [INFO] [DEBUG] Starting unload of PlayerInfoManager at 1779240384615
+[26-05-20 01:26:24] [INFO] [DEBUG] PlayerInfoManager has been unloaded. (took 5ms)
+[26-05-20 01:26:24] [INFO] [DEBUG] Starting unload of SettingsManager at 1779240384622
+[26-05-20 01:26:24] [INFO] [DEBUG] SettingsManager has been unloaded. (took 0ms)
+[26-05-20 01:26:24] [INFO] [DEBUG] Starting unload of ArenaManagerImpl at 1779240384623
+[26-05-20 01:26:24] [INFO] [DEBUG] ArenaManagerImpl has been unloaded. (took 0ms)
+[26-05-20 01:26:24] [INFO] [DEBUG] Starting unload of KitManagerImpl at 1779240384623
+[26-05-20 01:26:24] [INFO] [DEBUG] KitManagerImpl has been unloaded. (took 1ms)
+[26-05-20 01:26:24] [INFO] [DEBUG] Starting unload of GuiListener at 1779240384624
+[26-05-20 01:26:24] [INFO] [DEBUG] GuiListener has been unloaded. (took 1ms)
+[26-05-20 01:26:24] [INFO] [DEBUG] Starting unload of UserManagerImpl at 1779240384625
+[26-05-20 01:26:24] [INFO] [DEBUG] UserManagerImpl has been unloaded. (took 0ms)
+[26-05-20 01:26:24] [INFO] [DEBUG] Starting unload of Lang at 1779240384625
+[26-05-20 01:26:24] [INFO] [DEBUG] Lang has been unloaded. (took 0ms)
+[26-05-20 01:26:24] [INFO] [DEBUG] Starting unload of Config at 1779240384625
+[26-05-20 01:26:24] [INFO] [DEBUG] Config has been unloaded. (took 1ms)
+[26-05-20 01:26:24] [INFO] [DEBUG] unload done (took 22ms)
+[26-05-20 01:26:24] [INFO] [DEBUG] Log#clearSources done (took 0ms)
+[26-05-20 01:27:04] [INFO] [DEBUG] onEnable start -> 1779240424385
+
+[26-05-20 01:27:04] [INFO] Using Economy Provider: com.earth2me.essentials.economy.vault.VaultEconomyProvider
+[26-05-20 01:27:04] [INFO] [DEBUG] Starting load of Config at 1779240424502
+[26-05-20 01:27:04] [INFO] [DEBUG] Config has been loaded. (took 45ms)
+[26-05-20 01:27:04] [INFO] [DEBUG] Starting load of Lang at 1779240424547
+[26-05-20 01:27:04] [INFO] [DEBUG] Lang has been loaded. (took 79ms)
+[26-05-20 01:27:04] [INFO] [DEBUG] Starting load of UserManagerImpl at 1779240424627
+[26-05-20 01:27:04] [INFO] [DEBUG] UserManagerImpl has been loaded. (took 2ms)
+[26-05-20 01:27:04] [INFO] [DEBUG] Starting load of GuiListener at 1779240424630
+[26-05-20 01:27:04] [INFO] [DEBUG] GuiListener has been loaded. (took 0ms)
+[26-05-20 01:27:04] [INFO] [DEBUG] Starting load of KitManagerImpl at 1779240424630
+[26-05-20 01:27:04] [INFO] KitManagerImpl: Loaded 0 kit(s).
+[26-05-20 01:27:04] [INFO] [DEBUG] KitManagerImpl has been loaded. (took 28ms)
+[26-05-20 01:27:04] [INFO] [DEBUG] Starting load of ArenaManagerImpl at 1779240424658
+[26-05-20 01:27:04] [INFO] ArenaManagerImpl: Loaded 0 arena(s).
+[26-05-20 01:27:04] [INFO] [DEBUG] ArenaManagerImpl has been loaded. (took 3ms)
+[26-05-20 01:27:04] [INFO] [DEBUG] Starting load of SettingsManager at 1779240424662
+[26-05-20 01:27:04] [INFO] [DEBUG] SettingsManager has been loaded. (took 0ms)
+[26-05-20 01:27:04] [INFO] [DEBUG] Starting load of PlayerInfoManager at 1779240424663
+[26-05-20 01:27:04] [WARNING] PlayerInfoManager: Lobby location was not set, using world's spawn location as default. Use the command /duels setlobby in-game to set the lobby location.
+[26-05-20 01:27:04] [INFO] [DEBUG] PlayerInfoManager has been loaded. (took 3ms)
+[26-05-20 01:27:04] [INFO] [DEBUG] Starting load of SpectateManagerImpl at 1779240424666
+[26-05-20 01:27:04] [INFO] [DEBUG] SpectateManagerImpl has been loaded. (took 0ms)
+[26-05-20 01:27:04] [INFO] [DEBUG] Starting load of BettingManager at 1779240424666
+[26-05-20 01:27:04] [INFO] [DEBUG] BettingManager has been loaded. (took 0ms)
+[26-05-20 01:27:04] [INFO] [DEBUG] Starting load of InventoryManager at 1779240424666
+[26-05-20 01:27:04] [INFO] [DEBUG] InventoryManager has been loaded. (took 0ms)
+[26-05-20 01:27:04] [INFO] [DEBUG] Starting load of DuelManager at 1779240424667
+[26-05-20 01:27:04] [INFO] [DEBUG] DuelManager has been loaded. (took 0ms)
+[26-05-20 01:27:04] [INFO] [DEBUG] Starting load of QueueManager at 1779240424667
+[26-05-20 01:27:04] [INFO] QueueManager: Loaded 0 queue(s).
+[26-05-20 01:27:04] [INFO] [DEBUG] QueueManager has been loaded. (took 4ms)
+[26-05-20 01:27:04] [INFO] [DEBUG] Starting load of QueueSignManagerImpl at 1779240424672
+[26-05-20 01:27:04] [INFO] QueueSignManagerImpl: Loaded 0 queue sign(s).
+[26-05-20 01:27:04] [INFO] [DEBUG] QueueSignManagerImpl has been loaded. (took 1ms)
+[26-05-20 01:27:04] [INFO] [DEBUG] Starting load of RequestManager at 1779240424676
+[26-05-20 01:27:04] [INFO] [DEBUG] RequestManager has been loaded. (took 0ms)
+[26-05-20 01:27:04] [INFO] [DEBUG] Starting load of Teleport at 1779240424676
+[26-05-20 01:27:04] [INFO] [DEBUG] Teleport has been loaded. (took 1ms)
+[26-05-20 01:27:04] [INFO] [DEBUG] Starting load of ExtensionManager at 1779240424678
+[26-05-20 01:27:04] [INFO] [DEBUG] ExtensionManager has been loaded. (took 1ms)
+[26-05-20 01:27:06] [INFO] No updates were available. You are on the latest version!
+[26-05-20 01:34:03] [INFO] [DEBUG] onDisable start -> 1779240843720
+
+[26-05-20 01:34:03] [INFO] [DEBUG] Starting unload of ExtensionManager at 1779240843722
+[26-05-20 01:34:03] [INFO] [DEBUG] ExtensionManager has been unloaded. (took 1ms)
+[26-05-20 01:34:03] [INFO] [DEBUG] Starting unload of Teleport at 1779240843723
+[26-05-20 01:34:03] [INFO] [DEBUG] Teleport has been unloaded. (took 0ms)
+[26-05-20 01:34:03] [INFO] [DEBUG] Starting unload of RequestManager at 1779240843723
+[26-05-20 01:34:03] [INFO] [DEBUG] RequestManager has been unloaded. (took 0ms)
+[26-05-20 01:34:03] [INFO] [DEBUG] Starting unload of QueueSignManagerImpl at 1779240843723
+[26-05-20 01:34:03] [INFO] [DEBUG] QueueSignManagerImpl has been unloaded. (took 0ms)
+[26-05-20 01:34:03] [INFO] [DEBUG] Starting unload of QueueManager at 1779240843724
+[26-05-20 01:34:03] [INFO] [DEBUG] QueueManager has been unloaded. (took 0ms)
+[26-05-20 01:34:03] [INFO] [DEBUG] Starting unload of DuelManager at 1779240843724
+[26-05-20 01:34:03] [INFO] [DEBUG] DuelManager has been unloaded. (took 0ms)
+[26-05-20 01:34:03] [INFO] [DEBUG] Starting unload of InventoryManager at 1779240843724
+[26-05-20 01:34:03] [INFO] [DEBUG] InventoryManager has been unloaded. (took 1ms)
+[26-05-20 01:34:03] [INFO] [DEBUG] Starting unload of BettingManager at 1779240843725
+[26-05-20 01:34:03] [INFO] [DEBUG] BettingManager has been unloaded. (took 0ms)
+[26-05-20 01:34:03] [INFO] [DEBUG] Starting unload of SpectateManagerImpl at 1779240843725
+[26-05-20 01:34:03] [INFO] [DEBUG] SpectateManagerImpl has been unloaded. (took 0ms)
+[26-05-20 01:34:03] [INFO] [DEBUG] Starting unload of PlayerInfoManager at 1779240843725
+[26-05-20 01:34:03] [INFO] [DEBUG] PlayerInfoManager has been unloaded. (took 0ms)
+[26-05-20 01:34:03] [INFO] [DEBUG] Starting unload of SettingsManager at 1779240843726
+[26-05-20 01:34:03] [INFO] [DEBUG] SettingsManager has been unloaded. (took 2ms)
+[26-05-20 01:34:03] [INFO] [DEBUG] Starting unload of ArenaManagerImpl at 1779240843728
+[26-05-20 01:34:03] [INFO] [DEBUG] ArenaManagerImpl has been unloaded. (took 0ms)
+[26-05-20 01:34:03] [INFO] [DEBUG] Starting unload of KitManagerImpl at 1779240843728
+[26-05-20 01:34:03] [INFO] [DEBUG] KitManagerImpl has been unloaded. (took 0ms)
+[26-05-20 01:34:03] [INFO] [DEBUG] Starting unload of GuiListener at 1779240843728
+[26-05-20 01:34:03] [INFO] [DEBUG] GuiListener has been unloaded. (took 1ms)
+[26-05-20 01:34:03] [INFO] [DEBUG] Starting unload of UserManagerImpl at 1779240843729
+[26-05-20 01:34:03] [INFO] [DEBUG] UserManagerImpl has been unloaded. (took 0ms)
+[26-05-20 01:34:03] [INFO] [DEBUG] Starting unload of Lang at 1779240843729
+[26-05-20 01:34:03] [INFO] [DEBUG] Lang has been unloaded. (took 1ms)
+[26-05-20 01:34:03] [INFO] [DEBUG] Starting unload of Config at 1779240843730
+[26-05-20 01:34:03] [INFO] [DEBUG] Config has been unloaded. (took 0ms)
+[26-05-20 01:34:03] [INFO] [DEBUG] unload done (took 10ms)
+[26-05-20 01:34:03] [INFO] [DEBUG] Log#clearSources done (took 0ms)
+[26-05-20 01:34:38] [INFO] [DEBUG] onEnable start -> 1779240878664
+
+[26-05-20 01:34:38] [INFO] Using Economy Provider: com.earth2me.essentials.economy.vault.VaultEconomyProvider
+[26-05-20 01:34:38] [INFO] [DEBUG] Starting load of Config at 1779240878734
+[26-05-20 01:34:38] [INFO] [DEBUG] Config has been loaded. (took 35ms)
+[26-05-20 01:34:38] [INFO] [DEBUG] Starting load of Lang at 1779240878769
+[26-05-20 01:34:38] [INFO] [DEBUG] Lang has been loaded. (took 52ms)
+[26-05-20 01:34:38] [INFO] [DEBUG] Starting load of UserManagerImpl at 1779240878822
+[26-05-20 01:34:38] [INFO] [DEBUG] UserManagerImpl has been loaded. (took 5ms)
+[26-05-20 01:34:38] [INFO] [DEBUG] Starting load of GuiListener at 1779240878827
+[26-05-20 01:34:38] [INFO] [DEBUG] GuiListener has been loaded. (took 0ms)
+[26-05-20 01:34:38] [INFO] [DEBUG] Starting load of KitManagerImpl at 1779240878827
+[26-05-20 01:34:38] [INFO] KitManagerImpl: Loaded 0 kit(s).
+[26-05-20 01:34:38] [INFO] [DEBUG] KitManagerImpl has been loaded. (took 16ms)
+[26-05-20 01:34:38] [INFO] [DEBUG] Starting load of ArenaManagerImpl at 1779240878846
+[26-05-20 01:34:38] [INFO] ArenaManagerImpl: Loaded 0 arena(s).
+[26-05-20 01:34:38] [INFO] [DEBUG] ArenaManagerImpl has been loaded. (took 1ms)
+[26-05-20 01:34:38] [INFO] [DEBUG] Starting load of SettingsManager at 1779240878850
+[26-05-20 01:34:38] [INFO] [DEBUG] SettingsManager has been loaded. (took 0ms)
+[26-05-20 01:34:38] [INFO] [DEBUG] Starting load of PlayerInfoManager at 1779240878850
+[26-05-20 01:34:38] [WARNING] PlayerInfoManager: Lobby location was not set, using world's spawn location as default. Use the command /duels setlobby in-game to set the lobby location.
+[26-05-20 01:34:38] [INFO] [DEBUG] PlayerInfoManager has been loaded. (took 0ms)
+[26-05-20 01:34:38] [INFO] [DEBUG] Starting load of SpectateManagerImpl at 1779240878851
+[26-05-20 01:34:38] [INFO] [DEBUG] SpectateManagerImpl has been loaded. (took 0ms)
+[26-05-20 01:34:38] [INFO] [DEBUG] Starting load of BettingManager at 1779240878851
+[26-05-20 01:34:38] [INFO] [DEBUG] BettingManager has been loaded. (took 0ms)
+[26-05-20 01:34:38] [INFO] [DEBUG] Starting load of InventoryManager at 1779240878851
+[26-05-20 01:34:38] [INFO] [DEBUG] InventoryManager has been loaded. (took 1ms)
+[26-05-20 01:34:38] [INFO] [DEBUG] Starting load of DuelManager at 1779240878853
+[26-05-20 01:34:38] [INFO] [DEBUG] DuelManager has been loaded. (took 0ms)
+[26-05-20 01:34:38] [INFO] [DEBUG] Starting load of QueueManager at 1779240878854
+[26-05-20 01:34:38] [INFO] QueueManager: Loaded 0 queue(s).
+[26-05-20 01:34:38] [INFO] [DEBUG] QueueManager has been loaded. (took 1ms)
+[26-05-20 01:34:38] [INFO] [DEBUG] Starting load of QueueSignManagerImpl at 1779240878857
+[26-05-20 01:34:38] [INFO] QueueSignManagerImpl: Loaded 0 queue sign(s).
+[26-05-20 01:34:38] [INFO] [DEBUG] QueueSignManagerImpl has been loaded. (took 1ms)
+[26-05-20 01:34:38] [INFO] [DEBUG] Starting load of RequestManager at 1779240878859
+[26-05-20 01:34:38] [INFO] [DEBUG] RequestManager has been loaded. (took 0ms)
+[26-05-20 01:34:38] [INFO] [DEBUG] Starting load of Teleport at 1779240878859
+[26-05-20 01:34:38] [INFO] [DEBUG] Teleport has been loaded. (took 1ms)
+[26-05-20 01:34:38] [INFO] [DEBUG] Starting load of ExtensionManager at 1779240878861
+[26-05-20 01:34:38] [INFO] [DEBUG] ExtensionManager has been loaded. (took 0ms)
+[26-05-20 01:34:40] [INFO] No updates were available. You are on the latest version!
+[26-05-20 01:36:28] [INFO] [DEBUG] onDisable start -> 1779240988654
+
+[26-05-20 01:36:28] [INFO] [DEBUG] Starting unload of ExtensionManager at 1779240988660
+[26-05-20 01:36:28] [INFO] [DEBUG] ExtensionManager has been unloaded. (took 2ms)
+[26-05-20 01:36:28] [INFO] [DEBUG] Starting unload of Teleport at 1779240988663
+[26-05-20 01:36:28] [INFO] [DEBUG] Teleport has been unloaded. (took 0ms)
+[26-05-20 01:36:28] [INFO] [DEBUG] Starting unload of RequestManager at 1779240988663
+[26-05-20 01:36:28] [INFO] [DEBUG] RequestManager has been unloaded. (took 0ms)
+[26-05-20 01:36:28] [INFO] [DEBUG] Starting unload of QueueSignManagerImpl at 1779240988663
+[26-05-20 01:36:28] [INFO] [DEBUG] QueueSignManagerImpl has been unloaded. (took 0ms)
+[26-05-20 01:36:28] [INFO] [DEBUG] Starting unload of QueueManager at 1779240988663
+[26-05-20 01:36:28] [INFO] [DEBUG] QueueManager has been unloaded. (took 2ms)
+[26-05-20 01:36:28] [INFO] [DEBUG] Starting unload of DuelManager at 1779240988665
+[26-05-20 01:36:28] [INFO] [DEBUG] DuelManager has been unloaded. (took 1ms)
+[26-05-20 01:36:28] [INFO] [DEBUG] Starting unload of InventoryManager at 1779240988666
+[26-05-20 01:36:28] [INFO] [DEBUG] InventoryManager has been unloaded. (took 0ms)
+[26-05-20 01:36:28] [INFO] [DEBUG] Starting unload of BettingManager at 1779240988666
+[26-05-20 01:36:28] [INFO] [DEBUG] BettingManager has been unloaded. (took 0ms)
+[26-05-20 01:36:28] [INFO] [DEBUG] Starting unload of SpectateManagerImpl at 1779240988666
+[26-05-20 01:36:28] [INFO] [DEBUG] SpectateManagerImpl has been unloaded. (took 0ms)
+[26-05-20 01:36:28] [INFO] [DEBUG] Starting unload of PlayerInfoManager at 1779240988666
+[26-05-20 01:36:28] [INFO] [DEBUG] PlayerInfoManager has been unloaded. (took 0ms)
+[26-05-20 01:36:28] [INFO] [DEBUG] Starting unload of SettingsManager at 1779240988667
+[26-05-20 01:36:28] [INFO] [DEBUG] SettingsManager has been unloaded. (took 0ms)
+[26-05-20 01:36:28] [INFO] [DEBUG] Starting unload of ArenaManagerImpl at 1779240988667
+[26-05-20 01:36:28] [INFO] [DEBUG] ArenaManagerImpl has been unloaded. (took 0ms)
+[26-05-20 01:36:28] [INFO] [DEBUG] Starting unload of KitManagerImpl at 1779240988667
+[26-05-20 01:36:28] [INFO] [DEBUG] KitManagerImpl has been unloaded. (took 0ms)
+[26-05-20 01:36:28] [INFO] [DEBUG] Starting unload of GuiListener at 1779240988667
+[26-05-20 01:36:28] [INFO] [DEBUG] GuiListener has been unloaded. (took 0ms)
+[26-05-20 01:36:28] [INFO] [DEBUG] Starting unload of UserManagerImpl at 1779240988667
+[26-05-20 01:36:28] [INFO] [DEBUG] UserManagerImpl has been unloaded. (took 23ms)
+[26-05-20 01:36:28] [INFO] [DEBUG] Starting unload of Lang at 1779240988690
+[26-05-20 01:36:28] [INFO] [DEBUG] Lang has been unloaded. (took 0ms)
+[26-05-20 01:36:28] [INFO] [DEBUG] Starting unload of Config at 1779240988690
+[26-05-20 01:36:28] [INFO] [DEBUG] Config has been unloaded. (took 0ms)
+[26-05-20 01:36:28] [INFO] [DEBUG] unload done (took 37ms)
+[26-05-20 01:36:28] [INFO] [DEBUG] Log#clearSources done (took 0ms)
+[26-05-20 01:37:02] [INFO] [DEBUG] onEnable start -> 1779241022503
+
+[26-05-20 01:37:02] [INFO] Using Economy Provider: com.earth2me.essentials.economy.vault.VaultEconomyProvider
+[26-05-20 01:37:02] [INFO] [DEBUG] Starting load of Config at 1779241022571
+[26-05-20 01:37:02] [INFO] [DEBUG] Config has been loaded. (took 22ms)
+[26-05-20 01:37:02] [INFO] [DEBUG] Starting load of Lang at 1779241022594
+[26-05-20 01:37:02] [INFO] [DEBUG] Lang has been loaded. (took 20ms)
+[26-05-20 01:37:02] [INFO] [DEBUG] Starting load of UserManagerImpl at 1779241022614
+[26-05-20 01:37:02] [INFO] [DEBUG] UserManagerImpl has been loaded. (took 1ms)
+[26-05-20 01:37:02] [INFO] [DEBUG] Starting load of GuiListener at 1779241022615
+[26-05-20 01:37:02] [INFO] [DEBUG] GuiListener has been loaded. (took 0ms)
+[26-05-20 01:37:02] [INFO] [DEBUG] Starting load of KitManagerImpl at 1779241022615
+[26-05-20 01:37:02] [INFO] KitManagerImpl: Loaded 0 kit(s).
+[26-05-20 01:37:02] [INFO] [DEBUG] KitManagerImpl has been loaded. (took 12ms)
+[26-05-20 01:37:02] [INFO] [DEBUG] Starting load of ArenaManagerImpl at 1779241022627
+[26-05-20 01:37:02] [INFO] ArenaManagerImpl: Loaded 0 arena(s).
+[26-05-20 01:37:02] [INFO] [DEBUG] ArenaManagerImpl has been loaded. (took 1ms)
+[26-05-20 01:37:02] [INFO] [DEBUG] Starting load of SettingsManager at 1779241022628
+[26-05-20 01:37:02] [INFO] [DEBUG] SettingsManager has been loaded. (took 1ms)
+[26-05-20 01:37:02] [INFO] [DEBUG] Starting load of PlayerInfoManager at 1779241022629
+[26-05-20 01:37:02] [WARNING] PlayerInfoManager: Lobby location was not set, using world's spawn location as default. Use the command /duels setlobby in-game to set the lobby location.
+[26-05-20 01:37:02] [INFO] [DEBUG] PlayerInfoManager has been loaded. (took 2ms)
+[26-05-20 01:37:02] [INFO] [DEBUG] Starting load of SpectateManagerImpl at 1779241022631
+[26-05-20 01:37:02] [INFO] [DEBUG] SpectateManagerImpl has been loaded. (took 1ms)
+[26-05-20 01:37:02] [INFO] [DEBUG] Starting load of BettingManager at 1779241022632
+[26-05-20 01:37:02] [INFO] [DEBUG] BettingManager has been loaded. (took 0ms)
+[26-05-20 01:37:02] [INFO] [DEBUG] Starting load of InventoryManager at 1779241022632
+[26-05-20 01:37:02] [INFO] [DEBUG] InventoryManager has been loaded. (took 1ms)
+[26-05-20 01:37:02] [INFO] [DEBUG] Starting load of DuelManager at 1779241022633
+[26-05-20 01:37:02] [INFO] [DEBUG] DuelManager has been loaded. (took 0ms)
+[26-05-20 01:37:02] [INFO] [DEBUG] Starting load of QueueManager at 1779241022633
+[26-05-20 01:37:02] [INFO] QueueManager: Loaded 0 queue(s).
+[26-05-20 01:37:02] [INFO] [DEBUG] QueueManager has been loaded. (took 1ms)
+[26-05-20 01:37:02] [INFO] [DEBUG] Starting load of QueueSignManagerImpl at 1779241022636
+[26-05-20 01:37:02] [INFO] QueueSignManagerImpl: Loaded 0 queue sign(s).
+[26-05-20 01:37:02] [INFO] [DEBUG] QueueSignManagerImpl has been loaded. (took 0ms)
+[26-05-20 01:37:02] [INFO] [DEBUG] Starting load of RequestManager at 1779241022636
+[26-05-20 01:37:02] [INFO] [DEBUG] RequestManager has been loaded. (took 0ms)
+[26-05-20 01:37:02] [INFO] [DEBUG] Starting load of Teleport at 1779241022636
+[26-05-20 01:37:02] [INFO] [DEBUG] Teleport has been loaded. (took 0ms)
+[26-05-20 01:37:02] [INFO] [DEBUG] Starting load of ExtensionManager at 1779241022637
+[26-05-20 01:37:02] [INFO] [DEBUG] ExtensionManager has been loaded. (took 0ms)
+[26-05-20 01:37:03] [INFO] No updates were available. You are on the latest version!
+[26-05-20 01:39:09] [INFO] [DEBUG] onDisable start -> 1779241149235
+
+[26-05-20 01:39:09] [INFO] [DEBUG] Starting unload of ExtensionManager at 1779241149237
+[26-05-20 01:39:09] [INFO] [DEBUG] ExtensionManager has been unloaded. (took 1ms)
+[26-05-20 01:39:09] [INFO] [DEBUG] Starting unload of Teleport at 1779241149238
+[26-05-20 01:39:09] [INFO] [DEBUG] Teleport has been unloaded. (took 0ms)
+[26-05-20 01:39:09] [INFO] [DEBUG] Starting unload of RequestManager at 1779241149238
+[26-05-20 01:39:09] [INFO] [DEBUG] RequestManager has been unloaded. (took 0ms)
+[26-05-20 01:39:09] [INFO] [DEBUG] Starting unload of QueueSignManagerImpl at 1779241149238
+[26-05-20 01:39:09] [INFO] [DEBUG] QueueSignManagerImpl has been unloaded. (took 0ms)
+[26-05-20 01:39:09] [INFO] [DEBUG] Starting unload of QueueManager at 1779241149238
+[26-05-20 01:39:09] [INFO] [DEBUG] QueueManager has been unloaded. (took 0ms)
+[26-05-20 01:39:09] [INFO] [DEBUG] Starting unload of DuelManager at 1779241149238
+[26-05-20 01:39:09] [INFO] [DEBUG] DuelManager has been unloaded. (took 0ms)
+[26-05-20 01:39:09] [INFO] [DEBUG] Starting unload of InventoryManager at 1779241149238
+[26-05-20 01:39:09] [INFO] [DEBUG] InventoryManager has been unloaded. (took 1ms)
+[26-05-20 01:39:09] [INFO] [DEBUG] Starting unload of BettingManager at 1779241149239
+[26-05-20 01:39:09] [INFO] [DEBUG] BettingManager has been unloaded. (took 0ms)
+[26-05-20 01:39:09] [INFO] [DEBUG] Starting unload of SpectateManagerImpl at 1779241149239
+[26-05-20 01:39:09] [INFO] [DEBUG] SpectateManagerImpl has been unloaded. (took 0ms)
+[26-05-20 01:39:09] [INFO] [DEBUG] Starting unload of PlayerInfoManager at 1779241149239
+[26-05-20 01:39:09] [INFO] [DEBUG] PlayerInfoManager has been unloaded. (took 2ms)
+[26-05-20 01:39:09] [INFO] [DEBUG] Starting unload of SettingsManager at 1779241149241
+[26-05-20 01:39:09] [INFO] [DEBUG] SettingsManager has been unloaded. (took 2ms)
+[26-05-20 01:39:09] [INFO] [DEBUG] Starting unload of ArenaManagerImpl at 1779241149243
+[26-05-20 01:39:09] [INFO] [DEBUG] ArenaManagerImpl has been unloaded. (took 0ms)
+[26-05-20 01:39:09] [INFO] [DEBUG] Starting unload of KitManagerImpl at 1779241149243
+[26-05-20 01:39:09] [INFO] [DEBUG] KitManagerImpl has been unloaded. (took 0ms)
+[26-05-20 01:39:09] [INFO] [DEBUG] Starting unload of GuiListener at 1779241149243
+[26-05-20 01:39:09] [INFO] [DEBUG] GuiListener has been unloaded. (took 1ms)
+[26-05-20 01:39:09] [INFO] [DEBUG] Starting unload of UserManagerImpl at 1779241149244
+[26-05-20 01:39:09] [INFO] [DEBUG] UserManagerImpl has been unloaded. (took 0ms)
+[26-05-20 01:39:09] [INFO] [DEBUG] Starting unload of Lang at 1779241149244
+[26-05-20 01:39:09] [INFO] [DEBUG] Lang has been unloaded. (took 0ms)
+[26-05-20 01:39:09] [INFO] [DEBUG] Starting unload of Config at 1779241149244
+[26-05-20 01:39:09] [INFO] [DEBUG] Config has been unloaded. (took 0ms)
+[26-05-20 01:39:09] [INFO] [DEBUG] unload done (took 10ms)
+[26-05-20 01:39:09] [INFO] [DEBUG] Log#clearSources done (took 0ms)
+[26-05-20 01:39:45] [INFO] [DEBUG] onEnable start -> 1779241185460
+
+[26-05-20 01:39:45] [INFO] Using Economy Provider: com.earth2me.essentials.economy.vault.VaultEconomyProvider
+[26-05-20 01:39:45] [INFO] [DEBUG] Starting load of Config at 1779241185591
+[26-05-20 01:39:45] [INFO] [DEBUG] Config has been loaded. (took 29ms)
+[26-05-20 01:39:45] [INFO] [DEBUG] Starting load of Lang at 1779241185620
+[26-05-20 01:39:45] [INFO] [DEBUG] Lang has been loaded. (took 29ms)
+[26-05-20 01:39:45] [INFO] [DEBUG] Starting load of UserManagerImpl at 1779241185650
+[26-05-20 01:39:45] [INFO] [DEBUG] UserManagerImpl has been loaded. (took 0ms)
+[26-05-20 01:39:45] [INFO] [DEBUG] Starting load of GuiListener at 1779241185650
+[26-05-20 01:39:45] [INFO] [DEBUG] GuiListener has been loaded. (took 1ms)
+[26-05-20 01:39:45] [INFO] [DEBUG] Starting load of KitManagerImpl at 1779241185651
+[26-05-20 01:39:45] [INFO] KitManagerImpl: Loaded 0 kit(s).
+[26-05-20 01:39:45] [INFO] [DEBUG] KitManagerImpl has been loaded. (took 7ms)
+[26-05-20 01:39:45] [INFO] [DEBUG] Starting load of ArenaManagerImpl at 1779241185660
+[26-05-20 01:39:45] [INFO] ArenaManagerImpl: Loaded 0 arena(s).
+[26-05-20 01:39:45] [INFO] [DEBUG] ArenaManagerImpl has been loaded. (took 4ms)
+[26-05-20 01:39:45] [INFO] [DEBUG] Starting load of SettingsManager at 1779241185664
+[26-05-20 01:39:45] [INFO] [DEBUG] SettingsManager has been loaded. (took 0ms)
+[26-05-20 01:39:45] [INFO] [DEBUG] Starting load of PlayerInfoManager at 1779241185665
+[26-05-20 01:39:45] [WARNING] PlayerInfoManager: Lobby location was not set, using world's spawn location as default. Use the command /duels setlobby in-game to set the lobby location.
+[26-05-20 01:39:45] [INFO] [DEBUG] PlayerInfoManager has been loaded. (took 0ms)
+[26-05-20 01:39:45] [INFO] [DEBUG] Starting load of SpectateManagerImpl at 1779241185666
+[26-05-20 01:39:45] [INFO] [DEBUG] SpectateManagerImpl has been loaded. (took 0ms)
+[26-05-20 01:39:45] [INFO] [DEBUG] Starting load of BettingManager at 1779241185666
+[26-05-20 01:39:45] [INFO] [DEBUG] BettingManager has been loaded. (took 0ms)
+[26-05-20 01:39:45] [INFO] [DEBUG] Starting load of InventoryManager at 1779241185666
+[26-05-20 01:39:45] [INFO] [DEBUG] InventoryManager has been loaded. (took 1ms)
+[26-05-20 01:39:45] [INFO] [DEBUG] Starting load of DuelManager at 1779241185667
+[26-05-20 01:39:45] [INFO] [DEBUG] DuelManager has been loaded. (took 0ms)
+[26-05-20 01:39:45] [INFO] [DEBUG] Starting load of QueueManager at 1779241185667
+[26-05-20 01:39:45] [INFO] QueueManager: Loaded 0 queue(s).
+[26-05-20 01:39:45] [INFO] [DEBUG] QueueManager has been loaded. (took 3ms)
+[26-05-20 01:39:45] [INFO] [DEBUG] Starting load of QueueSignManagerImpl at 1779241185670
+[26-05-20 01:39:45] [INFO] QueueSignManagerImpl: Loaded 0 queue sign(s).
+[26-05-20 01:39:45] [INFO] [DEBUG] QueueSignManagerImpl has been loaded. (took 1ms)
+[26-05-20 01:39:45] [INFO] [DEBUG] Starting load of RequestManager at 1779241185671
+[26-05-20 01:39:45] [INFO] [DEBUG] RequestManager has been loaded. (took 2ms)
+[26-05-20 01:39:45] [INFO] [DEBUG] Starting load of Teleport at 1779241185674
+[26-05-20 01:39:45] [INFO] [DEBUG] Teleport has been loaded. (took 0ms)
+[26-05-20 01:39:45] [INFO] [DEBUG] Starting load of ExtensionManager at 1779241185674
+[26-05-20 01:39:45] [INFO] [DEBUG] ExtensionManager has been loaded. (took 3ms)
+[26-05-20 01:39:46] [INFO] No updates were available. You are on the latest version!
+[26-05-20 23:12:23] [INFO] [DEBUG] onEnable start -> 1779318743039
+
+[26-05-20 23:12:23] [INFO] Using Economy Provider: com.earth2me.essentials.economy.vault.VaultEconomyProvider
+[26-05-20 23:12:23] [INFO] [DEBUG] Starting load of Config at 1779318743139
+[26-05-20 23:12:23] [INFO] [DEBUG] Config has been loaded. (took 44ms)
+[26-05-20 23:12:23] [INFO] [DEBUG] Starting load of Lang at 1779318743183
+[26-05-20 23:12:23] [INFO] [DEBUG] Lang has been loaded. (took 68ms)
+[26-05-20 23:12:23] [INFO] [DEBUG] Starting load of UserManagerImpl at 1779318743255
+[26-05-20 23:12:23] [INFO] [DEBUG] UserManagerImpl has been loaded. (took 0ms)
+[26-05-20 23:12:23] [INFO] [DEBUG] Starting load of GuiListener at 1779318743256
+[26-05-20 23:12:23] [INFO] [DEBUG] GuiListener has been loaded. (took 0ms)
+[26-05-20 23:12:23] [INFO] [DEBUG] Starting load of KitManagerImpl at 1779318743257
+[26-05-20 23:12:23] [INFO] KitManagerImpl: Loaded 0 kit(s).
+[26-05-20 23:12:23] [INFO] [DEBUG] KitManagerImpl has been loaded. (took 55ms)
+[26-05-20 23:12:23] [INFO] [DEBUG] Starting load of ArenaManagerImpl at 1779318743316
+[26-05-20 23:12:23] [INFO] ArenaManagerImpl: Loaded 0 arena(s).
+[26-05-20 23:12:23] [INFO] [DEBUG] ArenaManagerImpl has been loaded. (took 2ms)
+[26-05-20 23:12:23] [INFO] [DEBUG] Starting load of SettingsManager at 1779318743318
+[26-05-20 23:12:23] [INFO] [DEBUG] SettingsManager has been loaded. (took 0ms)
+[26-05-20 23:12:23] [INFO] [DEBUG] Starting load of PlayerInfoManager at 1779318743318
+[26-05-20 23:12:23] [WARNING] PlayerInfoManager: Lobby location was not set, using world's spawn location as default. Use the command /duels setlobby in-game to set the lobby location.
+[26-05-20 23:12:23] [INFO] [DEBUG] PlayerInfoManager has been loaded. (took 1ms)
+[26-05-20 23:12:23] [INFO] [DEBUG] Starting load of SpectateManagerImpl at 1779318743319
+[26-05-20 23:12:23] [INFO] [DEBUG] SpectateManagerImpl has been loaded. (took 1ms)
+[26-05-20 23:12:23] [INFO] [DEBUG] Starting load of BettingManager at 1779318743320
+[26-05-20 23:12:23] [INFO] [DEBUG] BettingManager has been loaded. (took 0ms)
+[26-05-20 23:12:23] [INFO] [DEBUG] Starting load of InventoryManager at 1779318743320
+[26-05-20 23:12:23] [INFO] [DEBUG] InventoryManager has been loaded. (took 1ms)
+[26-05-20 23:12:23] [INFO] [DEBUG] Starting load of DuelManager at 1779318743321
+[26-05-20 23:12:23] [INFO] [DEBUG] DuelManager has been loaded. (took 3ms)
+[26-05-20 23:12:23] [INFO] [DEBUG] Starting load of QueueManager at 1779318743324
+[26-05-20 23:12:23] [INFO] QueueManager: Loaded 0 queue(s).
+[26-05-20 23:12:23] [INFO] [DEBUG] QueueManager has been loaded. (took 3ms)
+[26-05-20 23:12:23] [INFO] [DEBUG] Starting load of QueueSignManagerImpl at 1779318743327
+[26-05-20 23:12:23] [INFO] QueueSignManagerImpl: Loaded 0 queue sign(s).
+[26-05-20 23:12:23] [INFO] [DEBUG] QueueSignManagerImpl has been loaded. (took 0ms)
+[26-05-20 23:12:23] [INFO] [DEBUG] Starting load of RequestManager at 1779318743327
+[26-05-20 23:12:23] [INFO] [DEBUG] RequestManager has been loaded. (took 0ms)
+[26-05-20 23:12:23] [INFO] [DEBUG] Starting load of Teleport at 1779318743327
+[26-05-20 23:12:23] [INFO] [DEBUG] Teleport has been loaded. (took 1ms)
+[26-05-20 23:12:23] [INFO] [DEBUG] Starting load of ExtensionManager at 1779318743331
+[26-05-20 23:12:23] [INFO] [DEBUG] ExtensionManager has been loaded. (took 0ms)
+[26-05-20 23:12:25] [INFO] No updates were available. You are on the latest version!
+[26-05-20 23:22:07] [INFO] [DEBUG] onDisable start -> 1779319327754
+
+[26-05-20 23:22:07] [INFO] [DEBUG] Starting unload of ExtensionManager at 1779319327756
+[26-05-20 23:22:07] [INFO] [DEBUG] ExtensionManager has been unloaded. (took 0ms)
+[26-05-20 23:22:07] [INFO] [DEBUG] Starting unload of Teleport at 1779319327756
+[26-05-20 23:22:07] [INFO] [DEBUG] Teleport has been unloaded. (took 0ms)
+[26-05-20 23:22:07] [INFO] [DEBUG] Starting unload of RequestManager at 1779319327756
+[26-05-20 23:22:07] [INFO] [DEBUG] RequestManager has been unloaded. (took 0ms)
+[26-05-20 23:22:07] [INFO] [DEBUG] Starting unload of QueueSignManagerImpl at 1779319327756
+[26-05-20 23:22:07] [INFO] [DEBUG] QueueSignManagerImpl has been unloaded. (took 1ms)
+[26-05-20 23:22:07] [INFO] [DEBUG] Starting unload of QueueManager at 1779319327757
+[26-05-20 23:22:07] [INFO] [DEBUG] QueueManager has been unloaded. (took 0ms)
+[26-05-20 23:22:07] [INFO] [DEBUG] Starting unload of DuelManager at 1779319327757
+[26-05-20 23:22:07] [INFO] [DEBUG] DuelManager has been unloaded. (took 0ms)
+[26-05-20 23:22:07] [INFO] [DEBUG] Starting unload of InventoryManager at 1779319327757
+[26-05-20 23:22:07] [INFO] [DEBUG] InventoryManager has been unloaded. (took 0ms)
+[26-05-20 23:22:07] [INFO] [DEBUG] Starting unload of BettingManager at 1779319327757
+[26-05-20 23:22:07] [INFO] [DEBUG] BettingManager has been unloaded. (took 0ms)
+[26-05-20 23:22:07] [INFO] [DEBUG] Starting unload of SpectateManagerImpl at 1779319327757
+[26-05-20 23:22:07] [INFO] [DEBUG] SpectateManagerImpl has been unloaded. (took 0ms)
+[26-05-20 23:22:07] [INFO] [DEBUG] Starting unload of PlayerInfoManager at 1779319327757
+[26-05-20 23:22:07] [INFO] [DEBUG] PlayerInfoManager has been unloaded. (took 1ms)
+[26-05-20 23:22:07] [INFO] [DEBUG] Starting unload of SettingsManager at 1779319327758
+[26-05-20 23:22:07] [INFO] [DEBUG] SettingsManager has been unloaded. (took 0ms)
+[26-05-20 23:22:07] [INFO] [DEBUG] Starting unload of ArenaManagerImpl at 1779319327758
+[26-05-20 23:22:07] [INFO] [DEBUG] ArenaManagerImpl has been unloaded. (took 0ms)
+[26-05-20 23:22:07] [INFO] [DEBUG] Starting unload of KitManagerImpl at 1779319327758
+[26-05-20 23:22:07] [INFO] [DEBUG] KitManagerImpl has been unloaded. (took 0ms)
+[26-05-20 23:22:07] [INFO] [DEBUG] Starting unload of GuiListener at 1779319327758
+[26-05-20 23:22:07] [INFO] [DEBUG] GuiListener has been unloaded. (took 0ms)
+[26-05-20 23:22:07] [INFO] [DEBUG] Starting unload of UserManagerImpl at 1779319327758
+[26-05-20 23:22:07] [INFO] [DEBUG] UserManagerImpl has been unloaded. (took 0ms)
+[26-05-20 23:22:07] [INFO] [DEBUG] Starting unload of Lang at 1779319327758
+[26-05-20 23:22:07] [INFO] [DEBUG] Lang has been unloaded. (took 0ms)
+[26-05-20 23:22:07] [INFO] [DEBUG] Starting unload of Config at 1779319327758
+[26-05-20 23:22:07] [INFO] [DEBUG] Config has been unloaded. (took 1ms)
+[26-05-20 23:22:07] [INFO] [DEBUG] unload done (took 5ms)
+[26-05-20 23:22:07] [INFO] [DEBUG] Log#clearSources done (took 0ms)
+[26-05-20 23:22:50] [INFO] [DEBUG] onEnable start -> 1779319370649
+
+[26-05-20 23:22:50] [INFO] Using Economy Provider: com.earth2me.essentials.economy.vault.VaultEconomyProvider
+[26-05-20 23:22:50] [INFO] [DEBUG] Starting load of Config at 1779319370785
+[26-05-20 23:22:50] [INFO] [DEBUG] Config has been loaded. (took 49ms)
+[26-05-20 23:22:50] [INFO] [DEBUG] Starting load of Lang at 1779319370835
+[26-05-20 23:22:50] [INFO] [DEBUG] Lang has been loaded. (took 44ms)
+[26-05-20 23:22:50] [INFO] [DEBUG] Starting load of UserManagerImpl at 1779319370880
+[26-05-20 23:22:50] [INFO] [DEBUG] UserManagerImpl has been loaded. (took 1ms)
+[26-05-20 23:22:50] [INFO] [DEBUG] Starting load of GuiListener at 1779319370883
+[26-05-20 23:22:50] [INFO] [DEBUG] GuiListener has been loaded. (took 0ms)
+[26-05-20 23:22:50] [INFO] [DEBUG] Starting load of KitManagerImpl at 1779319370883
+[26-05-20 23:22:50] [INFO] KitManagerImpl: Loaded 0 kit(s).
+[26-05-20 23:22:50] [INFO] [DEBUG] KitManagerImpl has been loaded. (took 17ms)
+[26-05-20 23:22:50] [INFO] [DEBUG] Starting load of ArenaManagerImpl at 1779319370900
+[26-05-20 23:22:50] [INFO] ArenaManagerImpl: Loaded 0 arena(s).
+[26-05-20 23:22:50] [INFO] [DEBUG] ArenaManagerImpl has been loaded. (took 1ms)
+[26-05-20 23:22:50] [INFO] [DEBUG] Starting load of SettingsManager at 1779319370901
+[26-05-20 23:22:50] [INFO] [DEBUG] SettingsManager has been loaded. (took 0ms)
+[26-05-20 23:22:50] [INFO] [DEBUG] Starting load of PlayerInfoManager at 1779319370901
+[26-05-20 23:22:50] [WARNING] PlayerInfoManager: Lobby location was not set, using world's spawn location as default. Use the command /duels setlobby in-game to set the lobby location.
+[26-05-20 23:22:50] [INFO] [DEBUG] PlayerInfoManager has been loaded. (took 2ms)
+[26-05-20 23:22:50] [INFO] [DEBUG] Starting load of SpectateManagerImpl at 1779319370903
+[26-05-20 23:22:50] [INFO] [DEBUG] SpectateManagerImpl has been loaded. (took 1ms)
+[26-05-20 23:22:50] [INFO] [DEBUG] Starting load of BettingManager at 1779319370904
+[26-05-20 23:22:50] [INFO] [DEBUG] BettingManager has been loaded. (took 0ms)
+[26-05-20 23:22:50] [INFO] [DEBUG] Starting load of InventoryManager at 1779319370904
+[26-05-20 23:22:50] [INFO] [DEBUG] InventoryManager has been loaded. (took 0ms)
+[26-05-20 23:22:50] [INFO] [DEBUG] Starting load of DuelManager at 1779319370904
+[26-05-20 23:22:50] [INFO] [DEBUG] DuelManager has been loaded. (took 0ms)
+[26-05-20 23:22:50] [INFO] [DEBUG] Starting load of QueueManager at 1779319370904
+[26-05-20 23:22:50] [INFO] QueueManager: Loaded 0 queue(s).
+[26-05-20 23:22:50] [INFO] [DEBUG] QueueManager has been loaded. (took 3ms)
+[26-05-20 23:22:50] [INFO] [DEBUG] Starting load of QueueSignManagerImpl at 1779319370908
+[26-05-20 23:22:50] [INFO] QueueSignManagerImpl: Loaded 0 queue sign(s).
+[26-05-20 23:22:50] [INFO] [DEBUG] QueueSignManagerImpl has been loaded. (took 0ms)
+[26-05-20 23:22:50] [INFO] [DEBUG] Starting load of RequestManager at 1779319370908
+[26-05-20 23:22:50] [INFO] [DEBUG] RequestManager has been loaded. (took 0ms)
+[26-05-20 23:22:50] [INFO] [DEBUG] Starting load of Teleport at 1779319370908
+[26-05-20 23:22:50] [INFO] [DEBUG] Teleport has been loaded. (took 1ms)
+[26-05-20 23:22:50] [INFO] [DEBUG] Starting load of ExtensionManager at 1779319370909
+[26-05-20 23:22:50] [INFO] [DEBUG] ExtensionManager has been loaded. (took 0ms)
+[26-05-20 23:22:52] [INFO] No updates were available. You are on the latest version!
+[26-05-20 23:26:55] [INFO] [DEBUG] onEnable start -> 1779319615352
+
+[26-05-20 23:26:55] [INFO] Using Economy Provider: com.earth2me.essentials.economy.vault.VaultEconomyProvider
+[26-05-20 23:26:55] [INFO] [DEBUG] Starting load of Config at 1779319615412
+[26-05-20 23:26:55] [INFO] [DEBUG] Config has been loaded. (took 22ms)
+[26-05-20 23:26:55] [INFO] [DEBUG] Starting load of Lang at 1779319615434
+[26-05-20 23:26:55] [INFO] [DEBUG] Lang has been loaded. (took 21ms)
+[26-05-20 23:26:55] [INFO] [DEBUG] Starting load of UserManagerImpl at 1779319615456
+[26-05-20 23:26:55] [INFO] [DEBUG] UserManagerImpl has been loaded. (took 0ms)
+[26-05-20 23:26:55] [INFO] [DEBUG] Starting load of GuiListener at 1779319615456
+[26-05-20 23:26:55] [INFO] [DEBUG] GuiListener has been loaded. (took 0ms)
+[26-05-20 23:26:55] [INFO] [DEBUG] Starting load of KitManagerImpl at 1779319615456
+[26-05-20 23:26:55] [INFO] KitManagerImpl: Loaded 0 kit(s).
+[26-05-20 23:26:55] [INFO] [DEBUG] KitManagerImpl has been loaded. (took 6ms)
+[26-05-20 23:26:55] [INFO] [DEBUG] Starting load of ArenaManagerImpl at 1779319615462
+[26-05-20 23:26:55] [INFO] ArenaManagerImpl: Loaded 0 arena(s).
+[26-05-20 23:26:55] [INFO] [DEBUG] ArenaManagerImpl has been loaded. (took 2ms)
+[26-05-20 23:26:55] [INFO] [DEBUG] Starting load of SettingsManager at 1779319615464
+[26-05-20 23:26:55] [INFO] [DEBUG] SettingsManager has been loaded. (took 0ms)
+[26-05-20 23:26:55] [INFO] [DEBUG] Starting load of PlayerInfoManager at 1779319615464
+[26-05-20 23:26:55] [WARNING] PlayerInfoManager: Lobby location was not set, using world's spawn location as default. Use the command /duels setlobby in-game to set the lobby location.
+[26-05-20 23:26:55] [INFO] [DEBUG] PlayerInfoManager has been loaded. (took 1ms)
+[26-05-20 23:26:55] [INFO] [DEBUG] Starting load of SpectateManagerImpl at 1779319615467
+[26-05-20 23:26:55] [INFO] [DEBUG] SpectateManagerImpl has been loaded. (took 0ms)
+[26-05-20 23:26:55] [INFO] [DEBUG] Starting load of BettingManager at 1779319615467
+[26-05-20 23:26:55] [INFO] [DEBUG] BettingManager has been loaded. (took 0ms)
+[26-05-20 23:26:55] [INFO] [DEBUG] Starting load of InventoryManager at 1779319615467
+[26-05-20 23:26:55] [INFO] [DEBUG] InventoryManager has been loaded. (took 0ms)
+[26-05-20 23:26:55] [INFO] [DEBUG] Starting load of DuelManager at 1779319615467
+[26-05-20 23:26:55] [INFO] [DEBUG] DuelManager has been loaded. (took 0ms)
+[26-05-20 23:26:55] [INFO] [DEBUG] Starting load of QueueManager at 1779319615467
+[26-05-20 23:26:55] [INFO] QueueManager: Loaded 0 queue(s).
+[26-05-20 23:26:55] [INFO] [DEBUG] QueueManager has been loaded. (took 3ms)
+[26-05-20 23:26:55] [INFO] [DEBUG] Starting load of QueueSignManagerImpl at 1779319615472
+[26-05-20 23:26:55] [INFO] QueueSignManagerImpl: Loaded 0 queue sign(s).
+[26-05-20 23:26:55] [INFO] [DEBUG] QueueSignManagerImpl has been loaded. (took 0ms)
+[26-05-20 23:26:55] [INFO] [DEBUG] Starting load of RequestManager at 1779319615472
+[26-05-20 23:26:55] [INFO] [DEBUG] RequestManager has been loaded. (took 0ms)
+[26-05-20 23:26:55] [INFO] [DEBUG] Starting load of Teleport at 1779319615472
+[26-05-20 23:26:55] [INFO] [DEBUG] Teleport has been loaded. (took 0ms)
+[26-05-20 23:26:55] [INFO] [DEBUG] Starting load of ExtensionManager at 1779319615473
+[26-05-20 23:26:55] [INFO] [DEBUG] ExtensionManager has been loaded. (took 2ms)
+[26-05-20 23:26:56] [INFO] No updates were available. You are on the latest version!
+[26-05-20 23:27:02] [INFO] [DEBUG] onDisable start -> 1779319622853
+
+[26-05-20 23:27:02] [INFO] [DEBUG] Starting unload of ExtensionManager at 1779319622857
+[26-05-20 23:27:02] [INFO] [DEBUG] ExtensionManager has been unloaded. (took 0ms)
+[26-05-20 23:27:02] [INFO] [DEBUG] Starting unload of Teleport at 1779319622857
+[26-05-20 23:27:02] [INFO] [DEBUG] Teleport has been unloaded. (took 0ms)
+[26-05-20 23:27:02] [INFO] [DEBUG] Starting unload of RequestManager at 1779319622857
+[26-05-20 23:27:02] [INFO] [DEBUG] RequestManager has been unloaded. (took 0ms)
+[26-05-20 23:27:02] [INFO] [DEBUG] Starting unload of QueueSignManagerImpl at 1779319622858
+[26-05-20 23:27:02] [INFO] [DEBUG] QueueSignManagerImpl has been unloaded. (took 0ms)
+[26-05-20 23:27:02] [INFO] [DEBUG] Starting unload of QueueManager at 1779319622858
+[26-05-20 23:27:02] [INFO] [DEBUG] QueueManager has been unloaded. (took 0ms)
+[26-05-20 23:27:02] [INFO] [DEBUG] Starting unload of DuelManager at 1779319622858
+[26-05-20 23:27:02] [INFO] [DEBUG] DuelManager has been unloaded. (took 0ms)
+[26-05-20 23:27:02] [INFO] [DEBUG] Starting unload of InventoryManager at 1779319622858
+[26-05-20 23:27:02] [INFO] [DEBUG] InventoryManager has been unloaded. (took 0ms)
+[26-05-20 23:27:02] [INFO] [DEBUG] Starting unload of BettingManager at 1779319622858
+[26-05-20 23:27:02] [INFO] [DEBUG] BettingManager has been unloaded. (took 0ms)
+[26-05-20 23:27:02] [INFO] [DEBUG] Starting unload of SpectateManagerImpl at 1779319622858
+[26-05-20 23:27:02] [INFO] [DEBUG] SpectateManagerImpl has been unloaded. (took 0ms)
+[26-05-20 23:27:02] [INFO] [DEBUG] Starting unload of PlayerInfoManager at 1779319622858
+[26-05-20 23:27:02] [INFO] [DEBUG] PlayerInfoManager has been unloaded. (took 4ms)
+[26-05-20 23:27:02] [INFO] [DEBUG] Starting unload of SettingsManager at 1779319622862
+[26-05-20 23:27:02] [INFO] [DEBUG] SettingsManager has been unloaded. (took 0ms)
+[26-05-20 23:27:02] [INFO] [DEBUG] Starting unload of ArenaManagerImpl at 1779319622862
+[26-05-20 23:27:02] [INFO] [DEBUG] ArenaManagerImpl has been unloaded. (took 0ms)
+[26-05-20 23:27:02] [INFO] [DEBUG] Starting unload of KitManagerImpl at 1779319622862
+[26-05-20 23:27:02] [INFO] [DEBUG] KitManagerImpl has been unloaded. (took 0ms)
+[26-05-20 23:27:02] [INFO] [DEBUG] Starting unload of GuiListener at 1779319622862
+[26-05-20 23:27:02] [INFO] [DEBUG] GuiListener has been unloaded. (took 1ms)
+[26-05-20 23:27:02] [INFO] [DEBUG] Starting unload of UserManagerImpl at 1779319622864
+[26-05-20 23:27:02] [INFO] [DEBUG] UserManagerImpl has been unloaded. (took 0ms)
+[26-05-20 23:27:02] [INFO] [DEBUG] Starting unload of Lang at 1779319622864
+[26-05-20 23:27:02] [INFO] [DEBUG] Lang has been unloaded. (took 0ms)
+[26-05-20 23:27:02] [INFO] [DEBUG] Starting unload of Config at 1779319622864
+[26-05-20 23:27:02] [INFO] [DEBUG] Config has been unloaded. (took 0ms)
+[26-05-20 23:27:02] [INFO] [DEBUG] unload done (took 11ms)
+[26-05-20 23:27:02] [INFO] [DEBUG] Log#clearSources done (took 0ms)
+[26-05-20 23:27:43] [INFO] [DEBUG] onEnable start -> 1779319663473
+
+[26-05-20 23:27:43] [INFO] Using Economy Provider: com.earth2me.essentials.economy.vault.VaultEconomyProvider
+[26-05-20 23:27:43] [INFO] [DEBUG] Starting load of Config at 1779319663534
+[26-05-20 23:27:43] [INFO] [DEBUG] Config has been loaded. (took 22ms)
+[26-05-20 23:27:43] [INFO] [DEBUG] Starting load of Lang at 1779319663556
+[26-05-20 23:27:43] [INFO] [DEBUG] Lang has been loaded. (took 22ms)
+[26-05-20 23:27:43] [INFO] [DEBUG] Starting load of UserManagerImpl at 1779319663578
+[26-05-20 23:27:43] [INFO] [DEBUG] UserManagerImpl has been loaded. (took 0ms)
+[26-05-20 23:27:43] [INFO] [DEBUG] Starting load of GuiListener at 1779319663578
+[26-05-20 23:27:43] [INFO] [DEBUG] GuiListener has been loaded. (took 1ms)
+[26-05-20 23:27:43] [INFO] [DEBUG] Starting load of KitManagerImpl at 1779319663581
+[26-05-20 23:27:43] [INFO] KitManagerImpl: Loaded 0 kit(s).
+[26-05-20 23:27:43] [INFO] [DEBUG] KitManagerImpl has been loaded. (took 14ms)
+[26-05-20 23:27:43] [INFO] [DEBUG] Starting load of ArenaManagerImpl at 1779319663595
+[26-05-20 23:27:43] [INFO] ArenaManagerImpl: Loaded 0 arena(s).
+[26-05-20 23:27:43] [INFO] [DEBUG] ArenaManagerImpl has been loaded. (took 5ms)
+[26-05-20 23:27:43] [INFO] [DEBUG] Starting load of SettingsManager at 1779319663600
+[26-05-20 23:27:43] [INFO] [DEBUG] SettingsManager has been loaded. (took 0ms)
+[26-05-20 23:27:43] [INFO] [DEBUG] Starting load of PlayerInfoManager at 1779319663600
+[26-05-20 23:27:43] [WARNING] PlayerInfoManager: Lobby location was not set, using world's spawn location as default. Use the command /duels setlobby in-game to set the lobby location.
+[26-05-20 23:27:43] [INFO] [DEBUG] PlayerInfoManager has been loaded. (took 0ms)
+[26-05-20 23:27:43] [INFO] [DEBUG] Starting load of SpectateManagerImpl at 1779319663600
+[26-05-20 23:27:43] [INFO] [DEBUG] SpectateManagerImpl has been loaded. (took 0ms)
+[26-05-20 23:27:43] [INFO] [DEBUG] Starting load of BettingManager at 1779319663600
+[26-05-20 23:27:43] [INFO] [DEBUG] BettingManager has been loaded. (took 0ms)
+[26-05-20 23:27:43] [INFO] [DEBUG] Starting load of InventoryManager at 1779319663600
+[26-05-20 23:27:43] [INFO] [DEBUG] InventoryManager has been loaded. (took 3ms)
+[26-05-20 23:27:43] [INFO] [DEBUG] Starting load of DuelManager at 1779319663603
+[26-05-20 23:27:43] [INFO] [DEBUG] DuelManager has been loaded. (took 0ms)
+[26-05-20 23:27:43] [INFO] [DEBUG] Starting load of QueueManager at 1779319663603
+[26-05-20 23:27:43] [INFO] QueueManager: Loaded 0 queue(s).
+[26-05-20 23:27:43] [INFO] [DEBUG] QueueManager has been loaded. (took 0ms)
+[26-05-20 23:27:43] [INFO] [DEBUG] Starting load of QueueSignManagerImpl at 1779319663604
+[26-05-20 23:27:43] [INFO] QueueSignManagerImpl: Loaded 0 queue sign(s).
+[26-05-20 23:27:43] [INFO] [DEBUG] QueueSignManagerImpl has been loaded. (took 2ms)
+[26-05-20 23:27:43] [INFO] [DEBUG] Starting load of RequestManager at 1779319663606
+[26-05-20 23:27:43] [INFO] [DEBUG] RequestManager has been loaded. (took 0ms)
+[26-05-20 23:27:43] [INFO] [DEBUG] Starting load of Teleport at 1779319663606
+[26-05-20 23:27:43] [INFO] [DEBUG] Teleport has been loaded. (took 0ms)
+[26-05-20 23:27:43] [INFO] [DEBUG] Starting load of ExtensionManager at 1779319663606
+[26-05-20 23:27:43] [INFO] [DEBUG] ExtensionManager has been loaded. (took 0ms)
+[26-05-20 23:27:44] [INFO] No updates were available. You are on the latest version!
+[26-05-20 23:27:50] [INFO] [DEBUG] onDisable start -> 1779319670966
+
+[26-05-20 23:27:50] [INFO] [DEBUG] Starting unload of ExtensionManager at 1779319670979
+[26-05-20 23:27:50] [INFO] [DEBUG] ExtensionManager has been unloaded. (took 0ms)
+[26-05-20 23:27:50] [INFO] [DEBUG] Starting unload of Teleport at 1779319670979
+[26-05-20 23:27:50] [INFO] [DEBUG] Teleport has been unloaded. (took 0ms)
+[26-05-20 23:27:50] [INFO] [DEBUG] Starting unload of RequestManager at 1779319670979
+[26-05-20 23:27:50] [INFO] [DEBUG] RequestManager has been unloaded. (took 0ms)
+[26-05-20 23:27:50] [INFO] [DEBUG] Starting unload of QueueSignManagerImpl at 1779319670979
+[26-05-20 23:27:50] [INFO] [DEBUG] QueueSignManagerImpl has been unloaded. (took 1ms)
+[26-05-20 23:27:50] [INFO] [DEBUG] Starting unload of QueueManager at 1779319670980
+[26-05-20 23:27:50] [INFO] [DEBUG] QueueManager has been unloaded. (took 0ms)
+[26-05-20 23:27:50] [INFO] [DEBUG] Starting unload of DuelManager at 1779319670980
+[26-05-20 23:27:50] [INFO] [DEBUG] DuelManager has been unloaded. (took 0ms)
+[26-05-20 23:27:50] [INFO] [DEBUG] Starting unload of InventoryManager at 1779319670980
+[26-05-20 23:27:50] [INFO] [DEBUG] InventoryManager has been unloaded. (took 0ms)
+[26-05-20 23:27:50] [INFO] [DEBUG] Starting unload of BettingManager at 1779319670980
+[26-05-20 23:27:50] [INFO] [DEBUG] BettingManager has been unloaded. (took 0ms)
+[26-05-20 23:27:50] [INFO] [DEBUG] Starting unload of SpectateManagerImpl at 1779319670980
+[26-05-20 23:27:50] [INFO] [DEBUG] SpectateManagerImpl has been unloaded. (took 0ms)
+[26-05-20 23:27:50] [INFO] [DEBUG] Starting unload of PlayerInfoManager at 1779319670980
+[26-05-20 23:27:50] [INFO] [DEBUG] PlayerInfoManager has been unloaded. (took 4ms)
+[26-05-20 23:27:50] [INFO] [DEBUG] Starting unload of SettingsManager at 1779319670984
+[26-05-20 23:27:50] [INFO] [DEBUG] SettingsManager has been unloaded. (took 2ms)
+[26-05-20 23:27:50] [INFO] [DEBUG] Starting unload of ArenaManagerImpl at 1779319670986
+[26-05-20 23:27:50] [INFO] [DEBUG] ArenaManagerImpl has been unloaded. (took 0ms)
+[26-05-20 23:27:50] [INFO] [DEBUG] Starting unload of KitManagerImpl at 1779319670986
+[26-05-20 23:27:50] [INFO] [DEBUG] KitManagerImpl has been unloaded. (took 0ms)
+[26-05-20 23:27:50] [INFO] [DEBUG] Starting unload of GuiListener at 1779319670986
+[26-05-20 23:27:50] [INFO] [DEBUG] GuiListener has been unloaded. (took 1ms)
+[26-05-20 23:27:50] [INFO] [DEBUG] Starting unload of UserManagerImpl at 1779319670987
+[26-05-20 23:27:50] [INFO] [DEBUG] UserManagerImpl has been unloaded. (took 0ms)
+[26-05-20 23:27:50] [INFO] [DEBUG] Starting unload of Lang at 1779319670987
+[26-05-20 23:27:50] [INFO] [DEBUG] Lang has been unloaded. (took 0ms)
+[26-05-20 23:27:50] [INFO] [DEBUG] Starting unload of Config at 1779319670987
+[26-05-20 23:27:50] [INFO] [DEBUG] Config has been unloaded. (took 1ms)
+[26-05-20 23:27:50] [INFO] [DEBUG] unload done (took 22ms)
+[26-05-20 23:27:50] [INFO] [DEBUG] Log#clearSources done (took 0ms)
+[26-05-20 23:28:25] [INFO] [DEBUG] onEnable start -> 1779319705272
+
+[26-05-20 23:28:25] [INFO] Using Economy Provider: com.earth2me.essentials.economy.vault.VaultEconomyProvider
+[26-05-20 23:28:25] [INFO] [DEBUG] Starting load of Config at 1779319705343
+[26-05-20 23:28:25] [INFO] [DEBUG] Config has been loaded. (took 30ms)
+[26-05-20 23:28:25] [INFO] [DEBUG] Starting load of Lang at 1779319705373
+[26-05-20 23:28:25] [INFO] [DEBUG] Lang has been loaded. (took 36ms)
+[26-05-20 23:28:25] [INFO] [DEBUG] Starting load of UserManagerImpl at 1779319705409
+[26-05-20 23:28:25] [INFO] [DEBUG] UserManagerImpl has been loaded. (took 1ms)
+[26-05-20 23:28:25] [INFO] [DEBUG] Starting load of GuiListener at 1779319705411
+[26-05-20 23:28:25] [INFO] [DEBUG] GuiListener has been loaded. (took 0ms)
+[26-05-20 23:28:25] [INFO] [DEBUG] Starting load of KitManagerImpl at 1779319705411
+[26-05-20 23:28:25] [INFO] KitManagerImpl: Loaded 0 kit(s).
+[26-05-20 23:28:25] [INFO] [DEBUG] KitManagerImpl has been loaded. (took 14ms)
+[26-05-20 23:28:25] [INFO] [DEBUG] Starting load of ArenaManagerImpl at 1779319705425
+[26-05-20 23:28:25] [INFO] ArenaManagerImpl: Loaded 0 arena(s).
+[26-05-20 23:28:25] [INFO] [DEBUG] ArenaManagerImpl has been loaded. (took 2ms)
+[26-05-20 23:28:25] [INFO] [DEBUG] Starting load of SettingsManager at 1779319705427
+[26-05-20 23:28:25] [INFO] [DEBUG] SettingsManager has been loaded. (took 0ms)
+[26-05-20 23:28:25] [INFO] [DEBUG] Starting load of PlayerInfoManager at 1779319705427
+[26-05-20 23:28:25] [WARNING] PlayerInfoManager: Lobby location was not set, using world's spawn location as default. Use the command /duels setlobby in-game to set the lobby location.
+[26-05-20 23:28:25] [INFO] [DEBUG] PlayerInfoManager has been loaded. (took 1ms)
+[26-05-20 23:28:25] [INFO] [DEBUG] Starting load of SpectateManagerImpl at 1779319705428
+[26-05-20 23:28:25] [INFO] [DEBUG] SpectateManagerImpl has been loaded. (took 0ms)
+[26-05-20 23:28:25] [INFO] [DEBUG] Starting load of BettingManager at 1779319705428
+[26-05-20 23:28:25] [INFO] [DEBUG] BettingManager has been loaded. (took 0ms)
+[26-05-20 23:28:25] [INFO] [DEBUG] Starting load of InventoryManager at 1779319705428
+[26-05-20 23:28:25] [INFO] [DEBUG] InventoryManager has been loaded. (took 2ms)
+[26-05-20 23:28:25] [INFO] [DEBUG] Starting load of DuelManager at 1779319705430
+[26-05-20 23:28:25] [INFO] [DEBUG] DuelManager has been loaded. (took 1ms)
+[26-05-20 23:28:25] [INFO] [DEBUG] Starting load of QueueManager at 1779319705431
+[26-05-20 23:28:25] [INFO] QueueManager: Loaded 0 queue(s).
+[26-05-20 23:28:25] [INFO] [DEBUG] QueueManager has been loaded. (took 3ms)
+[26-05-20 23:28:25] [INFO] [DEBUG] Starting load of QueueSignManagerImpl at 1779319705434
+[26-05-20 23:28:25] [INFO] QueueSignManagerImpl: Loaded 0 queue sign(s).
+[26-05-20 23:28:25] [INFO] [DEBUG] QueueSignManagerImpl has been loaded. (took 1ms)
+[26-05-20 23:28:25] [INFO] [DEBUG] Starting load of RequestManager at 1779319705438
+[26-05-20 23:28:25] [INFO] [DEBUG] RequestManager has been loaded. (took 0ms)
+[26-05-20 23:28:25] [INFO] [DEBUG] Starting load of Teleport at 1779319705438
+[26-05-20 23:28:25] [INFO] [DEBUG] Teleport has been loaded. (took 0ms)
+[26-05-20 23:28:25] [INFO] [DEBUG] Starting load of ExtensionManager at 1779319705438
+[26-05-20 23:28:25] [INFO] [DEBUG] ExtensionManager has been loaded. (took 0ms)
+[26-05-20 23:28:26] [INFO] No updates were available. You are on the latest version!
+[26-05-20 23:34:57] [INFO] [DEBUG] onEnable start -> 1779320097759
+
+[26-05-20 23:34:57] [INFO] Using Economy Provider: com.earth2me.essentials.economy.vault.VaultEconomyProvider
+[26-05-20 23:34:57] [INFO] [DEBUG] Starting load of Config at 1779320097934
+[26-05-20 23:34:57] [INFO] [DEBUG] Config has been loaded. (took 29ms)
+[26-05-20 23:34:57] [INFO] [DEBUG] Starting load of Lang at 1779320097963
+[26-05-20 23:34:57] [INFO] [DEBUG] Lang has been loaded. (took 20ms)
+[26-05-20 23:34:57] [INFO] [DEBUG] Starting load of UserManagerImpl at 1779320097983
+[26-05-20 23:34:57] [INFO] [DEBUG] UserManagerImpl has been loaded. (took 0ms)
+[26-05-20 23:34:57] [INFO] [DEBUG] Starting load of GuiListener at 1779320097984
+[26-05-20 23:34:57] [INFO] [DEBUG] GuiListener has been loaded. (took 0ms)
+[26-05-20 23:34:57] [INFO] [DEBUG] Starting load of KitManagerImpl at 1779320097987
+[26-05-20 23:34:57] [INFO] KitManagerImpl: Loaded 0 kit(s).
+[26-05-20 23:34:57] [INFO] [DEBUG] KitManagerImpl has been loaded. (took 9ms)
+[26-05-20 23:34:57] [INFO] [DEBUG] Starting load of ArenaManagerImpl at 1779320097997
+[26-05-20 23:34:57] [INFO] ArenaManagerImpl: Loaded 0 arena(s).
+[26-05-20 23:34:57] [INFO] [DEBUG] ArenaManagerImpl has been loaded. (took 1ms)
+[26-05-20 23:34:57] [INFO] [DEBUG] Starting load of SettingsManager at 1779320097998
+[26-05-20 23:34:57] [INFO] [DEBUG] SettingsManager has been loaded. (took 0ms)
+[26-05-20 23:34:57] [INFO] [DEBUG] Starting load of PlayerInfoManager at 1779320097998
+[26-05-20 23:34:57] [WARNING] PlayerInfoManager: Lobby location was not set, using world's spawn location as default. Use the command /duels setlobby in-game to set the lobby location.
+[26-05-20 23:34:57] [INFO] [DEBUG] PlayerInfoManager has been loaded. (took 1ms)
+[26-05-20 23:34:57] [INFO] [DEBUG] Starting load of SpectateManagerImpl at 1779320097999
+[26-05-20 23:34:57] [INFO] [DEBUG] SpectateManagerImpl has been loaded. (took 0ms)
+[26-05-20 23:34:57] [INFO] [DEBUG] Starting load of BettingManager at 1779320097999
+[26-05-20 23:34:57] [INFO] [DEBUG] BettingManager has been loaded. (took 0ms)
+[26-05-20 23:34:57] [INFO] [DEBUG] Starting load of InventoryManager at 1779320097999
+[26-05-20 23:34:58] [INFO] [DEBUG] InventoryManager has been loaded. (took 2ms)
+[26-05-20 23:34:58] [INFO] [DEBUG] Starting load of DuelManager at 1779320098001
+[26-05-20 23:34:58] [INFO] [DEBUG] DuelManager has been loaded. (took 1ms)
+[26-05-20 23:34:58] [INFO] [DEBUG] Starting load of QueueManager at 1779320098002
+[26-05-20 23:34:58] [INFO] QueueManager: Loaded 0 queue(s).
+[26-05-20 23:34:58] [INFO] [DEBUG] QueueManager has been loaded. (took 2ms)
+[26-05-20 23:34:58] [INFO] [DEBUG] Starting load of QueueSignManagerImpl at 1779320098005
+[26-05-20 23:34:58] [INFO] QueueSignManagerImpl: Loaded 0 queue sign(s).
+[26-05-20 23:34:58] [INFO] [DEBUG] QueueSignManagerImpl has been loaded. (took 0ms)
+[26-05-20 23:34:58] [INFO] [DEBUG] Starting load of RequestManager at 1779320098005
+[26-05-20 23:34:58] [INFO] [DEBUG] RequestManager has been loaded. (took 0ms)
+[26-05-20 23:34:58] [INFO] [DEBUG] Starting load of Teleport at 1779320098005
+[26-05-20 23:34:58] [INFO] [DEBUG] Teleport has been loaded. (took 2ms)
+[26-05-20 23:34:58] [INFO] [DEBUG] Starting load of ExtensionManager at 1779320098007
+[26-05-20 23:34:58] [INFO] [DEBUG] ExtensionManager has been loaded. (took 0ms)
+[26-05-20 23:34:59] [INFO] No updates were available. You are on the latest version!
+[26-05-20 23:39:29] [INFO] [DEBUG] onDisable start -> 1779320369476
+
+[26-05-20 23:39:29] [INFO] [DEBUG] Starting unload of ExtensionManager at 1779320369478
+[26-05-20 23:39:29] [INFO] [DEBUG] ExtensionManager has been unloaded. (took 0ms)
+[26-05-20 23:39:29] [INFO] [DEBUG] Starting unload of Teleport at 1779320369479
+[26-05-20 23:39:29] [INFO] [DEBUG] Teleport has been unloaded. (took 0ms)
+[26-05-20 23:39:29] [INFO] [DEBUG] Starting unload of RequestManager at 1779320369479
+[26-05-20 23:39:29] [INFO] [DEBUG] RequestManager has been unloaded. (took 0ms)
+[26-05-20 23:39:29] [INFO] [DEBUG] Starting unload of QueueSignManagerImpl at 1779320369479
+[26-05-20 23:39:29] [INFO] [DEBUG] QueueSignManagerImpl has been unloaded. (took 0ms)
+[26-05-20 23:39:29] [INFO] [DEBUG] Starting unload of QueueManager at 1779320369479
+[26-05-20 23:39:29] [INFO] [DEBUG] QueueManager has been unloaded. (took 0ms)
+[26-05-20 23:39:29] [INFO] [DEBUG] Starting unload of DuelManager at 1779320369479
+[26-05-20 23:39:29] [INFO] [DEBUG] DuelManager has been unloaded. (took 0ms)
+[26-05-20 23:39:29] [INFO] [DEBUG] Starting unload of InventoryManager at 1779320369480
+[26-05-20 23:39:29] [INFO] [DEBUG] InventoryManager has been unloaded. (took 0ms)
+[26-05-20 23:39:29] [INFO] [DEBUG] Starting unload of BettingManager at 1779320369480
+[26-05-20 23:39:29] [INFO] [DEBUG] BettingManager has been unloaded. (took 0ms)
+[26-05-20 23:39:29] [INFO] [DEBUG] Starting unload of SpectateManagerImpl at 1779320369480
+[26-05-20 23:39:29] [INFO] [DEBUG] SpectateManagerImpl has been unloaded. (took 0ms)
+[26-05-20 23:39:29] [INFO] [DEBUG] Starting unload of PlayerInfoManager at 1779320369480
+[26-05-20 23:39:29] [INFO] [DEBUG] PlayerInfoManager has been unloaded. (took 1ms)
+[26-05-20 23:39:29] [INFO] [DEBUG] Starting unload of SettingsManager at 1779320369481
+[26-05-20 23:39:29] [INFO] [DEBUG] SettingsManager has been unloaded. (took 1ms)
+[26-05-20 23:39:29] [INFO] [DEBUG] Starting unload of ArenaManagerImpl at 1779320369482
+[26-05-20 23:39:29] [INFO] [DEBUG] ArenaManagerImpl has been unloaded. (took 0ms)
+[26-05-20 23:39:29] [INFO] [DEBUG] Starting unload of KitManagerImpl at 1779320369482
+[26-05-20 23:39:29] [INFO] [DEBUG] KitManagerImpl has been unloaded. (took 0ms)
+[26-05-20 23:39:29] [INFO] [DEBUG] Starting unload of GuiListener at 1779320369482
+[26-05-20 23:39:29] [INFO] [DEBUG] GuiListener has been unloaded. (took 1ms)
+[26-05-20 23:39:29] [INFO] [DEBUG] Starting unload of UserManagerImpl at 1779320369483
+[26-05-20 23:39:29] [INFO] [DEBUG] UserManagerImpl has been unloaded. (took 0ms)
+[26-05-20 23:39:29] [INFO] [DEBUG] Starting unload of Lang at 1779320369483
+[26-05-20 23:39:29] [INFO] [DEBUG] Lang has been unloaded. (took 0ms)
+[26-05-20 23:39:29] [INFO] [DEBUG] Starting unload of Config at 1779320369483
+[26-05-20 23:39:29] [INFO] [DEBUG] Config has been unloaded. (took 0ms)
+[26-05-20 23:39:29] [INFO] [DEBUG] unload done (took 7ms)
+[26-05-20 23:39:29] [INFO] [DEBUG] Log#clearSources done (took 0ms)
+[26-05-20 23:42:43] [INFO] [DEBUG] onEnable start -> 1779320563096
+
+[26-05-20 23:42:43] [INFO] Using Economy Provider: com.earth2me.essentials.economy.vault.VaultEconomyProvider
+[26-05-20 23:42:43] [INFO] [DEBUG] Starting load of Config at 1779320563162
+[26-05-20 23:42:43] [INFO] [DEBUG] Config has been loaded. (took 22ms)
+[26-05-20 23:42:43] [INFO] [DEBUG] Starting load of Lang at 1779320563184
+[26-05-20 23:42:43] [INFO] [DEBUG] Lang has been loaded. (took 18ms)
+[26-05-20 23:42:43] [INFO] [DEBUG] Starting load of UserManagerImpl at 1779320563202
+[26-05-20 23:42:43] [INFO] [DEBUG] UserManagerImpl has been loaded. (took 0ms)
+[26-05-20 23:42:43] [INFO] [DEBUG] Starting load of GuiListener at 1779320563203
+[26-05-20 23:42:43] [INFO] [DEBUG] GuiListener has been loaded. (took 0ms)
+[26-05-20 23:42:43] [INFO] [DEBUG] Starting load of KitManagerImpl at 1779320563203
+[26-05-20 23:42:43] [INFO] KitManagerImpl: Loaded 0 kit(s).
+[26-05-20 23:42:43] [INFO] [DEBUG] KitManagerImpl has been loaded. (took 5ms)
+[26-05-20 23:42:43] [INFO] [DEBUG] Starting load of ArenaManagerImpl at 1779320563208
+[26-05-20 23:42:43] [INFO] ArenaManagerImpl: Loaded 0 arena(s).
+[26-05-20 23:42:43] [INFO] [DEBUG] ArenaManagerImpl has been loaded. (took 1ms)
+[26-05-20 23:42:43] [INFO] [DEBUG] Starting load of SettingsManager at 1779320563209
+[26-05-20 23:42:43] [INFO] [DEBUG] SettingsManager has been loaded. (took 0ms)
+[26-05-20 23:42:43] [INFO] [DEBUG] Starting load of PlayerInfoManager at 1779320563209
+[26-05-20 23:42:43] [WARNING] PlayerInfoManager: Lobby location was not set, using world's spawn location as default. Use the command /duels setlobby in-game to set the lobby location.
+[26-05-20 23:42:43] [INFO] [DEBUG] PlayerInfoManager has been loaded. (took 1ms)
+[26-05-20 23:42:43] [INFO] [DEBUG] Starting load of SpectateManagerImpl at 1779320563210
+[26-05-20 23:42:43] [INFO] [DEBUG] SpectateManagerImpl has been loaded. (took 0ms)
+[26-05-20 23:42:43] [INFO] [DEBUG] Starting load of BettingManager at 1779320563210
+[26-05-20 23:42:43] [INFO] [DEBUG] BettingManager has been loaded. (took 0ms)
+[26-05-20 23:42:43] [INFO] [DEBUG] Starting load of InventoryManager at 1779320563210
+[26-05-20 23:42:43] [INFO] [DEBUG] InventoryManager has been loaded. (took 0ms)
+[26-05-20 23:42:43] [INFO] [DEBUG] Starting load of DuelManager at 1779320563211
+[26-05-20 23:42:43] [INFO] [DEBUG] DuelManager has been loaded. (took 0ms)
+[26-05-20 23:42:43] [INFO] [DEBUG] Starting load of QueueManager at 1779320563211
+[26-05-20 23:42:43] [INFO] QueueManager: Loaded 0 queue(s).
+[26-05-20 23:42:43] [INFO] [DEBUG] QueueManager has been loaded. (took 3ms)
+[26-05-20 23:42:43] [INFO] [DEBUG] Starting load of QueueSignManagerImpl at 1779320563214
+[26-05-20 23:42:43] [INFO] QueueSignManagerImpl: Loaded 0 queue sign(s).
+[26-05-20 23:42:43] [INFO] [DEBUG] QueueSignManagerImpl has been loaded. (took 1ms)
+[26-05-20 23:42:43] [INFO] [DEBUG] Starting load of RequestManager at 1779320563216
+[26-05-20 23:42:43] [INFO] [DEBUG] RequestManager has been loaded. (took 0ms)
+[26-05-20 23:42:43] [INFO] [DEBUG] Starting load of Teleport at 1779320563216
+[26-05-20 23:42:43] [INFO] [DEBUG] Teleport has been loaded. (took 0ms)
+[26-05-20 23:42:43] [INFO] [DEBUG] Starting load of ExtensionManager at 1779320563216
+[26-05-20 23:42:43] [INFO] [DEBUG] ExtensionManager has been loaded. (took 1ms)
+[26-05-20 23:42:44] [INFO] No updates were available. You are on the latest version!
+[26-05-20 23:50:35] [INFO] [DEBUG] onDisable start -> 1779321035786
+
+[26-05-20 23:50:35] [INFO] [DEBUG] Starting unload of ExtensionManager at 1779321035790
+[26-05-20 23:50:35] [INFO] [DEBUG] ExtensionManager has been unloaded. (took 0ms)
+[26-05-20 23:50:35] [INFO] [DEBUG] Starting unload of Teleport at 1779321035790
+[26-05-20 23:50:35] [INFO] [DEBUG] Teleport has been unloaded. (took 0ms)
+[26-05-20 23:50:35] [INFO] [DEBUG] Starting unload of RequestManager at 1779321035790
+[26-05-20 23:50:35] [INFO] [DEBUG] RequestManager has been unloaded. (took 0ms)
+[26-05-20 23:50:35] [INFO] [DEBUG] Starting unload of QueueSignManagerImpl at 1779321035790
+[26-05-20 23:50:35] [INFO] [DEBUG] QueueSignManagerImpl has been unloaded. (took 0ms)
+[26-05-20 23:50:35] [INFO] [DEBUG] Starting unload of QueueManager at 1779321035790
+[26-05-20 23:50:35] [INFO] [DEBUG] QueueManager has been unloaded. (took 1ms)
+[26-05-20 23:50:35] [INFO] [DEBUG] Starting unload of DuelManager at 1779321035791
+[26-05-20 23:50:35] [INFO] [DEBUG] DuelManager has been unloaded. (took 0ms)
+[26-05-20 23:50:35] [INFO] [DEBUG] Starting unload of InventoryManager at 1779321035791
+[26-05-20 23:50:35] [INFO] [DEBUG] InventoryManager has been unloaded. (took 0ms)
+[26-05-20 23:50:35] [INFO] [DEBUG] Starting unload of BettingManager at 1779321035791
+[26-05-20 23:50:35] [INFO] [DEBUG] BettingManager has been unloaded. (took 0ms)
+[26-05-20 23:50:35] [INFO] [DEBUG] Starting unload of SpectateManagerImpl at 1779321035791
+[26-05-20 23:50:35] [INFO] [DEBUG] SpectateManagerImpl has been unloaded. (took 0ms)
+[26-05-20 23:50:35] [INFO] [DEBUG] Starting unload of PlayerInfoManager at 1779321035791
+[26-05-20 23:50:35] [INFO] [DEBUG] PlayerInfoManager has been unloaded. (took 1ms)
+[26-05-20 23:50:35] [INFO] [DEBUG] Starting unload of SettingsManager at 1779321035792
+[26-05-20 23:50:35] [INFO] [DEBUG] SettingsManager has been unloaded. (took 0ms)
+[26-05-20 23:50:35] [INFO] [DEBUG] Starting unload of ArenaManagerImpl at 1779321035792
+[26-05-20 23:50:35] [INFO] [DEBUG] ArenaManagerImpl has been unloaded. (took 0ms)
+[26-05-20 23:50:35] [INFO] [DEBUG] Starting unload of KitManagerImpl at 1779321035792
+[26-05-20 23:50:35] [INFO] [DEBUG] KitManagerImpl has been unloaded. (took 0ms)
+[26-05-20 23:50:35] [INFO] [DEBUG] Starting unload of GuiListener at 1779321035792
+[26-05-20 23:50:35] [INFO] [DEBUG] GuiListener has been unloaded. (took 1ms)
+[26-05-20 23:50:35] [INFO] [DEBUG] Starting unload of UserManagerImpl at 1779321035793
+[26-05-20 23:50:35] [INFO] [DEBUG] UserManagerImpl has been unloaded. (took 0ms)
+[26-05-20 23:50:35] [INFO] [DEBUG] Starting unload of Lang at 1779321035793
+[26-05-20 23:50:35] [INFO] [DEBUG] Lang has been unloaded. (took 0ms)
+[26-05-20 23:50:35] [INFO] [DEBUG] Starting unload of Config at 1779321035793
+[26-05-20 23:50:35] [INFO] [DEBUG] Config has been unloaded. (took 0ms)
+[26-05-20 23:50:35] [INFO] [DEBUG] unload done (took 7ms)
+[26-05-20 23:50:35] [INFO] [DEBUG] Log#clearSources done (took 0ms)
+[26-05-20 23:51:13] [INFO] [DEBUG] onEnable start -> 1779321073586
+
+[26-05-20 23:51:13] [INFO] Using Economy Provider: com.earth2me.essentials.economy.vault.VaultEconomyProvider
+[26-05-20 23:51:13] [INFO] [DEBUG] Starting load of Config at 1779321073643
+[26-05-20 23:51:13] [INFO] [DEBUG] Config has been loaded. (took 23ms)
+[26-05-20 23:51:13] [INFO] [DEBUG] Starting load of Lang at 1779321073667
+[26-05-20 23:51:13] [INFO] [DEBUG] Lang has been loaded. (took 25ms)
+[26-05-20 23:51:13] [INFO] [DEBUG] Starting load of UserManagerImpl at 1779321073693
+[26-05-20 23:51:13] [INFO] [DEBUG] UserManagerImpl has been loaded. (took 1ms)
+[26-05-20 23:51:13] [INFO] [DEBUG] Starting load of GuiListener at 1779321073694
+[26-05-20 23:51:13] [INFO] [DEBUG] GuiListener has been loaded. (took 0ms)
+[26-05-20 23:51:13] [INFO] [DEBUG] Starting load of KitManagerImpl at 1779321073696
+[26-05-20 23:51:13] [INFO] KitManagerImpl: Loaded 0 kit(s).
+[26-05-20 23:51:13] [INFO] [DEBUG] KitManagerImpl has been loaded. (took 12ms)
+[26-05-20 23:51:13] [INFO] [DEBUG] Starting load of ArenaManagerImpl at 1779321073711
+[26-05-20 23:51:13] [INFO] ArenaManagerImpl: Loaded 0 arena(s).
+[26-05-20 23:51:13] [INFO] [DEBUG] ArenaManagerImpl has been loaded. (took 0ms)
+[26-05-20 23:51:13] [INFO] [DEBUG] Starting load of SettingsManager at 1779321073711
+[26-05-20 23:51:13] [INFO] [DEBUG] SettingsManager has been loaded. (took 0ms)
+[26-05-20 23:51:13] [INFO] [DEBUG] Starting load of PlayerInfoManager at 1779321073712
+[26-05-20 23:51:13] [WARNING] PlayerInfoManager: Lobby location was not set, using world's spawn location as default. Use the command /duels setlobby in-game to set the lobby location.
+[26-05-20 23:51:13] [INFO] [DEBUG] PlayerInfoManager has been loaded. (took 0ms)
+[26-05-20 23:51:13] [INFO] [DEBUG] Starting load of SpectateManagerImpl at 1779321073712
+[26-05-20 23:51:13] [INFO] [DEBUG] SpectateManagerImpl has been loaded. (took 0ms)
+[26-05-20 23:51:13] [INFO] [DEBUG] Starting load of BettingManager at 1779321073712
+[26-05-20 23:51:13] [INFO] [DEBUG] BettingManager has been loaded. (took 0ms)
+[26-05-20 23:51:13] [INFO] [DEBUG] Starting load of InventoryManager at 1779321073712
+[26-05-20 23:51:13] [INFO] [DEBUG] InventoryManager has been loaded. (took 0ms)
+[26-05-20 23:51:13] [INFO] [DEBUG] Starting load of DuelManager at 1779321073712
+[26-05-20 23:51:13] [INFO] [DEBUG] DuelManager has been loaded. (took 0ms)
+[26-05-20 23:51:13] [INFO] [DEBUG] Starting load of QueueManager at 1779321073712
+[26-05-20 23:51:13] [INFO] QueueManager: Loaded 0 queue(s).
+[26-05-20 23:51:13] [INFO] [DEBUG] QueueManager has been loaded. (took 11ms)
+[26-05-20 23:51:13] [INFO] [DEBUG] Starting load of QueueSignManagerImpl at 1779321073724
+[26-05-20 23:51:13] [INFO] QueueSignManagerImpl: Loaded 0 queue sign(s).
+[26-05-20 23:51:13] [INFO] [DEBUG] QueueSignManagerImpl has been loaded. (took 3ms)
+[26-05-20 23:51:13] [INFO] [DEBUG] Starting load of RequestManager at 1779321073727
+[26-05-20 23:51:13] [INFO] [DEBUG] RequestManager has been loaded. (took 1ms)
+[26-05-20 23:51:13] [INFO] [DEBUG] Starting load of Teleport at 1779321073728
+[26-05-20 23:51:13] [INFO] [DEBUG] Teleport has been loaded. (took 1ms)
+[26-05-20 23:51:13] [INFO] [DEBUG] Starting load of ExtensionManager at 1779321073729
+[26-05-20 23:51:13] [INFO] [DEBUG] ExtensionManager has been loaded. (took 1ms)
+[26-05-20 23:51:14] [INFO] No updates were available. You are on the latest version!
+[26-05-20 23:53:35] [INFO] [DEBUG] onEnable start -> 1779321215418
+
+[26-05-20 23:53:35] [INFO] Using Economy Provider: com.earth2me.essentials.economy.vault.VaultEconomyProvider
+[26-05-20 23:53:35] [INFO] [DEBUG] Starting load of Config at 1779321215514
+[26-05-20 23:53:35] [INFO] [DEBUG] Config has been loaded. (took 23ms)
+[26-05-20 23:53:35] [INFO] [DEBUG] Starting load of Lang at 1779321215537
+[26-05-20 23:53:35] [INFO] [DEBUG] Lang has been loaded. (took 23ms)
+[26-05-20 23:53:35] [INFO] [DEBUG] Starting load of UserManagerImpl at 1779321215560
+[26-05-20 23:53:35] [INFO] [DEBUG] UserManagerImpl has been loaded. (took 1ms)
+[26-05-20 23:53:35] [INFO] [DEBUG] Starting load of GuiListener at 1779321215561
+[26-05-20 23:53:35] [INFO] [DEBUG] GuiListener has been loaded. (took 0ms)
+[26-05-20 23:53:35] [INFO] [DEBUG] Starting load of KitManagerImpl at 1779321215564
+[26-05-20 23:53:35] [INFO] KitManagerImpl: Loaded 0 kit(s).
+[26-05-20 23:53:35] [INFO] [DEBUG] KitManagerImpl has been loaded. (took 7ms)
+[26-05-20 23:53:35] [INFO] [DEBUG] Starting load of ArenaManagerImpl at 1779321215571
+[26-05-20 23:53:35] [INFO] ArenaManagerImpl: Loaded 0 arena(s).
+[26-05-20 23:53:35] [INFO] [DEBUG] ArenaManagerImpl has been loaded. (took 2ms)
+[26-05-20 23:53:35] [INFO] [DEBUG] Starting load of SettingsManager at 1779321215573
+[26-05-20 23:53:35] [INFO] [DEBUG] SettingsManager has been loaded. (took 0ms)
+[26-05-20 23:53:35] [INFO] [DEBUG] Starting load of PlayerInfoManager at 1779321215573
+[26-05-20 23:53:35] [WARNING] PlayerInfoManager: Lobby location was not set, using world's spawn location as default. Use the command /duels setlobby in-game to set the lobby location.
+[26-05-20 23:53:35] [INFO] [DEBUG] PlayerInfoManager has been loaded. (took 1ms)
+[26-05-20 23:53:35] [INFO] [DEBUG] Starting load of SpectateManagerImpl at 1779321215574
+[26-05-20 23:53:35] [INFO] [DEBUG] SpectateManagerImpl has been loaded. (took 0ms)
+[26-05-20 23:53:35] [INFO] [DEBUG] Starting load of BettingManager at 1779321215574
+[26-05-20 23:53:35] [INFO] [DEBUG] BettingManager has been loaded. (took 0ms)
+[26-05-20 23:53:35] [INFO] [DEBUG] Starting load of InventoryManager at 1779321215574
+[26-05-20 23:53:35] [INFO] [DEBUG] InventoryManager has been loaded. (took 1ms)
+[26-05-20 23:53:35] [INFO] [DEBUG] Starting load of DuelManager at 1779321215575
+[26-05-20 23:53:35] [INFO] [DEBUG] DuelManager has been loaded. (took 0ms)
+[26-05-20 23:53:35] [INFO] [DEBUG] Starting load of QueueManager at 1779321215575
+[26-05-20 23:53:35] [INFO] QueueManager: Loaded 0 queue(s).
+[26-05-20 23:53:35] [INFO] [DEBUG] QueueManager has been loaded. (took 3ms)
+[26-05-20 23:53:35] [INFO] [DEBUG] Starting load of QueueSignManagerImpl at 1779321215578
+[26-05-20 23:53:35] [INFO] QueueSignManagerImpl: Loaded 0 queue sign(s).
+[26-05-20 23:53:35] [INFO] [DEBUG] QueueSignManagerImpl has been loaded. (took 0ms)
+[26-05-20 23:53:35] [INFO] [DEBUG] Starting load of RequestManager at 1779321215578
+[26-05-20 23:53:35] [INFO] [DEBUG] RequestManager has been loaded. (took 1ms)
+[26-05-20 23:53:35] [INFO] [DEBUG] Starting load of Teleport at 1779321215579
+[26-05-20 23:53:35] [INFO] [DEBUG] Teleport has been loaded. (took 0ms)
+[26-05-20 23:53:35] [INFO] [DEBUG] Starting load of ExtensionManager at 1779321215579
+[26-05-20 23:53:35] [INFO] [DEBUG] ExtensionManager has been loaded. (took 1ms)
+[26-05-20 23:53:36] [INFO] No updates were available. You are on the latest version!
+[26-05-20 23:55:49] [INFO] [DEBUG] onDisable start -> 1779321349223
+
+[26-05-20 23:55:49] [INFO] [DEBUG] Starting unload of ExtensionManager at 1779321349226
+[26-05-20 23:55:49] [INFO] [DEBUG] ExtensionManager has been unloaded. (took 4ms)
+[26-05-20 23:55:49] [INFO] [DEBUG] Starting unload of Teleport at 1779321349230
+[26-05-20 23:55:49] [INFO] [DEBUG] Teleport has been unloaded. (took 0ms)
+[26-05-20 23:55:49] [INFO] [DEBUG] Starting unload of RequestManager at 1779321349230
+[26-05-20 23:55:49] [INFO] [DEBUG] RequestManager has been unloaded. (took 0ms)
+[26-05-20 23:55:49] [INFO] [DEBUG] Starting unload of QueueSignManagerImpl at 1779321349230
+[26-05-20 23:55:49] [INFO] [DEBUG] QueueSignManagerImpl has been unloaded. (took 0ms)
+[26-05-20 23:55:49] [INFO] [DEBUG] Starting unload of QueueManager at 1779321349230
+[26-05-20 23:55:49] [INFO] [DEBUG] QueueManager has been unloaded. (took 1ms)
+[26-05-20 23:55:49] [INFO] [DEBUG] Starting unload of DuelManager at 1779321349231
+[26-05-20 23:55:49] [INFO] [DEBUG] DuelManager has been unloaded. (took 0ms)
+[26-05-20 23:55:49] [INFO] [DEBUG] Starting unload of InventoryManager at 1779321349231
+[26-05-20 23:55:49] [INFO] [DEBUG] InventoryManager has been unloaded. (took 0ms)
+[26-05-20 23:55:49] [INFO] [DEBUG] Starting unload of BettingManager at 1779321349231
+[26-05-20 23:55:49] [INFO] [DEBUG] BettingManager has been unloaded. (took 1ms)
+[26-05-20 23:55:49] [INFO] [DEBUG] Starting unload of SpectateManagerImpl at 1779321349232
+[26-05-20 23:55:49] [INFO] [DEBUG] SpectateManagerImpl has been unloaded. (took 0ms)
+[26-05-20 23:55:49] [INFO] [DEBUG] Starting unload of PlayerInfoManager at 1779321349232
+[26-05-20 23:55:49] [INFO] [DEBUG] PlayerInfoManager has been unloaded. (took 0ms)
+[26-05-20 23:55:49] [INFO] [DEBUG] Starting unload of SettingsManager at 1779321349232
+[26-05-20 23:55:49] [INFO] [DEBUG] SettingsManager has been unloaded. (took 0ms)
+[26-05-20 23:55:49] [INFO] [DEBUG] Starting unload of ArenaManagerImpl at 1779321349232
+[26-05-20 23:55:49] [INFO] [DEBUG] ArenaManagerImpl has been unloaded. (took 0ms)
+[26-05-20 23:55:49] [INFO] [DEBUG] Starting unload of KitManagerImpl at 1779321349232
+[26-05-20 23:55:49] [INFO] [DEBUG] KitManagerImpl has been unloaded. (took 0ms)
+[26-05-20 23:55:49] [INFO] [DEBUG] Starting unload of GuiListener at 1779321349233
+[26-05-20 23:55:49] [INFO] [DEBUG] GuiListener has been unloaded. (took 0ms)
+[26-05-20 23:55:49] [INFO] [DEBUG] Starting unload of UserManagerImpl at 1779321349233
+[26-05-20 23:55:49] [INFO] [DEBUG] UserManagerImpl has been unloaded. (took 0ms)
+[26-05-20 23:55:49] [INFO] [DEBUG] Starting unload of Lang at 1779321349233
+[26-05-20 23:55:49] [INFO] [DEBUG] Lang has been unloaded. (took 0ms)
+[26-05-20 23:55:49] [INFO] [DEBUG] Starting unload of Config at 1779321349233
+[26-05-20 23:55:49] [INFO] [DEBUG] Config has been unloaded. (took 0ms)
+[26-05-20 23:55:49] [INFO] [DEBUG] unload done (took 11ms)
+[26-05-20 23:55:49] [INFO] [DEBUG] Log#clearSources done (took 0ms)
+[26-05-20 23:56:27] [INFO] [DEBUG] onEnable start -> 1779321387142
+
+[26-05-20 23:56:27] [INFO] Using Economy Provider: com.earth2me.essentials.economy.vault.VaultEconomyProvider
+[26-05-20 23:56:27] [INFO] [DEBUG] Starting load of Config at 1779321387210
+[26-05-20 23:56:27] [INFO] [DEBUG] Config has been loaded. (took 26ms)
+[26-05-20 23:56:27] [INFO] [DEBUG] Starting load of Lang at 1779321387236
+[26-05-20 23:56:27] [INFO] [DEBUG] Lang has been loaded. (took 26ms)
+[26-05-20 23:56:27] [INFO] [DEBUG] Starting load of UserManagerImpl at 1779321387262
+[26-05-20 23:56:27] [INFO] [DEBUG] UserManagerImpl has been loaded. (took 1ms)
+[26-05-20 23:56:27] [INFO] [DEBUG] Starting load of GuiListener at 1779321387263
+[26-05-20 23:56:27] [INFO] [DEBUG] GuiListener has been loaded. (took 0ms)
+[26-05-20 23:56:27] [INFO] [DEBUG] Starting load of KitManagerImpl at 1779321387263
+[26-05-20 23:56:27] [INFO] KitManagerImpl: Loaded 0 kit(s).
+[26-05-20 23:56:27] [INFO] [DEBUG] KitManagerImpl has been loaded. (took 12ms)
+[26-05-20 23:56:27] [INFO] [DEBUG] Starting load of ArenaManagerImpl at 1779321387275
+[26-05-20 23:56:27] [INFO] ArenaManagerImpl: Loaded 0 arena(s).
+[26-05-20 23:56:27] [INFO] [DEBUG] ArenaManagerImpl has been loaded. (took 0ms)
+[26-05-20 23:56:27] [INFO] [DEBUG] Starting load of SettingsManager at 1779321387276
+[26-05-20 23:56:27] [INFO] [DEBUG] SettingsManager has been loaded. (took 0ms)
+[26-05-20 23:56:27] [INFO] [DEBUG] Starting load of PlayerInfoManager at 1779321387276
+[26-05-20 23:56:27] [WARNING] PlayerInfoManager: Lobby location was not set, using world's spawn location as default. Use the command /duels setlobby in-game to set the lobby location.
+[26-05-20 23:56:27] [INFO] [DEBUG] PlayerInfoManager has been loaded. (took 2ms)
+[26-05-20 23:56:27] [INFO] [DEBUG] Starting load of SpectateManagerImpl at 1779321387278
+[26-05-20 23:56:27] [INFO] [DEBUG] SpectateManagerImpl has been loaded. (took 0ms)
+[26-05-20 23:56:27] [INFO] [DEBUG] Starting load of BettingManager at 1779321387278
+[26-05-20 23:56:27] [INFO] [DEBUG] BettingManager has been loaded. (took 0ms)
+[26-05-20 23:56:27] [INFO] [DEBUG] Starting load of InventoryManager at 1779321387278
+[26-05-20 23:56:27] [INFO] [DEBUG] InventoryManager has been loaded. (took 0ms)
+[26-05-20 23:56:27] [INFO] [DEBUG] Starting load of DuelManager at 1779321387278
+[26-05-20 23:56:27] [INFO] [DEBUG] DuelManager has been loaded. (took 2ms)
+[26-05-20 23:56:27] [INFO] [DEBUG] Starting load of QueueManager at 1779321387280
+[26-05-20 23:56:27] [INFO] QueueManager: Loaded 0 queue(s).
+[26-05-20 23:56:27] [INFO] [DEBUG] QueueManager has been loaded. (took 0ms)
+[26-05-20 23:56:27] [INFO] [DEBUG] Starting load of QueueSignManagerImpl at 1779321387280
+[26-05-20 23:56:27] [INFO] QueueSignManagerImpl: Loaded 0 queue sign(s).
+[26-05-20 23:56:27] [INFO] [DEBUG] QueueSignManagerImpl has been loaded. (took 1ms)
+[26-05-20 23:56:27] [INFO] [DEBUG] Starting load of RequestManager at 1779321387281
+[26-05-20 23:56:27] [INFO] [DEBUG] RequestManager has been loaded. (took 0ms)
+[26-05-20 23:56:27] [INFO] [DEBUG] Starting load of Teleport at 1779321387281
+[26-05-20 23:56:27] [INFO] [DEBUG] Teleport has been loaded. (took 2ms)
+[26-05-20 23:56:27] [INFO] [DEBUG] Starting load of ExtensionManager at 1779321387283
+[26-05-20 23:56:27] [INFO] [DEBUG] ExtensionManager has been loaded. (took 1ms)
+[26-05-20 23:56:28] [INFO] No updates were available. You are on the latest version!
+[26-05-21 00:10:10] [INFO] [DEBUG] onDisable start -> 1779322210473
+
+[26-05-21 00:10:10] [INFO] [DEBUG] Starting unload of ExtensionManager at 1779322210479
+[26-05-21 00:10:10] [INFO] [DEBUG] ExtensionManager has been unloaded. (took 0ms)
+[26-05-21 00:10:10] [INFO] [DEBUG] Starting unload of Teleport at 1779322210480
+[26-05-21 00:10:10] [INFO] [DEBUG] Teleport has been unloaded. (took 0ms)
+[26-05-21 00:10:10] [INFO] [DEBUG] Starting unload of RequestManager at 1779322210480
+[26-05-21 00:10:10] [INFO] [DEBUG] RequestManager has been unloaded. (took 0ms)
+[26-05-21 00:10:10] [INFO] [DEBUG] Starting unload of QueueSignManagerImpl at 1779322210481
+[26-05-21 00:10:10] [INFO] [DEBUG] QueueSignManagerImpl has been unloaded. (took 2ms)
+[26-05-21 00:10:10] [INFO] [DEBUG] Starting unload of QueueManager at 1779322210483
+[26-05-21 00:10:10] [INFO] [DEBUG] QueueManager has been unloaded. (took 0ms)
+[26-05-21 00:10:10] [INFO] [DEBUG] Starting unload of DuelManager at 1779322210483
+[26-05-21 00:10:10] [INFO] [DEBUG] DuelManager has been unloaded. (took 0ms)
+[26-05-21 00:10:10] [INFO] [DEBUG] Starting unload of InventoryManager at 1779322210483
+[26-05-21 00:10:10] [INFO] [DEBUG] InventoryManager has been unloaded. (took 0ms)
+[26-05-21 00:10:10] [INFO] [DEBUG] Starting unload of BettingManager at 1779322210483
+[26-05-21 00:10:10] [INFO] [DEBUG] BettingManager has been unloaded. (took 0ms)
+[26-05-21 00:10:10] [INFO] [DEBUG] Starting unload of SpectateManagerImpl at 1779322210484
+[26-05-21 00:10:10] [INFO] [DEBUG] SpectateManagerImpl has been unloaded. (took 0ms)
+[26-05-21 00:10:10] [INFO] [DEBUG] Starting unload of PlayerInfoManager at 1779322210484
+[26-05-21 00:10:10] [INFO] [DEBUG] PlayerInfoManager has been unloaded. (took 1ms)
+[26-05-21 00:10:10] [INFO] [DEBUG] Starting unload of SettingsManager at 1779322210485
+[26-05-21 00:10:10] [INFO] [DEBUG] SettingsManager has been unloaded. (took 0ms)
+[26-05-21 00:10:10] [INFO] [DEBUG] Starting unload of ArenaManagerImpl at 1779322210485
+[26-05-21 00:10:10] [INFO] [DEBUG] ArenaManagerImpl has been unloaded. (took 0ms)
+[26-05-21 00:10:10] [INFO] [DEBUG] Starting unload of KitManagerImpl at 1779322210485
+[26-05-21 00:10:10] [INFO] [DEBUG] KitManagerImpl has been unloaded. (took 0ms)
+[26-05-21 00:10:10] [INFO] [DEBUG] Starting unload of GuiListener at 1779322210485
+[26-05-21 00:10:10] [INFO] [DEBUG] GuiListener has been unloaded. (took 1ms)
+[26-05-21 00:10:10] [INFO] [DEBUG] Starting unload of UserManagerImpl at 1779322210486
+[26-05-21 00:10:10] [INFO] [DEBUG] UserManagerImpl has been unloaded. (took 0ms)
+[26-05-21 00:10:10] [INFO] [DEBUG] Starting unload of Lang at 1779322210486
+[26-05-21 00:10:10] [INFO] [DEBUG] Lang has been unloaded. (took 0ms)
+[26-05-21 00:10:10] [INFO] [DEBUG] Starting unload of Config at 1779322210486
+[26-05-21 00:10:10] [INFO] [DEBUG] Config has been unloaded. (took 0ms)
+[26-05-21 00:10:10] [INFO] [DEBUG] unload done (took 14ms)
+[26-05-21 00:10:10] [INFO] [DEBUG] Log#clearSources done (took 0ms)

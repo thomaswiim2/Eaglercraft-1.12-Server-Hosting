@@ -1,0 +1,67 @@
+ScoreBoards:
+  Lobby:
+    Enabled: true
+    Title: '#87C8CE&lLobby'
+    Lines:
+      '9': '&b'
+      '8': '&bPlayer: &f%player_name% '
+      '7': '&blevel: &f%mpa_level%'
+      '6': '&bShards: &f%mpa_shards%'
+      '5': '&bXP: &f%mpa_level_xp%#BDD3D5/&f%mpa_level_xp_needed%'
+      '4': '&bWins: &f%mpa_wins%'
+      '3': '&b'
+      '2': '&bAdmin: &f%mpa_player_isadmin%'
+      if8: TEAM_SIZE >= 2 LINE="#87C8CE%mpa_teams_Team2_status% &#87C8CE%mpa_teams_Team2_teamname%
+        &7(#87C8CE%mpa_teams_Team2_players_alive%&7)"
+      '1': ''
+  Game_Lobby:
+    Enabled: true
+    Title: '&b&lGame Lobby'
+    Lines:
+      '9': '&b'
+      '8': '&bPlayer: &f%player_name% '
+      '7': '&blevel: &f%mpa_level%'
+      '6': '&bShards: &f%mpa_shards%'
+      '5': '&bXP: &f%mpa_level_xp%#BDD3D5/&f%mpa_level_xp_needed%'
+      '4': '&bWins: &f%mpa_wins%'
+      '3': '&b'
+      '2': '&bAdmin: &f%mpa_player_isadmin%'
+      if8: TEAM_SIZE >= 2 LINE="&d%mpa_teams_Team2_status% &f%mpa_teams_Team2_teamname%
+        &7(&f%mpa_teams_Team2_players_alive%&7)"
+      '1': ''
+  Game:
+    Enabled: true
+    Title: '&b&lGame '
+    Lines:
+      '8': '&b'
+      '7': '&bPlayer: &f%player_name% '
+      '6': '&bGameID: &f%mpa_game_id%'
+      '5': '&bGameName: &f%mpa_game_displayname%'
+      '4': '&b'
+      '3': '&bGame Timer: &f%mpa_game_timer%'
+      '2': '&bItem Timer: &f%mpa_item_timer%'
+      '1': ''
+  Game_Ended:
+    Enabled: true
+    Title: '&b&lGame Ended!'
+    Lines:
+      '8': '&b'
+      '7': '&bPlayer: &f%player_name% '
+      '6': '&bGameID: &f%mpa_game_id%'
+      '5': '&bGameName: &f%mpa_game_displayname%'
+      '4': '&b'
+      '3': '&bGame Timer: &f%mpa_game_timer%'
+      '2': '&bItem Timer: &f%mpa_item_timer%'
+      '1': ''
+  Game_Spectate:
+    Enabled: true
+    Title: '&b&lGame Spectator '
+    Lines:
+      '8': '&b'
+      '7': '&bPlayer: &f%player_name% '
+      '6': '&bGameID: &f%mpa_game_id%'
+      '5': '&bGameName: &f%mpa_game_displayname%'
+      '4': '&b'
+      '3': '&bGame Timer: &f%mpa_game_timer%'
+      '2': '&bItem Timer: &f%mpa_item_timer%'
+      '1': ''

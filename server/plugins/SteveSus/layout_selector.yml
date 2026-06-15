@@ -1,0 +1,91 @@
+# Plugin by andrei1058.
+# Replacements example:
+# 'x':
+#   type: ARENA (arena type keeps item-stack configuration in the arena file.
+#   filter-template: none or templateName,skeld,etc
+#   filter-status: loading,separated,by,comma (available: loading,waiting,starting,in_game,ending,none)
+# '*':
+#   type: NONE or AIR for air.
+# '=':
+#   type: COMMAND or CMD for items that execute commands when clicked.
+#   commands: 
+#     as-player: myStoreLink'
+# ' bw open someOtherGUI, etc
+#     as-console: openDonations {player}
+#   item:
+#     material: DIAMOND
+#     data:0 (yes, data. I'm supporting 1.12.)
+#     enchanted: false
+#     amount: 1
+main:
+  pattern:
+  - '#########'
+  - '#***#####'
+  - '#####===#'
+  - '##-z#####'
+  - '#########'
+  replacements:
+    '*':
+      type: ARENA
+      filter-template: skeld
+      filter-status: starting,waiting
+    =:
+      type: ARENA
+      filter-template: polus
+      filter-status: none
+    '-':
+      type: CMD
+      commands:
+        as-player: ss join
+        as-console: ''
+      item:
+        material: EMERALD
+        data: 0
+        enchanted: true
+        amount: 1
+    z:
+      type: CMD
+      commands:
+        as-player: ss selector spectate
+        as-console: ''
+      item:
+        material: ELYTRA
+        data: 0
+        enchanted: true
+        amount: 1
+    '#':
+      type: ITEM
+      item:
+        material: STAINED_GLASS_PANE
+        data: 7
+        enchanted: false
+        amount: 1
+spectate:
+  pattern:
+  - '#########'
+  - '#*******#'
+  - '#*******#'
+  - '#*******#'
+  - 4########
+  replacements:
+    '*':
+      type: ARENA
+      filter-template: none
+      filter-status: started
+    '#':
+      type: ITEM
+      item:
+        material: STAINED_GLASS_PANE
+        data: 7
+        enchanted: false
+        amount: 1
+    '4':
+      type: CMD
+      commands:
+        as-player: ss selector
+        as-console: ''
+      item:
+        material: CHEST
+        data: 0
+        enchanted: true
+        amount: 1

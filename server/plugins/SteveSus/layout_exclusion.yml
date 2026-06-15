@@ -1,0 +1,46 @@
+# Plugin by andrei1058.
+# Replacements example:
+# 'x':
+#   vote: true/false if should be considered as voting item.
+#   # If using a player head item skin will be automatically applied!
+#   commands: 
+#     as-player: myStoreLink, au stats someOtherGUI, etc
+#     as-console: openDonations {player}
+#   item:
+#     material: DIAMOND
+#     data:0 (yes, data. I'm supporting 1.12.)
+#     enchanted: false
+#     amount: 1
+main:
+  pattern:
+  - '#########'
+  - '#*******#'
+  - '#*******#'
+  - '#########'
+  - '#kkkk##-#'
+  - '#########'
+  replacements:
+    '*':
+      vote: true
+      commands:
+        as-player: ''
+        as-console: ''
+      item:
+        material: SKULL_ITEM
+        data: 3
+        enchanted: false
+        amount: 1
+    '#':
+      item:
+        material: STAINED_GLASS_PANE
+        data: 7
+    k:
+      item:
+        material: BARRIER
+      commands:
+        as-player: ss vote skip
+    '-':
+      item:
+        material: ACACIA_DOOR_ITEM
+      commands:
+        as-player: ss closeInv

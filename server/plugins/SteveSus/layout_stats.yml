@@ -1,0 +1,69 @@
+# Plugin by andrei1058.
+# Replacements example:
+# 'x':
+#   commands: 
+#     as-player: myStoreLink, au stats someOtherGUI, etc
+#     as-console: openDonations {player}
+#   item:
+#     material: DIAMOND
+#     data:0 (yes, data. I'm supporting 1.12.)
+#     enchanted: false
+#     amount: 1
+main:
+  pattern:
+  - '#########'
+  - '#*-##)))#'
+  - '#))##abc#'
+  - '#########'
+  - '##defg###'
+  - '##))))###'
+  replacements:
+    '*':
+      commands:
+        as-player: ''
+        as-console: ''
+      item:
+        material: BOOK_AND_QUILL
+        data: 0
+        enchanted: false
+        amount: 1
+    '-':
+      commands:
+        as-player: ''
+        as-console: ''
+      item:
+        material: WATCH
+        data: 0
+        enchanted: false
+        amount: 1
+    ):
+      item:
+        material: STAINED_GLASS_PANE
+        data: 7
+    '#':
+      item:
+        material: AIR
+    a:
+      item:
+        material: BANNER
+        data: 15
+    b:
+      item:
+        material: BANNER
+        data: 10
+    c:
+      item:
+        material: BANNER
+        data: 1
+    d:
+      item:
+        material: REDSTONE_TORCH_ON
+    e:
+      item:
+        material: FLINT
+    f:
+      item:
+        material: SHIELD
+    g:
+      item:
+        material: PAPER

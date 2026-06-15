@@ -1,0 +1,37 @@
+playerName: EaglYigg6101FFff
+locale: ''
+challenges:
+  status:
+    nether: false
+    pigfinder: false
+    bombmaker: false
+    endportal: false
+    itsaparty: false
+    sheepfinder: false
+    ittakesavillage: false
+    slimefarmer: false
+    homestead: false
+    myprecious: false
+    snowplay: false
+    fleshseller: false
+    itsamonsterparty: false
+    lavafinder: false
+    flybabyfly: false
+    fisherman: false
+  times:
+    nether: 0
+    pigfinder: 0
+    bombmaker: 0
+    endportal: 0
+    itsaparty: 0
+    sheepfinder: 0
+    ittakesavillage: 0
+    slimefarmer: 0
+    homestead: 0
+    myprecious: 0
+    snowplay: 0
+    fleshseller: 0
+    itsamonsterparty: 0
+    lavafinder: 0
+    flybabyfly: 0
+    fisherman: 0

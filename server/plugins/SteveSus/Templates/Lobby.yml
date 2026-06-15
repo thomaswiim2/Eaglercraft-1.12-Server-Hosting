@@ -1,0 +1,155 @@
+# Plugin by andrei1058.
+#  
+#  
+# This will override the arena map name in messages.
+# Leave this empty to use arena (folder) name as display name.
+display-name: ''
+# Should this arena be automatically enabled at server start up?
+load-at-start-up: true
+#  
+# How many active copies?
+# This is not used in BUNGEE_LEGACY mode.
+clones-available-at-once: 2
+#  
+# Leave this empty if you want to allow all players to join and spectate.
+# Eliminated players will always be able to spectate the game.
+spectate-permission: ''
+#  
+# How many players are required before starting the countdown?
+min-players: 4
+#  
+# How many players are allowed to join this game?
+max-players: 10
+#  
+# Which teleporter layout to use in this arena?
+# Leave empty for default.
+teleporter-layout: ''
+#  
+# Which exclusion layout to use in this arena?
+# Leave empty for default.
+exclusion-layout: ''
+waiting-lobby:
+    #  
+    # Will spawn players in sequence if you set more than one location.
+    spawn-locations: []
+game-start:
+    #  
+    # Will spawn players in sequence if you set more than one location.
+    spawn-locations: []
+spectator-system:
+    #  
+    # Will spawn players in sequence if you set more than one location.
+    spawn-locations: []
+#  
+# Will spawn players in sequence when the game starts or when an emergency meeting is requested.
+emergency-meeting-locations: []
+#  
+# Imposter vents configuration. List of strings.
+# Syntax: vent_name;vent_connection1,conn2;x,y,z,yaw,pitch;material,data
+imposter-vents: []
+#  
+# Player tasks configuration. List of strings.
+# Syntax: localName,provider,taskName,taskData.
+crew-tasks: []
+#  
+# Map rooms.
+# Syntax: name;pos1;pos2.
+rooms: []
+#  
+# List of Sabotages.
+# Syntax: provider;sabotageName;sabotageConfig.
+sabotages: []
+security:
+    # Security Cams. Syntax: identifier;location
+    cams: []
+    # Security Monitors. Syntax: location
+    monitors: []
+live-settings:
+    common-task:
+        # Amount of common tasks by default. -1 for all available.
+        default: 1
+        # Min amount of common tasks.
+        min: 1
+        # Max amount of common tasks. -1 for max available.
+        max: -1
+    short-task:
+        # Amount of short tasks.
+        default: 1
+        # Min amount of short tasks. -1 for all available.
+        min: 1
+        # Max amount of short tasks. -1 for max available.
+        max: -1
+    long-task:
+        # Amount of long tasks.
+        default: 2
+        # Min amount of long tasks. -1 for all available.
+        min: 0
+        # Max amount of long tasks. -1 for all available.
+        max: -1
+    meetings-per-player:
+        # How many meetings can a player start by default.
+        default: 2
+        # Min meetings a player can start.
+        min: 0
+        # Max meetings a player can start.
+        max: 10
+    meeting-talk-timer:
+        # Talking time.
+        default: 45
+        # Min Talking time.
+        min: 5
+        # Max Talking time.
+        max: 180
+    meeting-voting-timer:
+        # Default voting time.
+        default: 25
+        # Min voting time.
+        min: 2
+        # Max voting time.
+        max: 180
+    # Should visual effects be enabled for visual tasks?
+    enable-visual-tasks: true
+    meeting-button-cooldown:
+        # Cooldown before using emergency button again after a meeting. In seconds.
+        default: 15
+        # Min cooldown before using emergency button again after a meeting. In seconds.
+        min: 5
+        # Max cooldown before using emergency button again after a meeting. In seconds.
+        max: 160
+    sabotage-cooldown:
+        # Cooldown before using sabotage again. In seconds.
+        default: 45
+        # Min cooldown before using sabotage again. In seconds.
+        # This is also applied when the game starts.
+        min: 10
+        # Max cooldown before using sabotage again. In seconds.
+        max: 60
+    kill-cooldown:
+        # Cooldown before killing again. In seconds.
+        default: 45
+        # Min cooldown before killing again. In seconds.
+        min: 10
+        # Max cooldown before killing again. In seconds.
+        max: 180
+# Ignore color limit? If players amount is greater than color limit some players will have the same color.
+ignore-color-limit: true
+#  
+# Set gameplay time. Available choices: DAY, NIGHT.
+time-of-the-day: NIGHT
+game-selector-display-item:
+    waiting:
+        material: CONCRETE
+        data: 5
+        enchanted: false
+    starting:
+        material: CONCRETE
+        data: 4
+        enchanted: false
+    playing:
+        material: CONCRETE
+        data: 1
+        enchanted: false
+    ending:
+        material: CONCRETE
+        data: 14
+        enchanted: false

@@ -1,0 +1,16 @@
+# worlds.yml
+
+#  _  _   __  ____  __    ____  ____     __  ____  ____  __  __   __ _  ____
+# / )( \ /  \(  _ \(  )  (    \/ ___)   /  \(  _ \(_  _)(  )/  \ (  ( \/ ___)
+# \ /\ /(  O ))   // (_/\ ) D (\___ \  (  O )) __/  )(   )((  O )/    /\___ \
+# (_/\_) \__/(__\_)\____/(____/(____/   \__/(__)   (__) (__)\__/ \_)__)(____/
+
+enable_world_feature: false
+enabled_place_worlds:
+- world
+- nether
+disabled_place_message: '&cYou are not allowed to place &eLucky Blocks &cin this world'
+enabled_break_worlds:
+- world
+- nether
+disabled_break_message: '&cYou are not allowed to break &eLucky Blocks &cin this world'

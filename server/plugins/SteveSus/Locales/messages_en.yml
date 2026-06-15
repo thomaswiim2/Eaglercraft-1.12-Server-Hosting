@@ -1,0 +1,746 @@
+# If you want to disable this language set enable: false own bellow. This option is ignored for the default server language
+cm-display-name: '&cUnknown'
+cm-enable: true
+cm-time-zone: UTC+1
+cm-date-format: dd MMMM yyyy HH:mm
+cm-date-never: Never
+cm-prefix: ''
+cm-arena-state-enabling: '&9In enable queue'
+cm-arena-state-waiting: '&aWaiting'
+cm-arena-state-starting: '&eStarting'
+cm-arena-state-in-game: '&4In Game'
+cm-arena-state-ending: '&cRestarting'
+cm-arena-selector-gui-name: '&8Game Selector'
+cm-join-denied-no-games: '{prefix}&cCouldn''t find any game!'
+cm-join-denied-spectate: '{prefix}&cSorry, but spectators are not allowed in this
+  arena.'
+cm-join-denied-game-full: "{prefix}&cSorry, but this arena is full! \n&aDonors can\
+  \ join full games. &7&o(read more)"
+cm-join-denied-not-party-leader: '{prefix}&cSorry, but only party leaders can choose
+  the arena.'
+cm-arena-display-item-waiting-name: '&f&l{name}'
+cm-arena-display-item-waiting-lore:
+- ' '
+- '{status} &f{on}&e/&f{max}'
+- ''
+- '&7Click to join!'
+cm-arena-display-item-starting-name: '&f&l{name}'
+cm-arena-display-item-starting-lore:
+- ' '
+- '{status} &f{on}&e/&f{max}'
+- ''
+- '&7Click to join!'
+cm-arena-display-item-playing-name: '&f&l{name} &7(&e{game_tag}&7)'
+cm-arena-display-item-playing-lore:
+- ' '
+- '{status} &f{on}&e/&f{max}'
+- ''
+- '&7Click to spectate!'
+cm-arena-display-item-ending-name: '&f&l{name}'
+cm-arena-display-item-ending-lore:
+- ' '
+- '{status} &f{on}&e/&f{max}'
+- ''
+- '&7This arena is restarting!'
+cm-cmd-permission-denied: '{prefix}&cPermission denied!'
+cm-cmd-main-description: '&8- &eMain Among Us Command.'
+cm-cmd-gui-description: '&8- &eOpen game selector GUI.'
+cm-cmd-join-description: '&f[name] &7Leave empty for random join.'
+cm-cmd-lang-description: '&8- &eChose your preferred language.'
+cm-cmd-lang-set: '&7Language successfully switched to: &a{name}&7({code}).'
+cm-cmd-lang-usage-header: |-
+  {prefix}&7Chose your desired language like this &a/{cmd} lang codeHere&7.
+  {prefix}&7Available languages:
+cm-cmd-lang-usage-option: '&a- &7{name}, iso code: &a{code}'
+cm-cmd-party-usage-header: '{prefix}&b&lParty commands:'
+cm-cmd-party-display-name: '&3/&f{name} '
+cm-cmd-party-description: '&8- &ePlay with your friends.'
+cm-cmd-party-invite-description: '[player] &7Invite a friend to your party.'
+cm-cmd-party-invite-usage: '{prefix}&a/{root} {cmd} {name} [player1] [player2] &7Invite
+  a friend to play together.'
+cm-cmd-party-invite-sent: '{prefix}&7Invite sent to &a{player}&7.'
+cm-cmd-party-invite-failed: '{prefix}&7Could not invite &c{player}&7.'
+cm-cmd-party-invite-failed2: '{prefix}&7Cannot invite more players. Party size limit
+  reached!'
+cm-cmd-party-invite-received: '{prefix}&b{player} &7invited you to a party. &oClick
+  to accept!'
+cm-cmd-party-accept-description: '[player] &7Accept a party request.'
+cm-cmd-party-accept-failed: '{prefix}&7There''s no active request from &b{player}&7.'
+cm-cmd-party-accept-success: '{prefix}&7Joined &b{player}&7''s party.'
+cm-cmd-party-accept-broadcast: '{prefix}&b{player}&7 joined your party!'
+cm-cmd-party-accept-usage: '{prefix}&7Usage: &b/{root} {cmd} {name} [name]'
+cm-cmd-party-kick-broadcast: '{prefix}&b{player}&7 was kicked from your party!'
+cm-cmd-party-kick-usage: '{prefix}&7Usage: &b/{root} {cmd} {name} [name]'
+cm-cmd-party-kick-description: '[player] &7Kick a player from your party.'
+cm-cmd-party-kick-failed: '{prefix}&7Tried to kick &b{player}&7 but he''s not in your
+  party.'
+cm-cmd-party-disband-broadcast: '{prefix}&bYour party has been disbanded!'
+cm-cmd-party-leave-description: '&7Leave or disband your current party.'
+cm-cmd-party-leave-success: '{prefix}&7You''re no longer in a party!'
+cm-cmd-party-members-description: '&7Display members in your party.'
+cm-cmd-party-members-list: " \n{prefix}&b&lParty members: "
+cm-cmd-party-members-format-online: '&7{name} &c(offline)&b,'
+cm-cmd-party-members-hover: '&7Click to kick &b{player}&7.'
+cm-cmd-party-transfer-description: '[player] &7Transfer party ownership.'
+cm-cmd-party-transfer-usage: '{prefix}&7Usage: &b/{root} {cmd} {name} [name]'
+cm-cmd-party-transfer-failed: '{prefix}&b{player} &7is not a party member!'
+cm-cmd-party-transfer-broadcast: '{prefix}&b{player} &7is the new party leader!'
+cm-statsGUI-gui-name: '&8{player} Stats'
+cm-cmd-stats-description: '&8- &eView your statistics.'
+cm-join-via-party: '{prefix}&7Joining &a{arena} &7via party.'
+cm-selector-main-replacement---name: '&2Fast Join'
+cm-selector-main-replacement---lore:
+- ' '
+- '&fJoin an arena that'
+- '&fis about to start.'
+cm-selector-main-replacement-z-name: '&6Spectate a Game'
+cm-selector-main-replacement-z-lore:
+- ' '
+- '&fChoose a started'
+- '&fgame to spectate.'
+cm-arena-selector-gui-name-spectate: '&8Spectate a Game'
+cm-selector-spectate-replacement-4-name: '&2Play'
+cm-selector-spectate-replacement-4-lore:
+- ' '
+- '&fSelect a game'
+- '&fto play in.'
+cm-statsGUI-main-replacement-*-name: '&eFirst Game'
+cm-statsGUI-main-replacement-*-lore:
+- ' '
+- '&f{first_play}'
+cm-statsGUI-main-replacement---name: '&eLast Game'
+cm-statsGUI-main-replacement---lore:
+- ' '
+- '&f{last_play}'
+cm-statsGUI-main-replacement-a-name: '&eGames Abandoned'
+cm-statsGUI-main-replacement-a-lore:
+- ' '
+- '&f{games_abandoned}'
+cm-statsGUI-main-replacement-b-name: '&eGames Won'
+cm-statsGUI-main-replacement-b-lore:
+- ' '
+- '&f{games_won}'
+cm-statsGUI-main-replacement-c-name: '&eGames Lost'
+cm-statsGUI-main-replacement-c-lore:
+- ' '
+- '&f{games_lost}'
+cm-statsGUI-main-replacement-d-name: '&eSabotages Activated'
+cm-statsGUI-main-replacement-d-lore:
+- ' '
+- '&f{sabotages}'
+cm-statsGUI-main-replacement-e-name: '&eKills'
+cm-statsGUI-main-replacement-e-lore:
+- ' '
+- '&f{kills}'
+cm-statsGUI-main-replacement-f-name: '&eSabotages Deactivated'
+cm-statsGUI-main-replacement-f-lore:
+- ' '
+- '&f{sabotages_fixed}'
+cm-statsGUI-main-replacement-g-name: '&eTasks Done'
+cm-statsGUI-main-replacement-g-lore:
+- ' '
+- '&f{tasks}'
+gm-join-denied-no-proxy: |-
+  {prefix}&cSorry but you must join an arena using BedWarsProxy.
+  &eIf you want to setup an arena make sure to give yourself the bw.setup permission so you can join the server directly!
+gm-join-announce: '{prefix}&a{player} &7has joined (&a{on}&7/&a{max}&7)!'
+gm-join-spectator: |-
+  {prefix}&7You are now spectating &a{arena}&7.
+  {prefix}&7You can leave the arena at any time doing &a/leave&7.
+gm-vip-join-feature-kicked: |-
+  {prefix}&cSorry, but you were kicked out because a donor joined the arena.
+  &cPlease consider donating for more features. &7&o(click)
+gm-vip-join-feature-denied: |-
+  {prefix}&cWe apologise but this arena is full.
+  &cWe know you're a donor but actually this arena is full of staff or/ and donors.
+gm-countdown-cancelled-chat: '{prefix}&cThere aren''t enough players! Countdown stopped!'
+gm-countdown-cancelled-title: '&cWaiting for players..'
+gm-cmd-leave-description: '&7Leave this game/ server.'
+gm-cmd-start-description: '&7Force start a game.'
+gm-cmd-start-failed: '&7Cannot force start this game. Minimum requirements are not
+  reached.'
+gm-cmd-teleporter-description: '&7Spectate a player.'
+gm-leave-announce: '{prefix}&7{player} &ehas left!'
+gm-chat-format-lobby-world: '{vault_prefix}{player}{vault_suffix}&8>&r {message}'
+gm-chat-format-waiting: '{vault_prefix}{player}{vault_suffix}&8>&r {message}'
+gm-chat-format-starting: '{vault_prefix}{player}{vault_suffix}&8>&r {message}'
+gm-chat-format-in-game: '{vault_prefix}{player}{vault_suffix}&8>&r {message}'
+gm-chat-format-ending: '{vault_prefix}{player}{vault_suffix}&8>&r {message}'
+gm-count-down-interrupted-title: ' '
+gm-count-down-interrupted-subtitle: '&cWaiting for more players...'
+gm-action-msg-game-state-starting: '&aStarting in &b&l{countdown} &aseconds!'
+gm-action-msg-game-state-ending: '&bThanks for playing on &f&l{server_name}&b!'
+gm-statsGUI-gui-name: '&8Teleport to a player'
+gm-voteGUI-gui-name: '&0Who is the imposter?'
+gm-voteGUI-player-status-disconnected: '&c&lThis player disconnected'
+gm-voteGUI-player-status-requester: '&6Meeting requester'
+gm-voteGUI-player-status-voters: '&cVoted by:'
+gm-voteGUI-player-status-vote-FORMAT: '&7 - &o{player}'
+gm-vote-announce-anonymous: '&8{player} &7has voted!'
+gm-vote-announce-regular: '&8{player} &7voted &c{target}&7.'
+gm-vote-announce-skip: '&8{player} &7has skipped.'
+gm-vote-result-chat:
+- ' '
+- ' '
+- '&e&lVoting Results'
+- ' '
+- '{votes}'
+- ' '
+- '{exclusion}'
+- ' '
+gm-vote-result-chat-format-vote: '&b{player} &8- &e{amount} votes '
+gm-vote-result-chat-format-skip: '&7Skip &8- &e{amount} votes '
+gm-vote-result-chat-format-tie: '&b&lNo one was ejected! (Tie)'
+gm-vote-result-chat-format-skipped: '&b&lNo one was ejected! (Skipped)'
+gm-vote-result-chat-format-ejected-anonymous: '&c{player} &cwas ejected! He wasn''t
+  an Impostor..'
+gm-vote-result-chat-format-ejected-impostor: '&a{player} &awas ejected! He was an
+  Impostor!!!'
+gm-vote-result-chat-format-ejected-self: '&c&lYou''ve been ejected!'
+gm-vote-result-title-skipped: ' '
+gm-vote-result-title-tie: ' '
+gm-vote-result-subtitle-tie: '&6No one was ejected!'
+gm-vote-result-subtitle-skipped: '&6No one was ejected!'
+gm-vote-result-title-anonymous: ' '
+gm-vote-result-subtitle-anonymous: '&b{player} &bwas ejected'
+gm-vote-result-title-innocent: '&c{player} &cwas ejected'
+gm-vote-result-subtitle-innocent: '&f&lHe was not an Impostor!'
+gm-vote-result-title-impostor: '&a{player} &awas ejected'
+gm-vote-result-subtitle-impostor: '&fHe was an Impostor!'
+gm-vote-result-title-self: ' '
+gm-vote-result-subtitle-self: '&c&lYou''ve been ejected!'
+gm-meeting-start-no-body:
+- ' '
+- '&c&lEmergency Meeting'
+- ' '
+- '&e{requester} &erequested an &cemergency &emeeting!'
+- ' '
+gm-meeting-start-body:
+- ' '
+- ' &c&lDead body Found'
+- ' '
+- '&e{reporter} &efound {dead}''s body.'
+- ' '
+gm-game-end-impostors-won-chat:
+- ' '
+- ' '
+- '&4Impostors won!'
+- ' '
+- '{names} names here'
+- ' '
+- '{reason}'
+gm-game-end-impostors-won-name-format: '{display_color} {name} &7&o{kills} kills/
+  {sabotages} sabotages'
+gm-game-end-impostors-won-name-separator: |
+  &b,
+gm-game-end-impostors-won-name-dot: '&b.'
+gm-game-end-crew-won-chat:
+- ' '
+- ' '
+- '&bCrewmates won!'
+- ' '
+- '{names} names here'
+- ''
+gm-game-end-crew-won-name-format: '{display_color} {name} &7&o({tasks_done}/{tasks_total}
+  tasks)'
+gm-game-end-crew-won-name-separator: |
+  &b,
+gm-game-end-crew-won-name-dot: '&b.'
+gm-game-end-impostors-won-title: '&4Impostors won!'
+gm-game-end-impostors-won-subtitle: ' '
+gm-game-end-crew-won-title: '&aCrewmates won!'
+gm-game-end-crew-won-subtitle: ' '
+gm-title-spectate-first-person-start: '&aSpectating &7{target}'
+gm-subtitle-spectate-first-person-start: '&cSNEAK to exit'
+gm-title-spectate-first-person-stop: '&eExiting Spectator mode'
+gm-subtitle-spectate-first-person-stop: ' '
+gm-scoreboard-sidebar-lobby:
+- |-
+  &f&lSteve Sus
+  &f&lSteve Sus
+  &b&lS&f&lteve Sus
+  &b&lSt&f&leve Sus
+  &b&lSte&f&lve Sus
+  &b&lStev&f&le Sus
+  &b&lSteve&f&l Sus
+  &b&lSteve S&f&lus
+  &b&lSteve Su&f&ls
+  &b&lSteve Sus
+  &b&lSteve Sus
+  &b&lSteve Sus
+  &f&lSteve Sus
+  &b&lSteve Sus
+  &f&lSteve Sus
+  &b&lSteve Sus
+- ''
+- '&7{date}'
+- ''
+- '&7{player}'
+- ''
+- '&8Game Stats:'
+- '&7Wins: &f{games_won}'
+- '&7Abandons: &f{games_abandoned}'
+- '&7Losts: &f{games_lost}'
+- ''
+- '&7Version: &f{version}'
+- ''
+- '&b{server_name}'
+gm-scoreboard-sidebar-waiting:
+- |-
+  &f&lSteve Sus
+  &f&lSteve Sus
+  &b&lS&f&lteve Sus
+  &b&lSt&f&leve Sus
+  &b&lSte&f&lve Sus
+  &b&lStev&f&le Sus
+  &b&lSteve&f&l Sus
+  &b&lSteve S&f&lus
+  &b&lSteve Su&f&ls
+  &b&lSteve Sus
+  &b&lSteve Sus
+  &b&lSteve Sus
+  &f&lSteve Sus
+  &b&lSteve Sus
+  &f&lSteve Sus
+  &b&lSteve Sus
+- '&7{date}'
+- '&8game-{game_tag}'
+- ''
+- '&fMap: &b{name}'
+- '&fPlayers: &b{on}/{max}'
+- ''
+- Waiting...
+- ''
+- '&8Tasks'
+- '&7Long: &f{tasks_long}'
+- '&7Short: &f{tasks_short}'
+- '&7Common: &f{tasks_common}'
+- '&7Visual: &f{tasks_visual}'
+- ' '
+- '&b{server_name}'
+gm-scoreboard-sidebar-starting:
+- |-
+  &f&lSteve Sus
+  &f&lSteve Sus
+  &b&lS&f&lteve Sus
+  &b&lSt&f&leve Sus
+  &b&lSte&f&lve Sus
+  &b&lStev&f&le Sus
+  &b&lSteve&f&l Sus
+  &b&lSteve S&f&lus
+  &b&lSteve Su&f&ls
+  &b&lSteve Sus
+  &b&lSteve Sus
+  &b&lSteve Sus
+  &f&lSteve Sus
+  &b&lSteve Sus
+  &f&lSteve Sus
+  &b&lSteve Sus
+- '&7{date}'
+- '&8game-{game_tag}'
+- ''
+- '&fMap: &b{name}'
+- '&fPlayers: &b{on}/{max}'
+- ''
+- Starting in &b{countdown}s
+- ''
+- '&8Tasks'
+- '&7Long: &f{tasks_long}'
+- '&7Short: &f{tasks_short}'
+- '&7Common: &f{tasks_common}'
+- '&7Visual: &f{tasks_visual}'
+- ''
+- '&b{server_name}'
+gm-scoreboard-sidebar-playing:
+- |-
+  &f&lSteve Sus
+  &f&lSteve Sus
+  &b&lS&f&lteve Sus
+  &b&lSt&f&leve Sus
+  &b&lSte&f&lve Sus
+  &b&lStev&f&le Sus
+  &b&lSteve&f&l Sus
+  &b&lSteve S&f&lus
+  &b&lSteve Su&f&ls
+  &b&lSteve Sus
+  &b&lSteve Sus
+  &b&lSteve Sus
+  &f&lSteve Sus
+  &b&lSteve Sus
+  &f&lSteve Sus
+  &b&lSteve Sus
+- ' '
+- '&7Room: {room}'
+- ' '
+- '{task}'
+- ''
+- '{task}'
+- ''
+- '{task}'
+- ''
+- '{task}'
+- ''
+- '&b{server_name}'
+gm-scoreboard-sidebar-ending:
+- |-
+  &f&lSteve Sus
+  &f&lSteve Sus
+  &b&lS&f&lteve Sus
+  &b&lSt&f&leve Sus
+  &b&lSte&f&lve Sus
+  &b&lStev&f&le Sus
+  &b&lSteve&f&l Sus
+  &b&lSteve S&f&lus
+  &b&lSteve Su&f&ls
+  &b&lSteve Sus
+  &b&lSteve Sus
+  &b&lSteve Sus
+  &f&lSteve Sus
+  &b&lSteve Sus
+  &f&lSteve Sus
+  &b&lSteve Sus
+- '&7{date}'
+- '&8game-{game_tag}'
+- ''
+- '&7Game Ended'
+- '&fMap: &b{name}'
+- '&7Spectators: &f{spectating}'
+- ''
+- ''
+- ''
+- '&b{server_name}'
+gm-scoreboard-sidebar-spectating:
+- |-
+  &f&lSteve Sus
+  &f&lSteve Sus
+  &b&lS&f&lteve Sus
+  &b&lSt&f&leve Sus
+  &b&lSte&f&lve Sus
+  &b&lStev&f&le Sus
+  &b&lSteve&f&l Sus
+  &b&lSteve S&f&lus
+  &b&lSteve Su&f&ls
+  &b&lSteve Sus
+  &b&lSteve Sus
+  &b&lSteve Sus
+  &f&lSteve Sus
+  &b&lSteve Sus
+  &f&lSteve Sus
+  &b&lSteve Sus
+- '&7{date}'
+- '&8game-{game_tag}'
+- ''
+- '&fMap: &b{name}'
+- ''
+- '&7Spectators: &f{spectating}'
+- ''
+- '&8Tasks'
+- '&7Long: &f{tasks_long}'
+- '&7Short: &f{tasks_short}'
+- '&7Common: &f{tasks_common}'
+- '&7Visual: &f{tasks_visual}'
+- ''
+- '&b{server_name}'
+gm-prevention-game-too-short: " \n \n {prefix}&cUnfortunately your play-time on &f{map}\
+  \ &cwas too short and no stats will be applied!\n "
+gm-game-task-scoreboard-format: '&b{task_name}&f ({task_stage}/{task_stages})'
+gm-game-task-meter-bar: Total Tasks Completed
+gm-emergency-button-holo1: '&4&lEmergency Button'
+gm-emergency-button-holo2: '&fClick to start a meeting!'
+gm-emergency-button-status1: '&eYou have &6&l{amount} &bmeeteings left!'
+gm-emergency-button-status2: '&eVoting starts in &6&l{time}&es!'
+gm-emergency-button-status3: '&cVoting ends in &f&l{time}&cs!'
+gm-emergency-button-denied-no-left: '&cYou have &f&l0 &cemergency meetings left!'
+gm-emergency-button-denied-cooldown: '&cCrewmates must wait &f&l{time}s &cbefore next
+  emergency.'
+gm-emergency-meeting-title: '&4&lEMERGENCY MEETING'
+gm-emergency-meeting-subtitle: Requested by {player}
+gm-emergency-body-found-title: '&4&lDead body reported!'
+gm-emergency-body-found-subtitle: '&7{reporter} found {dead}'
+gm-chat-denied-no-meeting: '&cYou can talk during meetings only!'
+gm-dead-body-holo-line1: '&c&lDead Body'
+gm-dead-body-holo-line2: '&cClick to report!'
+gm-you-died-title: ' '
+gm-you-died-subtitle: '&c&lYou died!'
+gm-you-died-chat:
+- ' '
+- ' '
+- '&cYou died! But it''s not over!!'
+- '&aPlease continue doing your tasks to help crewmates win!'
+- ' '
+gm-game-start-chat-crew:
+- ' '
+- '{format_impostor}'
+- '&eComplete your tasks or eject all impostors'
+- '&ein order to win this game!'
+- ''
+- '&aComplete your tasks even if you died!'
+gm-game-start-chat-crew-format-impostor: '&cThere is an impostor among us!'
+gm-game-start-chat-crew-format-impostors: '&cThere are {amount} impostors among us!'
+gm-game-start-crew-title: '&aCrewmate'
+gm-game-start-crew-subtitle: ''
+gm-game-start-impostor-title: '&4Impostor'
+gm-game-start-impostor-subtitle: ''
+gm-game-start-chat-impostor:
+- ' '
+- '&cYou are an impostor!'
+- ''
+- '&eSabotage and kill crewmates to win!'
+- They can't see what item you're holding in your hand.
+gm-game-no-room: '&7No Room'
+gm-defeat-reason-innocents-died: '&bAll innocents died!'
+gm-defeat-reason-all-killed: '&bImpostors killed everyone!'
+gm-win-reason-impostors-excluded: '&eNo more impostors among us!'
+gm-win-reason-tasks-completed: '&eAll tasks were completed!'
+gm-action-bar-in-game: '&fYour color: {player} &7| &fRoom: {room}'
+gm-vent-holo: '&6&lShift to vent!'
+gm-vent-enter-subtitle: '&fShift to exit.'
+gm-tab-list-prefix-format-generic: '{display_color} - '
+gm-tab-list-suffix-format-generic: ''
+gm-tab-list-prefix-format-ghost: '&7&oGhost '
+gm-tab-list-suffix-format-ghost: ' - {display_color}'
+gm-security-hologram-line1: '&9&lSecurity Cameras'
+gm-security-hologram-line2: '&o&l(Click here)'
+gm-teleporterGUI-main-replacement-*-name: '&b&l{target}'
+gm-teleporterGUI-main-replacement-*-lore:
+- ' '
+- '&fClick to teleport'
+- '&fto this player!'
+gm-voteGUI-main-replacement-*-name: '&a&lVote {target}'
+gm-voteGUI-main-replacement-*-lore:
+- '&fClick to vote!'
+- '{status}'
+- ''
+- '&eVoting ends in &6{time}&es.'
+gm-voteGUI-main-replacement-k-name: '&a&lVote &6&lSkip'
+gm-voteGUI-main-replacement-k-lore:
+- '&fClick to vote!'
+- ''
+- '&eVoting ends in &6{time}&es.'
+gm-voteGUI-main-replacement---name: '&eLet me talk'
+gm-voteGUI-main-replacement---lore:
+- ' '
+- '&fClick to close!'
+gm-count-down-title-50: '&b50'
+gm-count-down-title-40: '&b40'
+gm-count-down-title-30: '&b30'
+gm-count-down-title-20: '&b20'
+gm-count-down-title-10: '&b10'
+gm-count-down-title-5: '&a5'
+gm-count-down-title-4: '&a4'
+gm-count-down-title-3: '&a3'
+gm-count-down-title-2: '&a2'
+gm-count-down-title-1: '&a1'
+gm-color-name-legacy-light-red: §cLight Red
+gm-color-name-legacy-orange: §6Orange
+gm-color-name-legacy-light-gray: §7Light Gray
+gm-color-name-legacy-light-aqua: §bCyan
+gm-color-name-legacy-green: §2Fortegreen
+gm-color-name-legacy-pink: §dPink
+gm-color-name-legacy-lime: §aLime
+gm-color-name-legacy-yellow: §eYellow
+gm-color-name-legacy-white: §fWhite
+gm-color-name-legacy-purple: §5Purple
+gm-color-name-legacy-light-blue: §9Light Blue
+gm-color-name-legacy-dark-gray: §8Dark Gray
+gm-color-name-legacy-dark-aqua: §3Turquoise
+gm-color-name-legacy-dark-blue: §1Dark Blue
+gm-color-name-legacy-dark-red: §4Dark Red
+gm-color-name-legacy-black: §0Black
+gm-game-task-fix_wiringpanel-holo: '&cFix me!'
+gm-game-task-fix_wiringpanel-name: '&8Fix Wiring'
+gm-game-task-fix_wiringpanel-next: '&7Next wiring panel to fix is in: {room}.'
+gm-game-task-name-fix_wiring: '&1&lFix Wiring'
+gm-game-task-description-fix_wiring: '&fClick to open!'
+gm-game-task-name-submit_scan: '&2&lSubmit Scan'
+gm-game-task-description-submit_scan: '&fShift to start scan!'
+gm-game-task-upload_data-download-panel-holo: '&2Download Data'
+gm-game-task-upload_data-upload-panel-holo: '&2Upload Data'
+gm-game-task-upload_data-upload-panel-name: '&8Uploading to Headquarters'
+gm-game-task-upload_data-download-panel-name: '&8Downloading to My Tablet'
+gm-game-task-upload_data-upload-room-name: '&7Go upload data in {room}&7.'
+gm-game-task-name-upload_data: '&dUpload Data'
+gm-game-task-description-upload_data: '&fDownload and Upload data.'
+gm-game-task-name-unlock_manifolds: '&8Unlock Manifolds'
+gm-game-task-description-unlock_manifolds: Count to ten.
+gm-game-task-empty_garbage-panel-next: '&7Next garbage to be emptied is in: {room}.'
+gm-game-task-empty_garbage-lever-item-name: '&6&lLEVER'
+gm-game-task-empty_garbage-lever-item-lore:
+- '&fClick to'
+- '&fempty garbage!'
+gm-game-task-empty_garbage-garbage-item-name: '&8Garbage'
+gm-game-task-empty_garbage-garbage-gui-name: '&0Empty Garbage'
+gm-game-task-empty_garbage-garbage-item-lore: '&7Click the lever.'
+gm-game-task-name-empty_garbage: '&6Empty Garbage'
+gm-game-task-description-empty_garbage: '&fClick the lever many items in the GUI.'
+gm-game-task-name-fuel_engines: '&3Fuel Engines'
+gm-game-task-description-fuel_engines: Fuel engines by using the gas can.
+gm-game-task-name-start_reactor: '&cStart Reactor'
+gm-game-task-description-start_reactor: '&fReplicate the pattern.'
+gm-game-task-name-prime_shields: '&8Prime Shields'
+gm-game-task-description-prime_shields: Click the red hexagons.
+gm-game-sabotage-oxygen-to-fix-holo: '&c&lSystem Error!'
+gm-game-sabotage-oxygen-to-subtitle: '&aOxygen Leak Fixed!'
+gm-game-sabotage-oxygen-boss-bar: '&cFix Oxygen Leak &f({fixed}&c/&f{total}&f)'
+gm-defeat-reason-oxygen: '&cYou couldn''t fix oxygen leak in time!'
+gm-game-sabotage-lights-to-subtitle: '&aLights Fixed!'
+gm-game-sabotage-lights-boss-bar: '&cFix Lights'
+gm-game-sabotage-reactor_meltdown-boss-bar: '&cFix Reactor Meltdown'
+gm-defeat-reason-reactor_meltdown: '&cYou couldn''t fix reactor meltdown in time!'
+gm-game-sabotage-reactor_meltdown-gui-waiting: '&0Waiting for second user'
+gm-game-sabotage-reactor_meltdown-gui-normal: '&0Reactor Normal'
+gm-game-sabotage-reactor_meltdown-to-subtitle: '&aReactor Meltdown Fixed!'
+gm-join-item-multi-arena-lobby-stats-name: '&bYour Stats'
+gm-join-item-multi-arena-lobby-stats-lore:
+- ' '
+- '&fRight click to see your stats!'
+gm-join-item-multi-arena-lobby-selector-name: '&b&lGame Selector'
+gm-join-item-multi-arena-lobby-selector-lore:
+- ' '
+- '&fRight click to select a game!'
+gm-join-item-multi-arena-lobby-leave-name: '&bBack to Lobby'
+gm-join-item-multi-arena-lobby-leave-lore:
+- ' '
+- '&fRight click to exit!'
+gm-join-item-game-waiting-stats-name: '&bYour Stats'
+gm-join-item-game-waiting-stats-lore:
+- ' '
+- '&fRight click to see your stats!'
+gm-join-item-game-waiting-leave-name: '&bBack to Lobby'
+gm-join-item-game-waiting-leave-lore:
+- ' '
+- '&fRight click to exit!'
+gm-join-item-game-starting-stats-name: '&bYour Stats'
+gm-join-item-game-starting-stats-lore:
+- ' '
+- '&fRight click to see your stats!'
+gm-join-item-game-starting-leave-name: '&bBack to Lobby'
+gm-join-item-game-starting-leave-lore:
+- ' '
+- '&fRight click to exit!'
+gm-join-item-game-spectating-stats-name: '&bYour Stats'
+gm-join-item-game-spectating-stats-lore:
+- ' '
+- '&fRight click to see your stats!'
+gm-join-item-game-spectating-teleporter-name: '&b&lTeleporter'
+gm-join-item-game-spectating-teleporter-lore:
+- ' '
+- '&fRight click to select a target!'
+gm-join-item-game-spectating-leave-name: '&bBack to Lobby'
+gm-join-item-game-spectating-leave-lore:
+- ' '
+- '&fRight click to exit!'
+gm-join-item-game-voting-vote-name: '&a&lVote'
+gm-join-item-game-voting-vote-lore:
+- ' '
+- '&fRight click to open!'
+gm-join-item-game-impostor-kill-name: '&cKill'
+gm-join-item-game-impostor-kill-lore:
+- ' '
+- '&fRight click on nearby'
+- '&fplayers turn red.'
+gm-join-item-game-impostor-oxygen-name: '&c&lSabotage Oxygen'
+gm-join-item-game-impostor-oxygen-lore:
+- ' '
+- '&fRight click to'
+- '&fsabotage oxygen.'
+gm-join-item-game-impostor-lights-name: '&c&lSabotage Lights'
+gm-join-item-game-impostor-lights-lore:
+- ' '
+- '&fRight click to'
+- '&fsabotage lights.'
+gm-join-item-game-impostor-reactor-name: '&c&lReactor Meltdown'
+gm-join-item-game-impostor-reactor-lore:
+- ' '
+- '&fRight click to'
+- '&fsabotage reactor.'
+gm-join-item-game-impostor-ghost-oxygen-name: '&c&lSabotage Oxygen'
+gm-join-item-game-impostor-ghost-oxygen-lore:
+- ' '
+- '&fRight click to'
+- '&fsabotage oxygen.'
+gm-join-item-game-impostor-ghost-lights-name: '&c&lSabotage Lights'
+gm-join-item-game-impostor-ghost-lights-lore:
+- ' '
+- '&fRight click to'
+- '&fsabotage lights.'
+gm-join-item-game-impostor-ghost-reactor-name: '&c&lReactor Meltdown'
+gm-join-item-game-impostor-ghost-reactor-lore:
+- ' '
+- '&fRight click to'
+- '&fsabotage reactor.'
+gm-join-item-game-security-cam-minus1-name: '&6Previous'
+gm-join-item-game-security-cam-minus1-lore:
+- ' '
+- '&fMove your mouse'
+- '&fwheel.'
+gm-join-item-game-security-cam-minus2-name: '&6Previous'
+gm-join-item-game-security-cam-minus2-lore:
+- ' '
+- '&fMove your mouse'
+- '&fwheel.'
+gm-join-item-game-security-cam-minus3-name: '&6Previous'
+gm-join-item-game-security-cam-minus3-lore:
+- ' '
+- '&fMove your mouse'
+- '&fwheel.'
+gm-join-item-game-security-cam-minus4-name: '&6Previous'
+gm-join-item-game-security-cam-minus4-lore:
+- ' '
+- '&fMove your mouse'
+- '&fwheel.'
+gm-join-item-game-security-cam-plus1-name: '&aNext'
+gm-join-item-game-security-cam-plus1-lore:
+- ' '
+- '&fMove your mouse'
+- '&fwheel.'
+gm-join-item-game-security-cam-plus2-name: '&aNext'
+gm-join-item-game-security-cam-plus2-lore:
+- ' '
+- '&fMove your mouse'
+- '&fwheel.'
+gm-join-item-game-security-cam-plus3-name: '&aNext'
+gm-join-item-game-security-cam-plus3-lore:
+- ' '
+- '&fMove your mouse'
+- '&fwheel.'
+gm-join-item-game-security-cam-plus4-name: '&aNext'
+gm-join-item-game-security-cam-plus4-lore:
+- ' '
+- '&fMove your mouse'
+- '&fwheel.'
+gm-game-room-name-skeld: cafeteria
+gm-game-room-name-cafeteria: cafeteria
+gm-game-room-name-weapons: weapons
+gm-game-room-name-o2: o2
+gm-game-room-name-navigation: navigation
+gm-game-room-name-shields: shields
+gm-game-room-name-communications: communications
+gm-game-room-name-storage: storage
+gm-game-room-name-electrical: electrical
+gm-game-room-name-lowerengine: lowerengine
+gm-game-room-name-security: security
+gm-game-room-name-reactor: reactor
+gm-game-room-name-upperengine: upperengine
+gm-game-room-name-medbay: medbay
+gm-game-room-name-admin: admin
+game-task-scan-in-use: '&cCapsule already in use!'
+game-task-scanning-subtitle: '&6Scan complete in {time}s.'
+game-task-scan-completed: '&a&lScan complete!'
+gm-game-task-fuel_engines-skeld-holo1: '&3&lFuel Station'
+gm-game-task-fuel_engines-skeld-holo2: '&3&lFuel Engine'
+gm-game-task-fuel_engines-skeld-gui-name1: '&0Fuel Station'
+gm-game-task-fuel_engines-skeld-fuel: '&0Fuel'
+gm-game-task-fuel_engines-skeld-button: '&6&lCLICK TO FUEL'
+gm-game-task-start_reactor-skeld-gui-name: '&0Replicate pattern'
+gm-game-task-unlock_manifolds-skeld: '&0Count to ten'
+cm-statsGUI-main-replacement-)-name: '&7)'
+cm-statsGUI-main-replacement-)-lore: []
+cm-statsGUI-main-replacement-#-name: '&7#'
+cm-statsGUI-main-replacement-#-lore: []
+cm-selector-main-replacement-#-name: '&7#'
+cm-selector-main-replacement-#-lore: []
+cm-selector-spectate-replacement-#-name: '&7#'
+cm-selector-spectate-replacement-#-lore: []
+gm-voteGUI-main-replacement-#-name: '&7#'
+gm-voteGUI-main-replacement-#-lore: []

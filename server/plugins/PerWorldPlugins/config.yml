@@ -4,7 +4,7 @@
 updateChecker: true
 metrics: true
 disabledCommandMessage: '&4[Server]: &f{player} this command is disabled for {world}.'
-blacklist: true
+blacklist: false
 plugins:
   Example:
   - world
@@ -29,12 +29,48 @@ plugins:
   Multiverse-Core:
   - :ignore
   DeluxeHub:
-  - :ignore
+  - :Lobby
   Multiverse-Inventories:
   - :ignore
   30Timers:
-  - :ignore
+  - :fortunepyramid
   Multiverse-Portals:
   - :ignore
   Multiverse-NetherPortals:
+  - :ignore
+  Duels:
+  - :ignore
+  PillarsOfFortune:
+  - :ignore
+  PlatesOfFate:
+  - :ignore
+  SteveSus:
+  - :ignore
+  ViaVersion:
+  - :ignore
+  PillarsPlugin:
+  - :ignore
+  WorldEdit:
+  - :ignore
+  AsyncWorldEdit:
+  - :ignore
+  Essentials:
+  - :ignore
+  HungerGames:
+  - :ignore
+  LuckyBlock:
+  - :ignore
+  EpicLuckyBlocks:
+  - :ignore
+  PillarPlugin:
+  - :ignore
+  Vault:
+  - :ignore
+  ASkyBlock:
+  - :ignore
+  ASkyGrid:
+  - :ignore
+  BedWarsProxy:
+  - :ignore
+  PlaceholderAPI:
   - :ignore

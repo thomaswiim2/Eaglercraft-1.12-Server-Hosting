@@ -1,0 +1,23 @@
+Settings:
+  Reset-XP-On-Level-Up: false #should we reset the XP on levelup?
+
+Rewards:
+  Level:
+    1:
+      Name: "&b[1] "
+      RequiredXP: 100
+      Commands:
+        - "say hello %player%"
+        - "eco give %player% 500"
+    2:
+      Name: "&b[2] "
+      RequiredXP: 200
+      Commands:
+        - "say hello %player%"
+        - "eco give %player% 1000"
+    3:
+      Name: "&b[3] "
+      RequiredXP: 300
+      Commands:
+        - "say hello %player%"
+        - "eco give %player% 1500"

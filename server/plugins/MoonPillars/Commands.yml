@@ -1,0 +1,63 @@
+#${ClickedPlayer} - Returns player that used the command!
+#[COMMAND:PLAYER] <Command>
+#[COMMAND:CONSOLE] <Command>
+#[MESSAGE:PLAYER] <Message>
+#[MESSAGE:CONSOLE] <Message>
+#[INVENTORY:CLOSE]
+#[INVENTORY:OPEN:${MoonPillars-GUI.yml}]
+#[JOINGAME:CUSTOM:${mymap}]
+#[JOINGAME:RANDOM]
+#[COSMETIC:BUY:${SECTION:CAGES}:${ID:1}:${PRICE:75}]
+#[COSMETIC:SELECT:${SECTION:CAGES}:${ID:1}]
+#[MOONGAME:FORCESTART]
+#[MOONGAME:VOTE]
+#[MOONGAME:LEAVEGAME]
+#[LANGUAGE:${LANGUAGE-ID}] - LANGUAGE-ID = /LangFiles/en.yml - .yml = LANGUAGE-ID = en
+
+
+Commands:
+  1:
+    Command: forcestart
+    Permission: "mp.forcestart"
+    Aliases:
+    Commands:
+      - "[MOONGAME:FORCESTART]"
+  2:
+    Command: vote
+    Permission: "none"
+    Aliases:
+    Commands:
+      - "[MOONGAME:VOTE]"
+  3:
+    Command: leavegame
+    Permission: "none"
+    Aliases:
+    Commands:
+      - "[MOONGAME:LEAVEGAME]"
+  4:
+    Command: language
+    Permission: "none"
+    Aliases:
+    Commands:
+      - "[LANGUAGE:${en}]"
+  5:
+    Command: infinityarg
+    Permission: "None"
+    Aliases:
+    Commands:
+      - ""
+    Args:
+      1:
+        Arg: "level1"
+        Commands:
+          - "[MESSAGE:PLAYER] ${arg-level1} - Test"
+        Args:
+          1:
+            Arg: "level2"
+            Commands:
+              - "[MESSAGE:PLAYER] ${arg-level2} Test"
+            Args:
+              1:
+                Arg: "level3"
+                Commands:
+                  - "[MESSAGE:PLAYER] ${arg-level3} - Test"

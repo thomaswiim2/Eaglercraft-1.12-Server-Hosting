@@ -1,0 +1,140 @@
+# 
+# Vanish System Settings
+API:
+  ASWM: false
+  ProtocolLib: false
+ProtocolLib:
+  DisplayHiddenUsersOnTabList: false
+Settings:
+  ServerID: 5524f4cd-fa5d-4ad2-98fd-678f
+  Auto-Update: true
+  Plugin-Version: 8.2.0
+  API-Version: Release-8.1.0
+  ConfigFiles-Version: 8.1.0
+  EnableDamageSnowballs: true
+  SnowballDamage: 2.0
+  EnableFireChargeProjectiles: true
+  FireChargeYield: 1.0
+  FireChargeIncendiary: false
+  FireChargeVelocity: 1.5
+  FireChargeMaxDamage: 6.0
+  FireChargeRadius: 2.0
+  EasterEgg: false
+  EasterEggCount: 60
+  EasterEggFrequency: 5
+  EasterEggDisplayTime: 100
+  RestrictEnderChest: true
+  ProtectWorldFromExplosions: true
+  ProtectWorldFromFire: true
+Party-Settings:
+  Auto-Party-Create-On-Invite: true
+  Click-Able-Invite-Message: true
+  Click-Able-Invite-Message-Text: '&aClick to join the party!'
+VanishSettings:
+  BlockItemPickup: true
+  BlockItemDrop: true
+  BlockDamageDealing: true
+  BlockDamageReceiving: true
+  BlockEnvironmentalDamage: true
+  BlockPressurePlates: true
+  BlockExpPickup: true
+  ShowPickupNotification: false
+  ShowDropNotification: true
+  ShowDamageNotification: true
+  BlockMobTargeting: true
+  BlockXpAttraction: true
+  XpAttractionRadius: 5.0
+GameSettings:
+  NameTags:
+    Prefix: '%mpa_level_name% %mpa_game_team_player_name%'
+Chat-Format:
+  Enabled: true
+  Per-World-Chat: true
+  Per-Game-Chat: true
+  Prefix: '%mpa_level_name% %vault_prefix%%player% %deluxetags_tag% &8» &r%ezcolors_color%%message%'
+  Block-Key-Spam: true
+  Key-Spam-Amount: 5
+  Anti-Spam-Enabled: true
+  Anti-Spam-Percent: 80
+  ClearChat:
+    Enabled: true
+    Amount: 500
+    Message: '&8[&e&lMPA&8] &7Chat has been cleared by %player%!'
+    Bypass-Permission: mpa.admin.clearchat
+  Hover-Event:
+    Enabled: true
+    Click-Command: '/msg %player% '
+    Lines:
+    - '&8⚜ &e&l%player% &8⚜'
+    - '&8┏━━━━━━━━━━━━━━━━━━━━━━━━┓'
+    - '&8┃ &fRank: %luckperms_prefix%'
+    - '&8┃ &fLevel: &e%mpa_level_name% &7(&e%mpa_level_xp%&7/&e%mpa_level_xp_needed%&7)'
+    - '&8┃ &fXP Rank: &e#%mpa_leaderboard_xp_position% &7on leaderboard'
+    - '&8┃ &fWins: &e%mpa_wins% &7(&6#%mpa_leaderboard_wins_position%&7)'
+    - '&8┃ &fKills: &e%mpa_kills% &7(&6#%mpa_leaderboard_kills_position%&7)'
+    - '&8┃ &fDeaths: &e%statistic_deaths% &7| &fK/D: &e%mpa_kd_ratio%'
+    - '&8┃ &fPlaytime: &e%statistic_hours_played%h'
+    - '&8┃ &fWinrate: &e%mpa_winrate%&7%'
+    - '&8┗━━━━━━━━━━━━━━━━━━━━━━━━┛'
+  BlockedWords:
+  - fuck
+  - nigger
+  - nazi
+  WhitelistedWords:
+  - hello
+  - hi
+  - hey
+  msg:
+    format:
+      sender: '&7[You -> %receiver%]: %message%'
+      receiver: '&7[%sender% -> You]: %message%'
+PreloadSettings:
+  Worlds: 3
+WebSettings:
+  ServerName: My Unique Server
+  IP: 127.0.0.1
+  Port: 25565
+  BannerURL: https://th.bing.com/th/id/OIP.4DTFm87FSJeMe_7rydeImAHaE8?rs=1&pid=ImgDetMain
+LobbySettings:
+  Use-Slow-Fall: true
+  Can-Drop-Items: false
+  Reset-Lobby-Inventory: true
+  World: world
+  Spawn:
+    X: 0.5
+    Y: 50.0
+    Z: 0.5
+    Pitch: 0
+    Rotate: 270
+  Events:
+    onBlockBreak: true
+    onSignChange: true
+    onBlockPlace: true
+    onPlayerDropItem: true
+    onPlayerPickupItem: true
+    onBucketEmpty: true
+    onBucketFill: true
+    onEntityDamage: true
+    onEntityDamageByEntity: true
+    onFoodLevelChange: true
+    onBlockBurn: true
+    onBlockFade: true
+    onBlockGrow: true
+    onBlockSpread: true
+    onEntityBlockForm: true
+    onLeafDecay: true
+    onEntityChangeBlock: true
+    onHangingBreakByEntity: true
+    onHangingPlace: true
+    onVehicleDamage: true
+    onWeatherChange: true
+    onPlayerTeleport: true
+    onExplosionPrime: true
+    onBlockIgnite: true
+    onCreatureSpawn: true
+    onDoorInteract: true
+    onFurnitureInteract: true
+Leaderboards:
+  ExcludedPlayers:
+  - Player1
+  - Player2

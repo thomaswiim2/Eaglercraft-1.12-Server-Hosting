@@ -1,0 +1,4 @@
+signs-list: []
+signs-settings:
+  static-signs:
+    show-playing: false

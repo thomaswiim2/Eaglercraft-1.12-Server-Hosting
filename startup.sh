@@ -1,5 +1,10 @@
+#!/bin/bash
+
+/usr/lib/jvm/java-17-openjdk-amd64/bin/java -version
+
 cd bungee
-java -jar bungee.jar &
+/usr/lib/jvm/java-17-openjdk-amd64/bin/java -jar bungee.jar &
 cd ..
+
 cd server
-java -jar server.jar
+/usr/lib/jvm/java-17-openjdk-amd64/bin/java -jar server.jar
